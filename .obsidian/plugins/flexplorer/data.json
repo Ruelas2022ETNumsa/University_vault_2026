@@ -42,7 +42,13 @@
         "Untitled 6.md",
         "Untitled 7.md",
         "Untitled 8.md",
-        "Untitled 9.md"
+        "Untitled 9.md",
+        "informe_brazo_conclusiones_a_anexo.docx",
+        "informe_completo.docx",
+        "informe_seccion1_introduccion_antecedentes.docx",
+        "informe_seccion2_objetivo.docx",
+        "informe_seccion3_justificacion.docx",
+        "informe_seccion4_desarrollo_proyecto.docx"
       ]
     },
     "MOC": {
@@ -4637,7 +4643,6 @@
       "customOrder": [
         "tmp",
         "section.md",
-        "2026-10-30",
         "2026-11-08",
         "2026-11-13",
         "2026-11-23",
@@ -4646,7 +4651,8 @@
         "2026-11-12",
         "draft.md",
         "promtpx.md",
-        "update_claude_obsidian.md"
+        "update_claude_obsidian.md",
+        "2026-11-26"
       ]
     },
     "Rubbish/tmp": {
@@ -8787,20 +8793,6 @@
       "ctime": 1793397628666,
       "mtime": 1793397628666
     },
-    "Rubbish/2026-10-30": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "data.json"
-      ]
-    },
-    "Rubbish/2026-10-30/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1792359668286,
-      "mtime": 1792678429312
-    },
     "python_arm/motor_a_angulo_manual 2.py": {
       "isPinned": false,
       "isHidden": false,
@@ -9895,6 +9887,56 @@
       "isHidden": false,
       "ctime": 1790993910267,
       "mtime": 1790993910267
+    },
+    "informe_brazo_conclusiones_a_anexo.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795665829576,
+      "mtime": 1795665831439
+    },
+    "informe_seccion2_objetivo.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795660956402,
+      "mtime": 1795660960137
+    },
+    "informe_seccion3_justificacion.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795661171504,
+      "mtime": 1795661173442
+    },
+    "informe_seccion4_desarrollo_proyecto.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795662264403,
+      "mtime": 1795705101000
+    },
+    "informe_completo.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795728750249,
+      "mtime": 1795705106000
+    },
+    "Rubbish/2026-11-26": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "informe_seccion4_desarrollo_proyecto.docx"
+      ]
+    },
+    "Rubbish/2026-11-26/informe_seccion4_desarrollo_proyecto.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795662264403,
+      "mtime": 1795662266334
+    },
+    "informe_seccion1_introduccion_antecedentes.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795660753621,
+      "mtime": 1795660760302
     }
   },
   "showHidden": false,
