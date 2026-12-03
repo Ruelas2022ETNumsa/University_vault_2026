@@ -1,6 +1,6 @@
 # Resumen 22 de noviembre de 2026: revisión y refinamiento de `informe.md`
 
-**Hora de inicio de sesión:** 18:39 (sesión 1), 20:06 (sesión 2; los tokens se reestablecen a las 01:06) y 21:43 (sesión 3, worker `alx_gml`; los tokens se reestablecen a las 02:43) y 23:25 (sesión 4, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 04:25) y 19:43 (sesión 5, 2-dic-2026, skill 2 plan, worker `alx_gml`; los tokens se reestablecen a las 00:43)
+**Hora de inicio de sesión:** 18:39 (sesión 1), 20:06 (sesión 2; los tokens se reestablecen a las 01:06) y 21:43 (sesión 3, worker `alx_gml`; los tokens se reestablecen a las 02:43) y 23:25 (sesión 4, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 04:25) y 19:43 (sesión 5, 2-dic-2026, skill 2 plan, worker `alx_gml`; los tokens se reestablecen a las 00:43) y 20:14 (sesión 6, 2-dic-2026, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 01:14)
 **Bitácora de pendientes:** `bitacora_22.md` (estado vigente de lo que falta)
 **Objetivo del día:** refinar el primer borrador completo del informe (`informe.md`, secciones 1 a 6) y dejarlo listo como trabajo investigativo. Se corrige por una lista de pendientes ordenada por prioridad, de a uno.
 
@@ -42,7 +42,7 @@ Informe universitario de una materia investigativa:
 - **No inventar datos.** Lo no verificado se marca `[verificar]`, `[pendiente]` o "s. f.".
 - Estilo de citas: **APA 7**, `(Autor, año)`. Aún no es definitivo; confirmar con el docente.
 - Antes de reescribir archivos grandes: avisar **"cambios masivos, bk necesario"** y esperar la copia de respaldo.
-- Respaldos del informe: `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4; el 10, justo antes del lote 5; el 11, justo antes de reordenar Pybricks; el 12, justo antes del lote 6 parcial). Antes de otro cambio masivo: `informe 13.md`.
+- Respaldos del informe: `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4; el 10, justo antes del lote 5; el 11, justo antes de reordenar Pybricks; el 12, justo antes del lote 6 parcial). El 13 es el estado justo antes del lote 6 de verificación (V1 a V6). Antes de otro cambio masivo: `informe 14.md`.
 - Las preguntas pendientes para NotebookLM (A1 a A18), Perplexity (B1 a B10) y las tareas propias (C1 a C6) están en el contexto de sesión; se irán trayendo de a poco según la prioridad. El estado vigente de lo que falta está en `bitacora_22.md`.
 
 ## 4. Decisión sobre "sustentar la implementación de IA"
@@ -256,3 +256,25 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 3. **Perplexity** (A3 PID, A4 IA, A5 aforo, A6 aprendizaje activo, metadatos B).
 4. **Tareas del usuario** (C-2 a C-9): institución, carrera, asignatura, docente y fecha; costo real; qué significa «sustentar»; ver el video de Pybricks; README de los cuatro proyectos; opcional la prueba mínima HSV o medir el retraso.
 5. **Lote 7, imágenes** (pies APA, citas en el texto, unir las de 4.1.9, figuras propias, renumerar) y **lote 8, cierre** (E-16 con datos nuevos de Rangarajan y Shah, 4.4, revisión de coherencia).
+
+---
+
+## 13. Registro de la sesión 6 (2-dic-2026; inicio 20:14; skill 2 plan; worker `alx_hot`; tokens a las 01:14)
+
+**Alcance.** Se leyó `_start.md`, se hizo la verificación MCP, se activó la skill 2 (plan) y se leyó `resumen_22.md`, `contexto22.md` y `bitacora_22.md`. El usuario corrió en NotebookLM los prompts V1 a V6 (de a uno) y se aplicó el resultado a `informe.md` con `edit_file`, con la copia de respaldo `informe 13.md` (estado previo al lote). Solo se editaron datos ya verificados contra el PDF; no se tocaron imágenes ni formato.
+
+**Lote 6 de verificación (bk `informe 13.md`).**
+- **V1, Suhaeb y Risal (2024)** (`(249-254)+Implementation+of+ESP32-Based+Web+Host.pdf`): 85 a 92 ms son los botones de incremento y decremento (pruebas 1 a 6 de la Tabla 1); el rango general del texto es 85 a 110 ms (110 ms es solo *Reset All*; monitoreo 65 ms). Los 50 a 70 ms con 1 a 10 usuarios salen de la Fig. 6 (lectura de un gráfico, sin usar en el informe). Aplicado en 1.1, Tabla 1 y 4.1.8. Revista: *JESSI* vol. 5, n.º 3, pp. 249-254, 2024 (ya en la referencia; el cuaderno no la confirmó con pasaje).
+- **V2, Monroy Moya et al.** (`118562-118562.pdf`): año **2026** (*Ingeniería e Investigación* 46(2), artículo e118562, edición de agosto; recibido el 29-ene-2025, aceptado el 6-abr-2026; DOI 10.15446/ing.investig.118562). Se unificó **(Monroy Moya et al., 2026)** en las 13 citas que decían 2024 y en la referencia (sin `[verificar]`). El título exacto no vino en la respuesta: sigue el de la referencia.
+- **V3, tesis ESPE** (`T-ESPEL-MEC-0165.pdf` = tesis; `ESPEL-MEC-0165-P.pdf` = diapositivas): misma tesis, 2019, ESPE Latacunga, uArm Swift Pro; «número limitado de módulos» en p. 2 (sección 1.1); 97,28 % = identificación (pp. 146 y 165); 84,28 % = ensamblado (p. 153, Tabla 40); 2075 USD (p. 159, Tabla 45). **Los «38 a 50 ms» no están en ninguna de las dos fuentes**: se quitaron de 4.1.7.
+- **V4, tesis UPS** (`UPS-GT003848.pdf`): Llerena Buenaño y Salazar Villamar, UPS Guayaquil, 2022; el aforo limitado por la pandemia y las prácticas en línea con dos KUKA KR AGILUS están en la **p. 3** (sección III). Se corrigió «p. 4» por «p. 3» en 3.2; deja de ser atribución por inferencia.
+- **V5, Intisar et al. (2021)** (`TSP_IASC_15482.pdf`): referencia confirmada (*IASC* 27(2), 533-550, DOI 10.32604/iasc.2021.015482); el brazo ejecuta los movimientos aunque el objeto se caiga y no hay retroalimentación (p. 548); costo Tk. 6250, «menos de 80 dólares» (p. 535); la pinza no tiene sensores de fuerza ni de agarre. Aplicado: sin `[verificar]` en la Tabla 5 y «menos de 80 USD» en 3.3.
+- **V6, Markvicka et al. (2023)** (`Markvicka_et_al-2023-asee.pdf`): 36 participantes (pp. 10 y 16); ANOVA de medidas repetidas sin efecto significativo del tipo de tarea (Wilks' Λ = 0,897, p > 0,05; p. 16); encuesta con n = 35 y 78 % (p. 11); 30 000 USD de robots industriales (p. 6); más de 1000 USD de kits comerciales (pp. 4 y 7). Es **artículo de congreso** (*2023 ASEE Annual Conference & Exposition*, Paper ID #37271), sin volumen, páginas ni DOI en el PDF. Aplicado en 1.1 (encuesta de fin de semestre, 35 respuestas, 78 %) y 3.1 (sin `[verificar]`).
+- **2.4:** se agregó que ya se verificaron contra el PDF Suhaeb y Risal (2024), Monroy Moya et al. (2026) y las dos tesis ecuatorianas.
+
+**Estado al cierre.** `informe.md` incluye los lotes 1 a 6 (verificación V1 a V6). Respaldos `informe 1.md` a `informe 13.md`; **siguiente respaldo: `informe 14.md`**. Las imágenes siguen provisionales (bitácora, sección G).
+
+**Qué sigue (en este orden).**
+1. **Prompts V7 a V10** (metadatos): archivos sin autor ni año (`2010S03C01.pdf`, `2402.17243v1.pdf`, `30-100-1-SP.pdf`, `978-3-642-32527-4_17.pdf`, `P-00W-KW7.pdf`), Ntambara, Zuiev, Kumar, Wu, Medel, Gunardi, Fernández Panadero y Narmadha. Los prompts están en `contexto22.md`, sección 7.
+2. **Pequeños cabos de V1 a V6:** abrir la primera página del PDF de Suhaeb (revista); confirmar el título exacto de Monroy Moya; buscar de dónde salió el «38 a 50 ms» (quizá Kumar, 38 ms de ida y vuelta) si se quiere conservar; consulta corta a Markvicka por «menos de 200 USD» del kit propio y «servos de bajo costo limitan la carga» (1.1, Tabla 1 y Tabla 5); enlace de ASEE (peer.asee.org); el `[verificar]` suelto de 3.1 sobre holgura (Ntambara) y fricción (Intisar, Eiammanussakul).
+3. **Resto del lote 6 de limpieza** (compactar 1.1, Tampere y JRC, acrónimos, 4.1.3 y 2.3), **Perplexity** (B-1 a B-5), **tareas del usuario** (C-2 a C-9), **lote 7 (imágenes)** y **lote 8 (cierre)**.

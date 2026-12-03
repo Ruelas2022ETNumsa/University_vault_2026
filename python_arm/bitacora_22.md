@@ -1,6 +1,6 @@
 # Bitácora de pendientes: `informe.md` (22-nov-2026)
 
-**Estado:** `informe.md` ya incluye los lotes 1 a 4 (lote 4 = Dang, Capaldi y Shah). Respaldo previo al lote 4: `informe 9.md`. Lote 5 aplicado (bk `informe 10.md`), Pybricks reordenado (bk `informe 11.md`) y lote 6 parcial (bk `informe 12.md`); siguiente respaldo: `informe 13.md`. Antes de otro cambio masivo: pedir `informe 13.md`. **Sesión 4 (23-nov, worker `alx_hot`):** el usuario insertó imágenes provisionales en `informe.md` (varias sin pie ni número) y decidió no aplicar por ahora los cambios hallados; todo lo pendiente de esa sesión está en la sección G y en las líneas marcadas «S4» de A y E. Detalle en `resumen_22.md`, sección 11. **Sesión 5 (2-dic, worker `alx_gml`, inicio 19:43, tokens a las 00:43):** lote 5 aplicado, Dang citado como «Dang», Pybricks reordenado con Valk (2026); detalle en `resumen_22.md`, sección 12, y orden de lo que sigue en la sección H de esta bitácora.
+**Estado:** `informe.md` ya incluye los lotes 1 a 4 (lote 4 = Dang, Capaldi y Shah). Respaldo previo al lote 4: `informe 9.md`. Lote 5 aplicado (bk `informe 10.md`), Pybricks reordenado (bk `informe 11.md`), lote 6 parcial (bk `informe 12.md`) y lote 6 de verificación V1 a V6 (bk `informe 13.md`); siguiente respaldo: `informe 14.md`. Antes de otro cambio masivo: pedir `informe 14.md`. **Sesión 4 (23-nov, worker `alx_hot`):** el usuario insertó imágenes provisionales en `informe.md` (varias sin pie ni número) y decidió no aplicar por ahora los cambios hallados; todo lo pendiente de esa sesión está en la sección G y en las líneas marcadas «S4» de A y E. Detalle en `resumen_22.md`, sección 11. **Sesión 6 (2-dic, worker `alx_hot`, inicio 20:14, tokens a las 01:14):** se corrieron en NotebookLM los prompts V1 a V6 y se aplicó el resultado a `informe.md` (A-1 a A-6 resueltas); detalle en `resumen_22.md`, sección 13, y orden de lo que sigue en la sección I de esta bitácora. **Sesión 5 (2-dic, worker `alx_gml`, inicio 19:43, tokens a las 00:43):** lote 5 aplicado, Dang citado como «Dang», Pybricks reordenado con Valk (2026); detalle en `resumen_22.md`, sección 12, y orden de lo que sigue en la sección H de esta bitácora.
 **Reglas:** no inventar datos; lo no verificado queda `[verificar]`, `[pendiente]` o "s. f."; avisar "cambios masivos, bk necesario" antes de editar.
 **Cierre común para consultas a NotebookLM, Gemini o Perplexity:** *Responde solo con lo que está en las fuentes. Indica archivo PDF exacto (no «Fuente N»), autor, año y página o sección. Si no está, escribe 'no está en las fuentes'. No inventes.* Para Perplexity: *Para cada fuente dame autor(es), año, título, revista o editorial, DOI o URL, y página o sección. No inventes; si no puedes confirmar un dato, escribe no confirmado.*
 
@@ -10,12 +10,12 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 
 ## A. Verificación contra los PDF (NotebookLM o Gemini con el cuaderno `iaarm`)
 
-- [ ] A-1 **Suhaeb y Risal (2024):** ¿85 a 92 ms o 85 a 110 ms con hasta 10 usuarios? Revista, volumen, número y páginas.
-- [ ] A-2 **Monroy Moya et al.:** año real (2024, 2025 o 2026), revista, volumen, número, DOI. Unificar el año en todo el informe (hoy 1.1 dice 2026, el resto 2024).
-- [ ] A-3 **`T-ESPEL-MEC-0165.pdf` (Aucapiña e Iza):** confirmar que es la tesis ESPE con el uArm. Página del «número limitado de módulos», 97,28 %, 84,28 %, 2075 USD, año.
-- [ ] A-4 **Tesis UPS (Llerena y Salazar):** confirmar xArm 1S, aforo por pandemia con KUKA y la página (p. 4 está por inferencia).
-- [ ] A-5 **Intisar et al. (2021):** pasaje de «sigue la rutina aunque el objeto se caiga»; costo de unos 80 USD; que no mencione fuerza de agarre.
-- [ ] A-6 **Markvicka et al. (2023):** 36 estudiantes, sin diferencia significativa, encuesta (n = 35, 78 %), 30 000 USD de un brazo industrial, 1000 USD de los kits.
+- [x] A-1 RESUELTO (sesión 6): 85 a 92 ms son los botones de valor; 85 a 110 ms es el rango del texto (110 ms = Reset All); los 50 a 70 ms con 1 a 10 usuarios salen de la Fig. 6. Aplicado en 1.1, Tabla 1 y 4.1.8. Falta confirmar la revista en la portada (JESSI 5(3), 249-254). Pregunta original: **Suhaeb y Risal (2024):** ¿85 a 92 ms o 85 a 110 ms con hasta 10 usuarios? Revista, volumen, número y páginas.
+- [x] A-2 RESUELTO (sesión 6): año 2026, *Ingeniería e Investigación* 46(2), e118562, DOI 10.15446/ing.investig.118562; unificado en 13 citas y en la referencia. Falta confirmar el título exacto. Pregunta original: **Monroy Moya et al.:** año real (2024, 2025 o 2026), revista, volumen, número, DOI. Unificar el año en todo el informe (hoy 1.1 dice 2026, el resto 2024).
+- [x] A-3 RESUELTO (sesión 6): misma tesis (tesis y diapositivas), ESPE Latacunga 2019, uArm Swift Pro; p. 2, 97,28 % (pp. 146 y 165), 84,28 % (p. 153), 2075 USD (p. 159). Los 38 a 50 ms no están en la tesis y se quitaron de 4.1.7 (ver A-19). Pregunta original: **`T-ESPEL-MEC-0165.pdf` (Aucapiña e Iza):** confirmar que es la tesis ESPE con el uArm. Página del «número limitado de módulos», 97,28 %, 84,28 %, 2075 USD, año.
+- [x] A-4 RESUELTO (sesión 6): `UPS-GT003848.pdf`, UPS Guayaquil 2022, xArm 1S; aforo y KUKA KR AGILUS en la p. 3 (corregido de p. 4 en 3.2). Pregunta original: **Tesis UPS (Llerena y Salazar):** confirmar xArm 1S, aforo por pandemia con KUKA y la página (p. 4 está por inferencia).
+- [x] A-5 RESUELTO (sesión 6): referencia confirmada; p. 548 (brazo sigue la rutina y sin retroalimentación); menos de 80 USD (p. 535); pinza sin sensores de fuerza ni agarre. Quitado el `[verificar]` de la Tabla 5 y ajustado 3.3. Pregunta original: **Intisar et al. (2021):** pasaje de «sigue la rutina aunque el objeto se caiga»; costo de unos 80 USD; que no mencione fuerza de agarre.
+- [x] A-6 RESUELTO (sesión 6): 36 participantes (pp. 10 y 16), sin diferencia significativa (p. 16), encuesta n = 35 y 78 % (p. 11), 30 000 USD (p. 6), 1000 USD (pp. 4 y 7); es artículo de congreso (ASEE 2023, Paper ID #37271), sin volumen, páginas ni DOI. Quitados los `[verificar]` de 1.1 y 3.1. Pregunta original: **Markvicka et al. (2023):** 36 estudiantes, sin diferencia significativa, encuesta (n = 35, 78 %), 30 000 USD de un brazo industrial, 1000 USD de los kits.
 - [ ] A-7 **Archivos sin metadatos:** `2010S03C01.pdf`, `2402.17243v1.pdf`, `30-100-1-SP.pdf`, `978-3-642-32527-4_17.pdf`, `P-00W-KW7.pdf` (autores, año, título, revista o editorial, DOI).
 - [ ] A-8 **`s44430-026-00032-6.pdf` (Ntambara):** revista, volumen, artículo, DOI, iniciales de los cuatro autores.
 - [ ] A-9 **Zuiev, Kumar, Wu (Penn State Erie), Medel, Gunardi, Fernández Panadero:** revista o editorial, páginas, año, autores faltantes.
@@ -53,15 +53,15 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 
 ## D. Discrepancias abiertas (resolver con los PDF, C-1)
 
-- [ ] Suhaeb: 85 a 92 ms (informe) frente a 85 a 110 ms (S4).
-- [ ] Monroy Moya: 2024 (referencia y 4.x), 2025 (S4 y S5), 2026 (S0 y 1.1).
-- [ ] Las dos tesis (ESPE con uArm; UPS con xArm 1S) se mezclaron en NotebookLM y Gemini; se usó la atribución del informe.
+- [x] (resuelto S6) Suhaeb: 85 a 92 ms (informe) frente a 85 a 110 ms (S4).
+- [x] (resuelto S6: es 2026) Monroy Moya: 2024 (referencia y 4.x), 2025 (S4 y S5), 2026 (S0 y 1.1).
+- [x] (resuelto S6) Las dos tesis (ESPE con uArm; UPS con xArm 1S) se mezclaron en NotebookLM y Gemini; se usó la atribución del informe.
 - [ ] Dang: MQTT en el Abstract y en 3.3, Blynk en la sección 2.
-- [ ] Atribuciones por inferencia de Gemini: aforo de la UPS (Llerena y Salazar) y 36 participantes (Markvicka).
+- [x] (resuelto S6: aforo en p. 3 y 36 participantes en pp. 10 y 16) Atribuciones por inferencia de Gemini: aforo de la UPS (Llerena y Salazar) y 36 participantes (Markvicka).
 
 ## E. Edición de `informe.md` (míos, con `edit_file`, previo bk `informe 10.md`)
 
-- [~] E-1 Aplicar los resultados de A-1 a A-13 y B-1 a B-5 (quitar `[verificar]` y `[cita pendiente]` según corresponda). Parcial: A-11, A-12 y A-13 ya aplicados en el lote 5; faltan A-1 a A-10 y B-1 a B-5.
+- [~] E-1 Aplicar los resultados de A-1 a A-13 y B-1 a B-5 (quitar `[verificar]` y `[cita pendiente]` según corresponda). Parcial: A-11, A-12 y A-13 aplicados en el lote 5; A-1 a A-6 aplicados en la sesión 6 (bk `informe 13.md`); faltan A-7 a A-10 y B-1 a B-5.
 - [x] E-2 **Prioridad 3, referencias:** hecho en la sesión 5 (bk `informe 11.md`). *Robotic arm with vision* pasó a **Valk (2026)** (Laurens Valk, «Updated: March 23, 2026», © 2026 Pybricks). Pybricks queda así: a = BLE broadcast/observe, b = Mediciones con sniffer, c = Motor, d = Use your phone. Citas del texto actualizadas.
 - [x] E-3 Quitar material interno: hecho en la sesión 5 (lote 6 parcial; bk `informe 12.md`): bloque «Estado del borrador», notas «Verificar contra los trabajos completos» de las Tablas 1 y 5, línea meta de la sección 3 y fila «Ambiental». Siguen sin tocar las notas internas de la sección 6 (referencias), de la guía APA y del anexo de acrónimos («Actualizar a medida que se redacte…»); quitarlas al final, cuando se cierre la verificación.
 - [ ] E-4 Figuras 1 y 2 como diagramas reales; formato APA 7 de tablas y figuras (ver sección G para el detalle de las imágenes).
@@ -125,10 +125,30 @@ Refs: `informe_img.md` (19 fichas; todas las anclas coinciden con el texto vigen
 - [x] Los tres archivos de trabajo (`contexto22.md`, `resumen_22.md` sección 12 y esta bitácora) quedaron actualizados.
 
 **Lo que sigue, en orden** (siguiente respaldo: `informe 13.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
-- [ ] H-1 **Verificar con el cuaderno** (prompts V1 a V10 en `contexto22.md`, sección 7), de a una y pegando cada respuesta: V1 Suhaeb (A-1), V2 Monroy Moya (A-2), V3 y V4 tesis ESPE y UPS (A-3, A-4), V5 Intisar (A-5), V6 Markvicka (A-6), V7 a V10 metadatos (A-7 a A-10). Tras cada una, decidir y marcar la bitácora; aplicar en un lote.
+- [~] H-1 (V1 a V6 hechos en la sesión 6; quedan V7 a V10) **Verificar con el cuaderno** (prompts V1 a V10 en `contexto22.md`, sección 7), de a una y pegando cada respuesta: V1 Suhaeb (A-1), V2 Monroy Moya (A-2), V3 y V4 tesis ESPE y UPS (A-3, A-4), V5 Intisar (A-5), V6 Markvicka (A-6), V7 a V10 metadatos (A-7 a A-10). Tras cada una, decidir y marcar la bitácora; aplicar en un lote.
 - [~] H-2 **Resto del lote 6, limpieza interna** (E-6 en parte, E-7, E-8, E-9, E-10). Ya hecho: E-3 (bloque «Estado del borrador», notas «Verificar…», línea meta de la sección 3 y fila «Ambiental») y la frase repetida de *smart sensors*. Falta: compactar 1.1; «Autor pendiente» de Tampere y JRC (conviene esperar a B-5, por si Perplexity da los autores); acrónimos que sobran (ASEE y JRC solo aparecen en referencias; MQTT sí se usa); aclarar 4.1.3 (brazo sin hombro: se necesitan las longitudes reales de los eslabones) y 2.3 (cuántos de los 31 son PDF y cuántos proyectos web: se necesita el dato del usuario).
 - [ ] H-3 **Perplexity** (B-1 a B-5; prompts en `contexto22.md`): PID, definiciones de IA, aforo, aprendizaje activo y metadatos.
 - [ ] H-4 **Tareas del usuario** (C-2 a C-9): institución, carrera, asignatura, docente y fecha; costo real; formato APA y «sustentar» con el docente; video de Pybricks (C-7); README de los cuatro proyectos abiertos (C-8); opcional C-5 y C-6.
 - [ ] H-5 **Lote 7, imágenes** (sección G) y **lote 8, cierre** (E-5, E-11, E-12, E-16, E-17 y revisión de coherencia).
 
 **Marcadores que quedan en `informe.md`** (para buscar con Ctrl+F): `[verificar]`, `[pendiente]`, `[cita pendiente]`, `[Autor pendiente]`, `Autores pendientes` y `s. f.`.
+
+---
+
+## I. Sesión 6 (2-dic-2026): lo hecho y el orden de lo que sigue
+
+**Hecho** (worker `alx_hot`, inicio 20:14, tokens a las 01:14; bk `informe 13.md`)
+- [x] V1 a V6 respondidas por NotebookLM y aplicadas a `informe.md` (A-1 a A-6, D resuelta; detalle en `resumen_22.md`, sección 13): Suhaeb 85 a 110 ms según la acción; Monroy Moya (2026) en 13 citas y en la referencia; aforo UPS en la p. 3; 38 a 50 ms quitados de 4.1.7; Intisar y Markvicka sin `[verificar]`; «menos de 80 USD» en 3.3; línea nueva en 2.4.
+- [x] `resumen_22.md` (sección 13), `contexto22.md` (secciones 1, 3, 4, 5, 6 y 7) y esta bitácora actualizados al cierre.
+
+**Cabos sueltos de V1 a V6** (siguiente respaldo: `informe 14.md`)
+- [ ] I-1 **A-19 (nuevo):** buscar de dónde salió el «38 a 50 ms» que se atribuía a Aucapiña e Iza (posible origen: Kumar et al., 38 ms de ida y vuelta, o una respuesta mezclada del cuaderno). Si se halla la fuente correcta, reponer la cifra en 4.1.7 con su cita.
+- [ ] I-2 **A-20 (nuevo):** consulta corta a NotebookLM sobre Markvicka et al. (2023): confirmar el «menos de 200 USD» del kit propio y que los servos de bajo costo limiten la carga útil (1.1, Tabla 1 y Tabla 5).
+- [ ] I-3 **A-21 (nuevo):** abrir la primera página del PDF de Suhaeb y Risal (2024) y confirmar la revista (*JESSI* 5(3), pp. 249-254); confirmar el título exacto de Monroy Moya et al. (2026); buscar el enlace de ASEE (peer.asee.org) para la referencia de Markvicka.
+- [ ] I-4 **E-18 (nuevo):** en 3.1 queda un `[verificar]` suelto después de holgura (Ntambara) y fricción (Intisar; Eiammanussakul y Sangveraphunsiri); revisar con V8 (Ntambara) y una consulta sobre fricción en Intisar.
+- [ ] I-5 La Fig. 6 de Suhaeb (50 ms con 1 usuario y 70 ms con 10) no se usó en el informe; solo agregarla si se lee el gráfico en el PDF.
+
+**Lo que sigue, en orden**
+- [ ] I-6 **V7 a V10** (metadatos; prompts en `contexto22.md`, sección 7), de a uno: archivos sin autor y año (`2010S03C01.pdf`, `2402.17243v1.pdf`, `30-100-1-SP.pdf`, `978-3-642-32527-4_17.pdf`, `P-00W-KW7.pdf`), Ntambara, Zuiev, Kumar, Wu, Medel, Gunardi, Fernández Panadero y Narmadha (A-7 a A-10).
+- [ ] I-7 Resto del lote 6 de limpieza (H-2): compactar 1.1, Tampere y JRC (tras B-5), acrónimos, 4.1.3 y 2.3.
+- [ ] I-8 Perplexity (B-1 a B-5), tareas del usuario (C-2 a C-9), lote 7 (imágenes, sección G) y lote 8 (cierre: E-5, E-11, E-12, E-16, E-17).

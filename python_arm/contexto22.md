@@ -1,6 +1,6 @@
 # Contexto 22: traspaso para continuar en un chat nuevo (22-nov-2026)
 
-**Cómo usar este archivo:** pedir que se lea al iniciar el chat nuevo, junto con `resumen_22.md` (registro de avance y decisiones) y `bitacora_22.md` (lista viva de pendientes). Este archivo es el traspaso: cómo retomar, el estado real de `informe.md`, los datos de las fuentes que no deben perderse, las discrepancias abiertas y los prompts listos para pegar. Actualizado al cierre de la sesión 5 (2-dic-2026). Sesiones: la 1 fue a las 18:39; la 2, 20:06 con tokens a las 01:06; la 3, 21:43 con tokens a las 02:43; la 4 (imágenes), 23:25 con tokens a las 04:25; la 5, 19:43 con tokens a las 00:43 (skill 2 plan, worker `alx_gml`; lote 5 y decisiones sobre Dang y Pybricks).
+**Cómo usar este archivo:** pedir que se lea al iniciar el chat nuevo, junto con `resumen_22.md` (registro de avance y decisiones) y `bitacora_22.md` (lista viva de pendientes). Este archivo es el traspaso: cómo retomar, el estado real de `informe.md`, los datos de las fuentes que no deben perderse, las discrepancias abiertas y los prompts listos para pegar. Actualizado al cierre de la sesión 6 (2-dic-2026). Sesiones: la 1 fue a las 18:39; la 2, 20:06 con tokens a las 01:06; la 3, 21:43 con tokens a las 02:43; la 4 (imágenes), 23:25 con tokens a las 04:25; la 5, 19:43 con tokens a las 00:43 (skill 2 plan, worker `alx_gml`; lote 5 y decisiones sobre Dang y Pybricks); la 6, 20:14 con tokens a las 01:14 (skill 2 plan, worker `alx_hot`; verificación V1 a V6 y lote 6 de verificación).
 
 ---
 
@@ -9,7 +9,7 @@
 1. Leer `E:\University_vault_2026\_skills\_start.md` con el MCP Filesystem, hacer la verificación MCP (`write_file` y `edit_file` sobre `E:\University_vault_2026\Rubbish\section.md`) y elegir la **skill 2 (plan)**. El operator se ignora. Tras listar `_hangar`, responder solo `ok`. El worker es el que indique el mensaje de apertura.
 2. Leer este archivo, `resumen_22.md` y `bitacora_22.md`.
 3. Preguntar al usuario qué trae: respuestas de la sección 7 (verificación en PDF y Perplexity) o resultados de sus tareas.
-4. Cada cambio masivo a `informe.md`: avisar **"cambios masivos, bk necesario"** y esperar el respaldo (siguiente: `informe 13.md`). Aplicar con `edit_file` por lotes, no reescribiendo el archivo. Una pregunta por mensaje, en español y directo.
+4. Cada cambio masivo a `informe.md`: avisar **"cambios masivos, bk necesario"** y esperar el respaldo (siguiente: `informe 14.md`). Aplicar con `edit_file` por lotes, no reescribiendo el archivo. Una pregunta por mensaje, en español y directo.
 5. Al cerrar cada lote, actualizar `resumen_22.md` y marcar la bitácora.
 
 **Herramientas.**
@@ -17,7 +17,7 @@
 - Perplexity (Deep Research, foco Académico) sigue siendo la vía para fuentes externas y metadatos.
 - Si `edit_file` falla con `EPERM` al renombrar un archivo temporal, otro programa (Obsidian, sincronización) tiene el archivo abierto: avisar con el mensaje de `_start.md` y reintentar tras cerrarlo.
 
-**Respaldos del informe.** `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4). `resumen_22 1.md` es el respaldo del resumen. `informe 10.md` es el estado justo antes del lote 5, `informe 11.md` el de justo antes de reordenar Pybricks (Valk) y `informe 12.md` el de justo antes del lote 6 parcial. `informe.md` es el vigente (lotes 1 a 5, Pybricks reordenado y lote 6 parcial). Siguiente respaldo: `informe 13.md`.
+**Respaldos del informe.** `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4). `resumen_22 1.md` es el respaldo del resumen. `informe 10.md` es el estado justo antes del lote 5, `informe 11.md` el de justo antes de reordenar Pybricks (Valk) y `informe 12.md` el de justo antes del lote 6 parcial. `informe.md` es el vigente (lotes 1 a 6, Pybricks reordenado y limpieza parcial). `informe 13.md` es el estado justo antes del lote 6 de verificación (V1 a V6). Siguiente respaldo: `informe 14.md`.
 
 ## 2. El proyecto
 
@@ -33,7 +33,7 @@ Informe universitario (materia investigativa), **puramente teórico y documental
 
 **Reglas.** No inventar datos; lo no verificado se marca `[verificar]`, `[pendiente]`, `[cita pendiente]` o «s. f.». Verificar cada dato contra el PDF antes de entregar.
 
-## 3. Estado de `informe.md` (lotes 1 a 5, Pybricks reordenado y lote 6 parcial)
+## 3. Estado de `informe.md` (lotes 1 a 6: verificación V1 a V6, Pybricks reordenado y limpieza parcial)
 
 Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 a 2.5), 3 Justificación (3.1 a 3.3), 4 Desarrollo (4.1.1 a 4.1.9 con Tablas 2, 3 y 4; 4.2 prototipo; 4.3 propuesta con Figura 2; 4.4 pruebas), 5 Conclusiones y recomendaciones (Tabla 5), 6 Referencias, guía APA y anexo de acrónimos.
 
@@ -45,6 +45,7 @@ Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 
 - **Dang, apellido (sesión 5):** se cita «Dang». Decisión sin certeza total: la portada dice «Dang Phuoc Thinh» y el PDF no marca el apellido; pero el resumen en serbio (p. 106) abrevia «Д.Ф. Тин» y los propios autores se citan como «Cong, V.D.» (convención de la revista: el último nombre como apellido). Si el docente lo pide, cambiar a «Thinh, D. P.» en la referencia y a «Thinh et al.» en el texto.
 - **Pybricks reordenado (sesión 5; bk `informe 11.md`):** *Robotic arm with vision* pasó a **Valk (2026)** (Laurens Valk; «Updated: March 23, 2026»; © 2026 Pybricks; apartado Projects). Referencia: Valk, L. (2026, 23 de marzo). *Robotic arm with vision*. Pybricks. Letras vigentes: a = BLE broadcast/observe, b = Mediciones con sniffer, c = Motor, d = Use your phone. La página no dice nada de motores simultáneos ni de alimentación: el `[pendiente]` de 4.3 queda para ver el video (C-7).
 - **Lote 6 parcial (sesión 5; bk `informe 12.md`):** se quitó el material interno (bloques «Estado del borrador» y «Citas y referencias», notas «Verificar contra los trabajos completos» de las Tablas 1 y 5, línea meta de la sección 3 y fila «Ambiental» de 3.3) y la frase repetida de *smart sensors* en 1.1. Falta el resto: compactar 1.1, «Autor pendiente» de Tampere y JRC (tras Perplexity B-5), acrónimos, 4.1.3 y 2.3. Las notas internas de la sección 6, de la guía APA y del anexo de acrónimos siguen, y se quitan al final.
+- **Lote 6 de verificación (sesión 6; bk `informe 13.md`; respuestas V1 a V6 de NotebookLM):** Suhaeb y Risal con 85 a 110 ms según la acción (85 a 92 ms en los botones de valor; 110 ms en *Reset All*) en 1.1, Tabla 1 y 4.1.8; **Monroy Moya et al. (2026)** unificado en 13 citas y en la referencia (sin `[verificar]`); en 4.1.7 se quitaron los «38 a 50 ms» de Aucapiña e Iza (no están en la tesis); aforo de la UPS en la **p. 3** (3.2); Intisar sin `[verificar]` en la Tabla 5 y «menos de 80 USD» en 3.3; Markvicka sin `[verificar]` en 1.1 y 3.1, con la encuesta de fin de semestre (35 respuestas, 78 %); línea nueva en 2.4 sobre lo verificado contra el PDF.
 - **Imágenes (sesión 4):** el usuario insertó imágenes provisionales (embeds de Obsidian, varias sin pie ni número). Detalle y pendientes en `bitacora_22.md` sección G y `resumen_22.md` sección 11; fichas en `informe_img.md`.
 - **Brecha vigente:** la novedad no es la cámara, ni la PC con visión, ni el puente por separado. Es la combinación hub LEGO 51515 con Pybricks + página web servida por un ESP32 + módulo de visión externo, que no se halló completa en la literatura revisada (búsqueda no sistemática).
 
@@ -78,15 +79,23 @@ Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 
 
 **Respuestas del cuaderno en la sesión 5.** Dang (`1451-20922601093T.pdf`): correspondencia a Vo Duy Cong (Faculty of Mechanical Engineering, HCMUT, congvd@hcmut.edu.vn); palabras clave: Educational Robotics, STEM Education, Robotic Arm, Artificial Intelligence, IoT; el pie de la p. 93 solo trae el membrete de la revista (no se halló el encabezado «D.P. Thinh et al.»); no hay «Cite as»; la lista de referencias trae dos trabajos propios de *FME Transactions* con los autores citados como «Phuong, L.H., Cong, V.D.». Pybricks, *Robotic arm with vision* (agregada como fuente web, https://pybricks.com/project/robot-arm-camera-tracker/): autor Laurens Valk como encabezado sin «por»; «Updated: March 23, 2026»; «© 2026 Pybricks»; título exacto confirmado; nada sobre alimentación ni motores simultáneos.
 
+**Verificado en la sesión 6 (respuestas V1 a V6 del cuaderno).**
+- **Suhaeb y Risal (2024)** (`(249-254)+Implementation+of+ESP32-Based+Web+Host.pdf`): Tabla 1 del artículo: Add/Subtract Box 1 a 3 = 85, 92, 90, 90, 91 y 88 ms; Reset All = 110 ms (más tiempo por el reinicio); Monitoring = 65 ms (datos cada segundo). El texto (sección 3.1) da 85 a 110 ms como promedio según la complejidad. Estabilidad (sección 3.2): hasta 10 usuarios sin degradación notable; la Fig. 6 muestra 50 ms con 1 usuario y 70 ms con 10 (lectura de gráfico, `[verificar]` antes de usar). Revista *JESSI* vol. 5, n.º 3, pp. 249-254, 2024 (sin pasaje; confirmar en la portada).
+- **Monroy Moya, Barrera Prieto y Rojas Sarmiento (2026)** (`118562-118562.pdf`): *Ingeniería e Investigación* 46(2), artículo e118562, edición de agosto de 2026; recibido el 29-ene-2025, aceptado el 6-abr-2026; DOI https://doi.org/10.15446/ing.investig.118562. Título exacto sin confirmar (el informe usa *Computer vision implementation on Raspberry Pi 4 for a 3 DOF robotic arm in object classification by shape and color*). El cuaderno además mostró que este trabajo cita y compara a Intisar (ref. 24, pp. 10 y 11).
+- **Aucapiña e Iza (2019):** `T-ESPEL-MEC-0165.pdf` (tesis) y `ESPEL-MEC-0165-P.pdf` (diapositivas) son la misma tesis; Ney Fernando Aucapiña Garnica y Brayan Iván Iza Guanochanga; ESPE Latacunga, aprobada en enero de 2019; uArm Swift Pro. Páginas: p. 2 (número limitado de módulos), p. 146 y p. 165 (97,28 %, identificación), p. 153 (84,28 %, ensamblado, Tabla 40), p. 159 (2075 USD, Tabla 45). Los «38 a 50 ms» no están en las fuentes (el cuaderno no los encontró; posible origen: Kumar, 38 ms de ida y vuelta).
+- **Llerena y Salazar (2022)** (`UPS-GT003848.pdf`): Anthony Stalin Llerena Buenaño y Marc Jens Salazar Villamar; Universidad Politécnica Salesiana, sede Guayaquil; el aforo limitado por la pandemia, las prácticas en línea y los dos KUKA KR AGILUS están en la p. 3 (sección III, Introducción).
+- **Intisar, Khan, Islam y Masud (2021)** (`TSP_IASC_15482.pdf`): *Computer vision based robotic arm controlled using interactive GUI*, *Intelligent Automation & Soft Computing* 27(2), 533-550, DOI 10.32604/iasc.2021.015482. Limitaciones (p. 548): el brazo ejecuta los movimientos aunque el objeto se caiga y no hay mecanismo de retroalimentación. Costo Tk. 6250, menos de 80 USD (p. 535); pinza con micro servos MG90s, sin sensores de fuerza ni de agarre (p. 535 y p. 548).
+- **Markvicka et al. (2023)** (`Markvicka_et_al-2023-asee.pdf`): artículo de congreso, *2023 ASEE Annual Conference & Exposition*, Paper ID #37271 (sin volumen, páginas ni DOI en el PDF; manuscrito de 21 páginas). 36 participantes con consentimiento (pp. 10 y 16); ANOVA de medidas repetidas, efecto del tipo de tarea no significativo (Wilks' Λ = 0,897, p > 0,05; p. 16); encuesta con n = 35 y 78 % (p. 11); robots industriales de más de 30 000 USD (p. 6); kits comerciales (LEGO Mindstorms, VEX) de más de 1000 USD (pp. 4 y 7). **No consultado todavía:** el «menos de 200 USD» del kit propio y que los servos de bajo costo limiten la carga útil.
+
 **No citadas.** Bera (2026, Electronics For You; video https://www.youtube.com/watch?v=PHznMxfTjuo), Future Internet 18(6), 325 y TeleopLab (arXiv 2509.05547).
 
 ## 5. Discrepancias abiertas (resolver con los PDF)
 
-- Suhaeb: el informe dice 85 a 92 ms; S4 dice 85 a 110 ms con hasta 10 usuarios.
-- Monroy Moya: 2024 (referencia y casi todo el informe), 2025 (S4 y S5) o 2026 (1.1 y S0). Unificar.
-- Las dos tesis (ESPE con uArm, Aucapiña e Iza; UPS con xArm 1S, Llerena y Salazar) se mezclaron en NotebookLM y Gemini; el informe usa la atribución propia; confirmar.
-- Intisar: «sigue la rutina aunque el objeto se caiga» quedó `[verificar]` en la Tabla 5.
-- Atribuciones por inferencia (Gemini): aforo de la UPS (Llerena y Salazar, p. 4) y 36 participantes (Markvicka).
+- [Resuelto en la sesión 6: 85 a 92 ms son los botones de valor y 85 a 110 ms todas las acciones; el informe ya lo dice así] Suhaeb: el informe dice 85 a 92 ms; S4 dice 85 a 110 ms con hasta 10 usuarios.
+- [Resuelto en la sesión 6: es 2026; unificado en el informe] Monroy Moya: 2024 (referencia y casi todo el informe), 2025 (S4 y S5) o 2026 (1.1 y S0). Unificar.
+- [Resuelto en la sesión 6: son la misma tesis ESPE y la tesis UPS es otra; atribución confirmada] Las dos tesis (ESPE con uArm, Aucapiña e Iza; UPS con xArm 1S, Llerena y Salazar) se mezclaron en NotebookLM y Gemini; el informe usa la atribución propia; confirmar.
+- [Resuelto en la sesión 6: texto confirmado en la p. 548] Intisar: «sigue la rutina aunque el objeto se caiga» quedó `[verificar]` en la Tabla 5.
+- [Resuelto en la sesión 6: aforo UPS en la p. 3; 36 participantes de Markvicka confirmados en pp. 10 y 16] Atribuciones por inferencia (Gemini): aforo de la UPS (Llerena y Salazar, p. 4) y 36 participantes (Markvicka).
 - Dang: MQTT (Abstract y 3.3) o Blynk (sección 2): contradicción interna del artículo, sin resolver. Resuelto en la sesión 5: se cita «Dang»; número 1; interfaz local por USB; modelo de cámara no indicado. Resuelto también: Pybricks pasó a Valk (2026).
 - Metadatos sin verificar: Ntambara, Zuiev, Oliveira (autores y año), Wu (autores), Cho y Vieira (títulos), Kumar (páginas), Gunardi, Fernández Panadero, Medel (revista). Resueltos: Capaldi, Shah, Dang y Pybricks (Valk).
 
@@ -94,7 +103,7 @@ Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 
 
 Lista completa y viva en `bitacora_22.md` (bloques A a F). Orden recomendado:
 
-1. **Verificar en los PDF** (prompts V1 a V11, sección 7); aplicar el resultado al informe con `informe 13.md`. Orden sugerido: V1 (Suhaeb), V2 (Monroy Moya), V3 y V4 (tesis), V5 y V6 (Intisar, Markvicka), V7 a V10 (metadatos). V11 ya se resolvió (Dang, Capaldi y Shah). Hechos en la sesión 5: apellido de Dang y atribución de Pybricks.
+1. **Verificar en los PDF** (prompts V1 a V11, sección 7). **V1 a V6 y V11 ya hechos** (V1 a V6 en la sesión 6); quedan **V7 a V10**. Aplicar el resultado al informe con `informe 14.md`. Orden sugerido: V1 (Suhaeb), V2 (Monroy Moya), V3 y V4 (tesis), V5 y V6 (Intisar, Markvicka), V7 a V10 (metadatos). V11 ya se resolvió (Dang, Capaldi y Shah). Hechos en la sesión 5: apellido de Dang y atribución de Pybricks.
 2. **Perplexity** (A3 PID, A4 definiciones de IA, A5 aforo, A6 aprendizaje activo, metadatos B).
 3. **Tareas del usuario:** institución, carrera, asignatura, docente y fecha; costo real del montaje; confirmar con el docente el formato APA y qué significa «sustentar»; ver el video o la página de Pybricks (motores simultáneos y alimentación); verificar los README de los cuatro proyectos abiertos; opcional pero recomendado, medir el retraso orden-movimiento o hacer la prueba mínima de HSV para dar cifras propias al 4.4.
 4. **Prioridad 3 (formato y limpieza):** las letras de Pybricks ya se reordenaron en la sesión 5 (a = BLE broadcast, b = Mediciones, c = Motor, d = Use your phone; *Robotic arm* pasó a Valk, 2026); el material interno ya se quitó en el lote 6 parcial (sesión 5; quedan las notas de la sección 6, la guía APA y el anexo); figuras 1 y 2 como diagramas reales; formato APA 7 de tablas y figuras; acrónimos que sobran; «Autor pendiente» de Tampere y JRC; compactar 1.1; aclarar cómo aplica la fórmula de 4.1.3 a un brazo sin hombro; aclarar en 2.3 cuántos de los 31 trabajos son PDF y cuántos proyectos web; sumar Dang y Capaldi a la Tabla 5 si aportan.
@@ -103,7 +112,9 @@ Lista completa y viva en `bitacora_22.md` (bloques A a F). Orden recomendado:
 
 **Cierre común (NotebookLM o Gemini), al final de cada pregunta:** *Responde solo con lo que está en las fuentes. Indica archivo PDF exacto (no «Fuente N»), autor, año y página o sección. Si no está, escribe 'no está en las fuentes'. No inventes.* No nombrar secciones del informe (el cuaderno no las ve).
 
-**V1 (Suhaeb).** Sobre Suhaeb y Risal (2024): ¿el tiempo de respuesta de los botones es de 85 a 92 ms o de 85 a 110 ms con hasta 10 usuarios? Copia el pasaje y la tabla, y dame revista, volumen, número, páginas y año.
+**Estado de los prompts (sesión 6):** V1 a V6 respondidos y aplicados; quedan V7 a V10 (V11 se resolvió antes). V3 incluía por error los «38 a 50 ms», que no son de esa tesis.
+
+**V1 (Suhaeb) [hecho].** Sobre Suhaeb y Risal (2024): ¿el tiempo de respuesta de los botones es de 85 a 92 ms o de 85 a 110 ms con hasta 10 usuarios? Copia el pasaje y la tabla, y dame revista, volumen, número, páginas y año.
 
 **V2 (Monroy Moya).** Sobre el trabajo de Monroy Moya et al. (visión con Raspberry Pi 4 y brazo de 3 GDL): año, revista, volumen, número, fechas de recepción y publicación, y DOI.
 
