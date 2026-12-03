@@ -1,6 +1,6 @@
 # Bitácora de pendientes: `informe.md` (22-nov-2026)
 
-**Estado:** `informe.md` ya incluye los lotes 1 a 4 (lote 4 = Dang, Capaldi y Shah). Respaldo previo al lote 4: `informe 9.md`. Antes de otro cambio masivo: pedir `informe 10.md`. **Sesión 4 (23-nov, worker `alx_hot`):** el usuario insertó imágenes provisionales en `informe.md` (varias sin pie ni número) y decidió no aplicar por ahora los cambios hallados; todo lo pendiente de esa sesión está en la sección G y en las líneas marcadas «S4» de A y E. Detalle en `resumen_22.md`, sección 11.
+**Estado:** `informe.md` ya incluye los lotes 1 a 4 (lote 4 = Dang, Capaldi y Shah). Respaldo previo al lote 4: `informe 9.md`. Lote 5 aplicado (bk `informe 10.md`) y Pybricks reordenado (bk `informe 11.md`); siguiente respaldo: `informe 12.md`. Antes de otro cambio masivo: pedir `informe 12.md`. **Sesión 4 (23-nov, worker `alx_hot`):** el usuario insertó imágenes provisionales en `informe.md` (varias sin pie ni número) y decidió no aplicar por ahora los cambios hallados; todo lo pendiente de esa sesión está en la sección G y en las líneas marcadas «S4» de A y E. Detalle en `resumen_22.md`, sección 11. **Sesión 5 (2-dic, worker `alx_gml`, inicio 19:43, tokens a las 00:43):** lote 5 aplicado, Dang citado como «Dang», Pybricks reordenado con Valk (2026); detalle en `resumen_22.md`, sección 12, y orden de lo que sigue en la sección H de esta bitácora.
 **Reglas:** no inventar datos; lo no verificado queda `[verificar]`, `[pendiente]` o "s. f."; avisar "cambios masivos, bk necesario" antes de editar.
 **Cierre común para consultas a NotebookLM, Gemini o Perplexity:** *Responde solo con lo que está en las fuentes. Indica archivo PDF exacto (no «Fuente N»), autor, año y página o sección. Si no está, escribe 'no está en las fuentes'. No inventes.* Para Perplexity: *Para cada fuente dame autor(es), año, título, revista o editorial, DOI o URL, y página o sección. No inventes; si no puedes confirmar un dato, escribe no confirmado.*
 
@@ -20,7 +20,7 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 - [ ] A-8 **`s44430-026-00032-6.pdf` (Ntambara):** revista, volumen, artículo, DOI, iniciales de los cuatro autores.
 - [ ] A-9 **Zuiev, Kumar, Wu (Penn State Erie), Medel, Gunardi, Fernández Panadero:** revista o editorial, páginas, año, autores faltantes.
 - [ ] A-10 **Narmadha et al. (2022):** páginas exactas del cap. 15 y DOI.
-- [~] A-11 **Dang et al. (2026):** autores (orden), volumen, número (1), páginas y DOI confirmados (S4). La ruta de visión quedó respaldada: portátil con webcam integrada o cámara USB externa, interfaz local por USB y web por MQTT; el modelo de cámara no se indica. Falta decidir la forma APA del primer autor: la portada dice «Dang Phuoc Thinh» pero el encabezado del PDF dice «D.P. Thinh et al.» (S4).
+- [x] A-11 **Dang et al. (2026):** autores (orden), volumen, número (1), páginas y DOI confirmados. Primer autor: se cita **Dang** (decidido en la sesión 5): la portada dice «Dang Phuoc Thinh», la convención vietnamita pone el apellido primero y el PDF no marca otro apellido. NotebookLM no encontró el encabezado «D.P. Thinh et al.»; solo el resumen en serbio abrevia «Д.Ф. Тин». Ruta de visión: portátil con webcam integrada o cámara USB externa, interfaz local por USB y web por MQTT; modelo de cámara no indicado.
 - [x] A-12 **Capaldi (2024):** confirmado en la página de PeerJ (S4): *PeerJ Computer Science* 10:e1826, DOI 10.7717/peerj-cs.1826, CC BY 4.0. Tabla 2 completa (segmentos 2, 3 y 4 = 20,0, 2,01 y 1,56 ms). El artículo no indica el tamaño del modelo YOLOv8 (116 imágenes, 50 épocas): dejarlo como «no indicado». Quitar los `[verificar]` de la referencia y de 4.1.7.
 - [x] A-13 **Shah y Arockia Doss (2026):** confirmado (S4): Ronit Shah y Arockia Selvakumar Arockia Doss, *EPJ Web of Conferences* 355, 01001, 3-mar-2026, DOI 10.1051/epjconf/202635501001, CC BY 4.0; el punto de acceso Wi-Fi, los sliders, los WebSockets, la latencia menor a 150 ms y la parada de emergencia aparecen en el PDF. Quitar el `[verificar]` de la referencia.
 - [ ] A-15 **(S4) Tzompantzi et al. (2019):** abrir el PDF en IJSR (https://www.ijsr.net/getabstract.php?paperid=ART20196990) y confirmar las Figs. 9 y 10 (RSSI) y el número de repeticiones del Wireshark. Datos de la referencia ya confirmados: *IJSR* 8(4), abril de 2019, pp. 775-780, DOI 10.21275/ART20196990.
@@ -47,7 +47,7 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 - [ ] C-4 Confirmar con el docente el formato de la guía APA y si APA 7 es definitivo.
 - [ ] C-5 Medir el retraso orden-movimiento del prototipo (opcional, recomendado para el 4.4).
 - [ ] C-6 Prueba mínima de HSV de la pelota roja sobre la base café desde foto o video, con ángulos predichos por la tabla de calibración (opcional, recomendado: 4.4 hoy no tiene cifras propias).
-- [ ] C-7 Ver el video o la página del proyecto de Pybricks (*Robotic arm with vision*) y anotar si los motores se mueven a la vez y con qué alimentación (cierra el `[pendiente]` de 4.3).
+- [ ] C-7 Ver el video del proyecto de Valk (2026), *Robotic arm with vision* (la página no dice nada de motores simultáneos ni de alimentación; confirmado en la sesión 5) y anotar si los motores se mueven a la vez y con qué alimentación (cierra el `[pendiente]` de 4.3).
 - [ ] C-8 Verificar los README de los cuatro proyectos abiertos: Johnson (GATT o difusión), osullivp (placa y firmware), GC-TO (función del ESP32), Anton's Mindstorms (título y autor).
 - [ ] C-9 Confirmar con el docente cómo entender «sustentar la implementación de IA» (teórico-documental o con prueba de concepto) y si hace falta adjuntar enlaces de video.
 
@@ -61,8 +61,8 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 
 ## E. Edición de `informe.md` (míos, con `edit_file`, previo bk `informe 10.md`)
 
-- [ ] E-1 Aplicar los resultados de A-1 a A-13 y B-1 a B-5 (quitar `[verificar]` y `[cita pendiente]` según corresponda).
-- [ ] E-2 **Prioridad 3, referencias:** reordenar las letras de Pybricks por título (a = BLE broadcast, b = Mediciones, c = Motor, d = Robotic arm, e = Use your phone; hoy *Robotic arm* es s. f.-a) y actualizar todas las citas del texto.
+- [~] E-1 Aplicar los resultados de A-1 a A-13 y B-1 a B-5 (quitar `[verificar]` y `[cita pendiente]` según corresponda). Parcial: A-11, A-12 y A-13 ya aplicados en el lote 5; faltan A-1 a A-10 y B-1 a B-5.
+- [x] E-2 **Prioridad 3, referencias:** hecho en la sesión 5 (bk `informe 11.md`). *Robotic arm with vision* pasó a **Valk (2026)** (Laurens Valk, «Updated: March 23, 2026», © 2026 Pybricks). Pybricks queda así: a = BLE broadcast/observe, b = Mediciones con sniffer, c = Motor, d = Use your phone. Citas del texto actualizadas.
 - [ ] E-3 Quitar material interno: bloque «Estado del borrador», notas «Verificar contra los trabajos completos», línea meta de 3.3 y fila «Ambiental».
 - [ ] E-4 Figuras 1 y 2 como diagramas reales; formato APA 7 de tablas y figuras (ver sección G para el detalle de las imágenes).
 - [ ] E-5 Sumar Dang y Capaldi a la Tabla 5 si aportan limitaciones o trabajo futuro; revisar 3.3 (Tecnológico) con Capaldi.
@@ -74,8 +74,8 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 - [ ] E-11 4.4: si se hace C-5 o C-6, añadir sus resultados; si no, renombrarlo «Estado del prototipo y plan de validación».
 - [ ] E-12 Revisión final de coherencia (años, conteos, citas cruzadas entre tablas, texto y referencias).
 - [ ] E-13 Actualizar `resumen_22.md` al cerrar cada lote.
-- [ ] E-14 **(S4) Referencias que corregir con lo ya verificado:** Tzompantzi 8(8) → 8(4), pp. 775-780, DOI 10.21275/ART20196990; Rangarajan y Bianchini → agregar 4(6), 74-88; Pybricks (s. f.-a) → quitar el `[verificar]` (autor Laurens Valk, 23-mar-2026); Capaldi y Shah → quitar los `[verificar]` (A-12 y A-13); Dang → decidir «Dang» o «Thinh» y quitar el `[verificar]` del número; Mohammed → ver A-16.
-- [ ] E-15 **(S4) Capaldi y el Wi-Fi:** el artículo dice que el Wi-Fi tiene demasiado retraso para control en tiempo real cuando la PC maneja el robot, y la propuesta del informe usa Wi-Fi (HTTP) hasta el ESP32. Reconocerlo en 4.1.8 o en las limitaciones de 4.3.
+- [~] E-14 **(S4) Referencias que corregir con lo ya verificado.** Lote 5 aplicado: Tzompantzi, Rangarajan, Pybricks a, Capaldi, Shah y número de Dang. Faltan: Mohammed (A-16). Dang queda como «Dang» y Pybricks (s. f.-a) pasó a Valk (2026). Detalle original: Tzompantzi 8(8) → 8(4), pp. 775-780; Rangarajan agregar 4(6), 74-88; Capaldi y Shah sin `[verificar]`.
+- [x] E-15 **(S4) Capaldi y el Wi-Fi:** aplicado en 4.1.8 y 4.3 (lote 5). El artículo dice que el Wi-Fi tiene demasiado retraso para control en tiempo real cuando la PC maneja el robot, y la propuesta usa Wi-Fi (HTTP) hasta el ESP32.
 - [ ] E-16 **(S4) Datos nuevos para el texto:** Rangarajan y Bianchini (YOLO11n-OBB con 540 imágenes, precisión 0,968, recall 0,985, mAP50 0,981, 46,4 ms por cuadro en CPU de 2 núcleos sin GPU, división por imagen y no por utensilio) y Shah y Arockia Doss (YOLOv8-OBB con 9086 imágenes, precisión 94,6 %, recall 92,1 %, mAP@0,5 de 95,3 %) para 4.1.7 y la Tabla 3; Dang (gestos con latencia típica menor a 200 ms) para 4.1.8. Decidir si se agregan. Rangarajan es de una revista de estudiantes: mencionarlo en 2.5 o en las limitaciones.
 - [ ] E-17 **(S4) Nota de Shah:** sus objetivos hablan de asistencia a pacientes y hospitales aunque el título dice «domestic»; revisar que 1.1 no describa el trabajo con más alcance del que tiene.
 
@@ -113,3 +113,22 @@ Refs: `informe_img.md` (19 fichas; todas las anclas coinciden con el texto vigen
 - [ ] G-3.1 Renumerar por orden de aparición: 1.1 (1 y 2), 3.2 (3), 4.1.1 (4), 4.1.5 (5), 4.1.6 (6 y 7), 4.1.8 (8 y 9), 4.1.9 (10), 4.2 (11 y 12), 4.3 (13 y 14), 4.4 (15), y cambiar las citas de texto «Figura 1» y «Figura 2» por los números nuevos.
 - [ ] G-3.2 Agregar una lista de figuras si el docente la pide (ver E-4) y revisar el anexo de acrónimos por si aparecen siglas nuevas en los rótulos.
 - [ ] G-3.3 Antes de insertar cualquier figura de fuente: abrir el PDF, confirmar número y página, revisar la licencia y decidir si se reproduce o se redibuja.
+
+---
+
+## H. Sesión 5 (2-dic-2026): lo hecho y el orden de lo que sigue
+
+**Hecho**
+- [x] Lote 5 (bk `informe 10.md`): Tzompantzi 8(4) pp. 775-780 y DOI; Rangarajan 4(6) 74-88; Capaldi y Shah sin `[verificar]`; Dang 54(1); 4.1.7 con «no indica el tamaño del modelo»; advertencia de Capaldi sobre el Wi-Fi en 4.1.8 y 4.3; Dang en Tablas 1 y 4 y 4.1.9 (interfaz local por USB, MQTT en la web, cámara no especificada).
+- [x] Dang: se cita «Dang» (decisión sin certeza total; el resumen en serbio y las autocitas usan «Thinh» y «Cong» como apellido). Si el docente lo pide: «Thinh, D. P.» y «Thinh et al.».
+- [x] Pybricks: *Robotic arm with vision* pasó a Valk (2026); letras a = BLE broadcast, b = Mediciones, c = Motor, d = Use your phone (bk `informe 11.md`).
+- [x] Los tres archivos de trabajo (`contexto22.md`, `resumen_22.md` sección 12 y esta bitácora) quedaron actualizados.
+
+**Lo que sigue, en orden** (siguiente respaldo: `informe 12.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
+- [ ] H-1 **Verificar con el cuaderno** (prompts V1 a V10 en `contexto22.md`, sección 7), de a una y pegando cada respuesta: V1 Suhaeb (A-1), V2 Monroy Moya (A-2), V3 y V4 tesis ESPE y UPS (A-3, A-4), V5 Intisar (A-5), V6 Markvicka (A-6), V7 a V10 metadatos (A-7 a A-10). Tras cada una, decidir y marcar la bitácora; aplicar en un lote.
+- [ ] H-2 **Lote 6, limpieza interna** (E-3, E-6, E-7, E-8, E-9, E-10; no depende de nada): quitar el bloque «Estado del borrador» (que aún menciona `informe 1.md` a `informe 9.md`), las notas «Verificar contra los trabajos completos», la línea meta de 3.3 y la fila «Ambiental»; compactar 1.1 y quitar la frase repetida de *smart sensors*; «Autor pendiente» de Tampere y JRC; acrónimos que sobran (ASEE, JRC, MQTT si ya no se citan); aclarar 4.1.3 y 2.3.
+- [ ] H-3 **Perplexity** (B-1 a B-5; prompts en `contexto22.md`): PID, definiciones de IA, aforo, aprendizaje activo y metadatos.
+- [ ] H-4 **Tareas del usuario** (C-2 a C-9): institución, carrera, asignatura, docente y fecha; costo real; formato APA y «sustentar» con el docente; video de Pybricks (C-7); README de los cuatro proyectos abiertos (C-8); opcional C-5 y C-6.
+- [ ] H-5 **Lote 7, imágenes** (sección G) y **lote 8, cierre** (E-5, E-11, E-12, E-16, E-17 y revisión de coherencia).
+
+**Marcadores que quedan en `informe.md`** (para buscar con Ctrl+F): `[verificar]`, `[pendiente]`, `[cita pendiente]`, `[Autor pendiente]`, `Autores pendientes` y `s. f.`.
