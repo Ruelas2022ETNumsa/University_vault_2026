@@ -5,10 +5,6 @@
 **Docente:** [pendiente]
 **Fecha:** [pendiente]
 
-> **Estado del borrador (22-nov-2026):** segundo borrador completo (secciones 1 a 6), corregido con las respuestas de NotebookLM S0 a S8 y N22 a N24, las de Gemini A3 a A7 y N22b, y las búsquedas de Perplexity A1, A2 y A8. El informe sustenta de forma teórica cómo integrar visión por computadora e inteligencia artificial (IA) al control de un brazo robótico educativo de 4 articulaciones, y usa como base un prototipo LEGO cuyo control remoto con ESP32 ya funciona (esa parte se entrega en otra materia). No se presentan resultados de IA sobre el brazo, porque no son necesarios en esta materia. Falta pulir con consultas más detalladas y completar los datos marcados `[pendiente]`.
->
-> **Citas y referencias (APA 7):** los datos salen del inventario y de las extracciones de NotebookLM, no de una lectura completa de cada PDF. Donde falta autor o año aparece `[pendiente]`, `[verificar]` o "s. f.". Antes de entregar hay que abrir cada fuente y confirmar autores, año, revista, cifras y ecuaciones. Copias anteriores de este archivo: `informe 1.md` a `informe 9.md`. Pendientes: abrir los PDF para confirmar autores, año, revista y páginas (C1); confirmar en el video del proyecto de Pybricks la alimentación y si los motores se mueven a la vez; verificar los README de los proyectos abiertos citados; datos de institución.
-
 ---
 
 ## 1. Introducción y antecedentes
@@ -25,7 +21,7 @@ Los brazos robóticos que recogen un objeto y lo colocan en otro lugar (*pick an
 
 Estos trabajos coinciden en tres limitaciones que también aplican a este proyecto: la **iluminación** altera la segmentación por color (Anusha et al., 2018; Intisar et al., 2021; Mohammed et al., 2023), la **calibración** entre cámara y brazo se desajusta con el tiempo (Rangarajan y Bianchini, 2026) y la **carga o alimentación** de los servos es limitada (Markvicka et al., 2023; Llerena y Salazar, 2022).
 
-**Plataformas LEGO con cámara.** Existen proyectos de brazos con el hub LEGO Inventor 51515 que siguen una pelota roja con una cámara web (LEGO Ideas, s. f.), y un proyecto de Pybricks con un brazo LEGO SPIKE Prime que usa el celular como cámara (función *smart sensors*), busca un objeto rojo, gira la base hasta centrarlo y lo toma (Valk, 2026). No se encontró un proyecto equivalente con el hub 51515 y cámara de celular. Otros trabajos con LEGO delegan la visión a una computadora externa, porque la cámara del propio robot no tiene la potencia necesaria (Autor [pendiente], s. f.). También hay proyectos abiertos que combinan partes de la arquitectura de este trabajo: un tren LEGO con hub Pybricks controlado por BLE desde un ESP32-S3 que sirve una página web y transmite video de una cámara, sin procesar la imagen (Johnson, 2026); un robot con hub 51515 que detecta y toma un objeto con visión TensorFlow y BLE, sin ESP32 confirmado (osullivp, 2021); un proyecto de la WRO 2026 con hub Inventor y Pybricks, un ESP32 y una cámara OpenMV que detecta bloques de color, sin que se documente la función del ESP32 (GC-TO, 2026); y un ESP32 como intermediario entre un módulo de visión (HuskyLens) y un hub SPIKE Prime (Anton's Mindstorms, 2025). Son repositorios y tutoriales, no literatura arbitrada, y se citan como antecedentes de implementación [verificar en cada README]. Pybricks, un firmware alternativo en MicroPython para los hubs LEGO, ofrece además una función en versión beta llamada *smart sensors*, que permite usar la cámara de un teléfono como sensor conectado al hub (Pybricks, s. f.-d).
+**Plataformas LEGO con cámara.** Existen proyectos de brazos con el hub LEGO Inventor 51515 que siguen una pelota roja con una cámara web (LEGO Ideas, s. f.), y un proyecto de Pybricks con un brazo LEGO SPIKE Prime que usa el celular como cámara (función *smart sensors*, en versión beta; Pybricks, s. f.-d), busca un objeto rojo, gira la base hasta centrarlo y lo toma (Valk, 2026). No se encontró un proyecto equivalente con el hub 51515 y cámara de celular. Otros trabajos con LEGO delegan la visión a una computadora externa, porque la cámara del propio robot no tiene la potencia necesaria (Autor [pendiente], s. f.). También hay proyectos abiertos que combinan partes de la arquitectura de este trabajo: un tren LEGO con hub Pybricks controlado por BLE desde un ESP32-S3 que sirve una página web y transmite video de una cámara, sin procesar la imagen (Johnson, 2026); un robot con hub 51515 que detecta y toma un objeto con visión TensorFlow y BLE, sin ESP32 confirmado (osullivp, 2021); un proyecto de la WRO 2026 con hub Inventor y Pybricks, un ESP32 y una cámara OpenMV que detecta bloques de color, sin que se documente la función del ESP32 (GC-TO, 2026); y un ESP32 como intermediario entre un módulo de visión (HuskyLens) y un hub SPIKE Prime (Anton's Mindstorms, 2025). Son repositorios y tutoriales, no literatura arbitrada, y se citan como antecedentes de implementación [verificar en cada README].
 
 
 ![[Pasted image 20261122233113.png]]
@@ -59,7 +55,7 @@ La Tabla 1 resume los antecedentes más cercanos y qué aporta cada uno.
 | Wildlife Spotter Train (Johnson, 2026) | Cámara en el ESP32-S3 (video MJPEG) | Navegador, Wi-Fi, ESP32-S3, BLE [verificar GATT o difusión], City Hub con Pybricks | Muestra el ESP32 como puente de Wi-Fi a BLE hacia un hub Pybricks; es un tren y no procesa la imagen. |
 | Lego51515 BLE Arduino TensorFlow (osullivp, 2021) | Cámara con TensorFlow | BLE, hub 51515 | Hub 51515 con visión y toma de objeto; no se confirmó ESP32 ni Pybricks. |
 
-*Nota.* Elaboración propia a partir de las fuentes citadas. Verificar contra los trabajos completos.
+*Nota.* Elaboración propia a partir de las fuentes citadas.
 
 ### 1.2 Propósito general del trabajo
 
@@ -113,8 +109,6 @@ Las fuentes se buscaron con una herramienta de búsqueda asistida por IA con fil
 
 ## 3. Justificación del proyecto
 
-> Esta sección responde: ¿por qué se quiere hacer el estudio y para qué servirá? Los argumentos salen de la literatura revisada; los datos de la institución siguen como `[pendiente]` porque no están en ninguna fuente.
-
 ### 3.1 Importancia para la institución
 
 Los brazos robóticos de bajo costo se justifican en la literatura porque acercan la práctica con hardware real a quienes no pueden pagar equipo industrial. Un brazo industrial supera habitualmente los 30 000 USD y los kits comerciales de robótica educativa suelen costar más de 1000 USD, lo que limita cuántas unidades puede comprar una institución (Markvicka et al., 2023). Además, los modelos físicos reales enfrentan al estudiante con fenómenos que la teoría abstracta no muestra, como la holgura de las articulaciones (Ntambara et al., 2026) y la fricción entre eslabones (Intisar et al., 2021; Eiammanussakul y Sangveraphunsiri, 2018) [verificar]. Que el aprendizaje activo con estos modelos sea más efectivo que los métodos pasivos no se pudo respaldar con las fuentes cargadas [cita pendiente: meta-análisis]; los estudios con LEGO y con brazos que aparecen en ellas reportan percepciones favorables y calificaciones sin diferencia significativa frente a tareas tradicionales (Markvicka et al., 2023 [verificar]). Este estudio reúne, en un solo documento, las técnicas de visión e IA que otros trabajos usan con equipo de ese tipo y propone cómo aplicarlas a un brazo armado con un kit LEGO, un ESP32 y un celular.
@@ -138,7 +132,6 @@ Lo que se busca lograr con el informe y para qué servirá. Cada fila se apoya e
 | Científico | Sistematizar una combinación que no aparece en las fuentes revisadas (hub LEGO con Pybricks, página web servida por un ESP32 y módulo de visión o IA externo) y dejar definido un plan de pruebas para evaluarla. |
 | Económico | Aprovechar equipo de bajo costo y reutilizable en lugar de comprar un brazo comercial (Markvicka et al., 2023). Los montajes con visión reportan unos 80 USD (Intisar et al., 2021), de 155 a 164 USD (Monroy Moya et al., 2026) y 2075 USD con un uArm Swift Pro (Aucapiña e Iza, 2019). *[Pendiente: sumar el costo real del montaje.]* |
 | Social | Permitir la práctica a distancia cuando hay aforo limitado (Llerena y Salazar, 2022). |
-| Ambiental | No hay base en las fuentes. Omitir salvo que el docente lo pida. |
 
 ---
 
@@ -349,7 +342,7 @@ La Tabla 5 resume lo que los trabajos revisados señalan como limitación y como
 | Calibración | Deriva de hasta 8 mm entre sesiones al mover cámara o base (Rangarajan y Bianchini, 2026); holgura y desgaste de engranajes (Mohammed et al., 2023). | Reestimar los marcadores cuadro a cuadro (Rangarajan y Bianchini, 2026); calibración continua en línea (Enebuse et al., 2021). |
 | Uso educativo | Falta de programación previa en los estudiantes (Markvicka et al., 2023). | Módulos de aprendizaje asincrónico y coordinación entre teoría y taller (Markvicka et al., 2023; Fernández Panadero et al., 2010). |
 
-*Nota.* Elaboración propia a partir de las fuentes citadas. Verificar contra los trabajos completos.
+*Nota.* Elaboración propia a partir de las fuentes citadas.
 
 ### 5.3 Recomendaciones
 

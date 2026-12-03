@@ -42,7 +42,7 @@ Informe universitario de una materia investigativa:
 - **No inventar datos.** Lo no verificado se marca `[verificar]`, `[pendiente]` o "s. f.".
 - Estilo de citas: **APA 7**, `(Autor, año)`. Aún no es definitivo; confirmar con el docente.
 - Antes de reescribir archivos grandes: avisar **"cambios masivos, bk necesario"** y esperar la copia de respaldo.
-- Respaldos del informe: `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4; el 10, justo antes del lote 5; el 11, justo antes de reordenar Pybricks). Antes de otro cambio masivo: `informe 12.md`.
+- Respaldos del informe: `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4; el 10, justo antes del lote 5; el 11, justo antes de reordenar Pybricks; el 12, justo antes del lote 6 parcial). Antes de otro cambio masivo: `informe 13.md`.
 - Las preguntas pendientes para NotebookLM (A1 a A18), Perplexity (B1 a B10) y las tareas propias (C1 a C6) están en el contexto de sesión; se irán trayendo de a poco según la prioridad. El estado vigente de lo que falta está en `bitacora_22.md`.
 
 ## 4. Decisión sobre "sustentar la implementación de IA"
@@ -165,7 +165,7 @@ La sección 3.2 dice que la materia "requiere sustentar la implementación de IA
 
 - `informe.md` incorpora los lotes 1 a 4: arquitectura única (PC con visión, Wi-Fi al ESP32, BLE de difusión al hub), correcciones de fondo de la prioridad 1, método de la revisión, límites de alimentación, separación entre visión y control (Tabla 4), antecedentes de proyectos abiertos y los tres trabajos nuevos (Dang, Capaldi, Shah).
 - La brecha se reformuló con cautela: ya existen PC con visión y ESP32 en plataformas educativas, hubs LEGO con cámara y ESP32 como puente hacia Pybricks; no se halló la cadena completa.
-- Respaldos `informe 1.md` a `informe 11.md` y `resumen_22 1.md`; siguiente respaldo: `informe 12.md`.
+- Respaldos `informe 1.md` a `informe 12.md` y `resumen_22 1.md`; siguiente respaldo: `informe 13.md`.
 - Bitácora de pendientes en `bitacora_22.md` (verificación en los PDF, Perplexity, tareas del usuario, discrepancias y ediciones).
 - Lo más importante que falta: verificar los datos clave contra los PDF (C1: Suhaeb, Monroy Moya, las dos tesis, Intisar, Markvicka), cerrar los metadatos, datos de institución y costo, la prioridad 3 (formato y limpieza) y, si se puede, una prueba mínima o la medición del retraso para dar cifras propias al 4.4.
 
@@ -228,7 +228,7 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 
 **Numeración sugerida cuando estén todas (por orden de aparición):** 1.1 (1 y 2), 3.2 (3), 4.1.1 (4), 4.1.5 (5), 4.1.6 (6 y 7), 4.1.8 (8 y 9), 4.1.9 (10), 4.2 (11 y 12), 4.3 (13 y 14), 4.4 (15). Hay que cambiar las citas del texto «Figura 1» y «Figura 2» por sus números nuevos. Si el informe se exporta con otra herramienta, convertir los embeds a `![](ruta)`; en Obsidian se puede fijar el tamaño con `![[archivo.png|500]]`.
 
-**Cierre de la sesión:** el usuario no hará ninguno de los cambios mencionados por ahora; todo quedó anotado en `bitacora_22.md`. (Actualizado en la sesión 5: ver sección 12; el siguiente respaldo es `informe 12.md`.)
+**Cierre de la sesión:** el usuario no hará ninguno de los cambios mencionados por ahora; todo quedó anotado en `bitacora_22.md`. (Actualizado en la sesión 5: ver sección 12; el siguiente respaldo es `informe 13.md`.)
 
 ---
 
@@ -246,11 +246,13 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 
 **Decisión 2: Pybricks (bk `informe 11.md`).** La página agregada al cuaderno como fuente web (https://pybricks.com/project/robot-arm-camera-tracker/) muestra a Laurens Valk como autor (encabezado, sin «por»), «Updated: March 23, 2026», «© 2026 Pybricks», apartado Projects y el título exacto «Robotic arm with vision»; el feed del sitio da la misma fecha como publicada. Se cita **Valk (2026)**. Referencia: Valk, L. (2026, 23 de marzo). *Robotic arm with vision*. Pybricks. Las demás se reordenaron por título: a = BLE broadcast/observe, b = Mediciones con sniffer, c = Motor, d = Use your phone. Se actualizaron las citas en 1.1 (dos), Tabla 1, 3.2, 4.1.2 (cuatro), 4.1.8, 4.3 (dos) y la conclusión 1, que quedó en orden alfabético (Johnson, 2026; LEGO Ideas, s. f.; Valk, 2026). La página no dice nada de motores simultáneos ni de alimentación: el `[pendiente]` de 4.3 sigue abierto hasta ver el video (C-7).
 
-**Estado al cierre.** `informe.md` incluye los lotes 1 a 5 y Pybricks reordenado. Las imágenes siguen provisionales (bitácora, sección G). Marcadores que aún quedan en el informe: `[verificar]` en Johnson (GATT o difusión), Intisar (Tabla 5), Markvicka (1.1 y 3.1), Cho y Vieira (4.1.8 y referencias), Oliveira, Wu, Monroy Moya (año), Ntambara, Zuiev, Kumar (páginas), el cubo y la base (3.2) y los README de los cuatro proyectos abiertos; `[pendiente]` en autores, institución, costo, fechas, vídeo de Pybricks (4.3), Fernández Panadero, Gunardi, Medel, JRC y Tampere; `[cita pendiente]` en PID (4.1.4), definiciones de IA (4.1.7), tabla de píxeles a ángulos (4.1.6) y documentación de Espressif (4.1.8). El bloque «Estado del borrador» del inicio todavía dice «informe 1.md a informe 9.md» (se limpia en el lote 6).
+**Estado al cierre.** `informe.md` incluye los lotes 1 a 5 y Pybricks reordenado. Las imágenes siguen provisionales (bitácora, sección G). Marcadores que aún quedan en el informe: `[verificar]` en Johnson (GATT o difusión), Intisar (Tabla 5), Markvicka (1.1 y 3.1), Cho y Vieira (4.1.8 y referencias), Oliveira, Wu, Monroy Moya (año), Ntambara, Zuiev, Kumar (páginas), el cubo y la base (3.2) y los README de los cuatro proyectos abiertos; `[pendiente]` en autores, institución, costo, fechas, vídeo de Pybricks (4.3), Fernández Panadero, Gunardi, Medel, JRC y Tampere; `[cita pendiente]` en PID (4.1.4), definiciones de IA (4.1.7), tabla de píxeles a ángulos (4.1.6) y documentación de Espressif (4.1.8). El bloque «Estado del borrador» del inicio ya se quitó en el lote 6 parcial.
+
+**Lote 6 parcial (bk `informe 12.md`).** Se quitó el material interno del informe: el bloque «Estado del borrador» y el de «Citas y referencias» (que aún mencionaban `informe 1.md` a `informe 9.md`), la nota «Verificar contra los trabajos completos» de las Tablas 1 y 5, la línea meta de la sección 3 y la fila «Ambiental» de 3.3 (el esquema del docente lista el impacto ambiental como uno más; omitirlo es una decisión a confirmar con él). En 1.1 se eliminó la frase repetida de *smart sensors* y la mención que queda lleva su cita (Pybricks, s. f.-d). No se tocó: compactar 1.1, «Autor pendiente» de Tampere y JRC (esperar a Perplexity B-5), acrónimos, 4.1.3 y 2.3; ni las notas internas de la sección 6, de la guía APA y del anexo de acrónimos.
 
 **Qué sigue (en este orden).**
-1. **Verificación con el cuaderno** (prompts en `contexto22.md`, sección 7): V1 Suhaeb (85-92 o 85-110 ms), V2 Monroy Moya (año, revista, DOI), V3 y V4 (las dos tesis), V5 y V6 (Intisar y Markvicka), V7 a V10 (metadatos). El usuario pega cada respuesta y se decide y aplica por partes, con `informe 12.md`.
-2. **Lote 6, limpieza interna** (no depende de nada): quitar el bloque «Estado del borrador», las notas «Verificar contra los trabajos completos», la línea meta de 3.3 y la fila «Ambiental»; compactar 1.1 y quitar la frase repetida de *smart sensors*; «Autor pendiente» de Tampere y JRC; acrónimos que sobran; aclarar 4.1.3 (brazo sin hombro) y 2.3 (PDF frente a proyectos web).
+1. **Verificación con el cuaderno** (prompts en `contexto22.md`, sección 7): V1 Suhaeb (85-92 o 85-110 ms), V2 Monroy Moya (año, revista, DOI), V3 y V4 (las dos tesis), V5 y V6 (Intisar y Markvicka), V7 a V10 (metadatos). El usuario pega cada respuesta y se decide y aplica por partes, con `informe 13.md`.
+2. **Resto del lote 6:** compactar 1.1; «Autor pendiente» de Tampere y JRC (tras Perplexity B-5); acrónimos que sobran (ASEE y JRC solo aparecen en referencias); aclarar 4.1.3 (brazo sin hombro) y 2.3 (PDF frente a proyectos web).
 3. **Perplexity** (A3 PID, A4 IA, A5 aforo, A6 aprendizaje activo, metadatos B).
 4. **Tareas del usuario** (C-2 a C-9): institución, carrera, asignatura, docente y fecha; costo real; qué significa «sustentar»; ver el video de Pybricks; README de los cuatro proyectos; opcional la prueba mínima HSV o medir el retraso.
 5. **Lote 7, imágenes** (pies APA, citas en el texto, unir las de 4.1.9, figuras propias, renumerar) y **lote 8, cierre** (E-16 con datos nuevos de Rangarajan y Shah, 4.4, revisión de coherencia).

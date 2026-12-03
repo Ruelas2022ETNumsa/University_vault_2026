@@ -9,7 +9,7 @@
 1. Leer `E:\University_vault_2026\_skills\_start.md` con el MCP Filesystem, hacer la verificación MCP (`write_file` y `edit_file` sobre `E:\University_vault_2026\Rubbish\section.md`) y elegir la **skill 2 (plan)**. El operator se ignora. Tras listar `_hangar`, responder solo `ok`. El worker es el que indique el mensaje de apertura.
 2. Leer este archivo, `resumen_22.md` y `bitacora_22.md`.
 3. Preguntar al usuario qué trae: respuestas de la sección 7 (verificación en PDF y Perplexity) o resultados de sus tareas.
-4. Cada cambio masivo a `informe.md`: avisar **"cambios masivos, bk necesario"** y esperar el respaldo (siguiente: `informe 12.md`). Aplicar con `edit_file` por lotes, no reescribiendo el archivo. Una pregunta por mensaje, en español y directo.
+4. Cada cambio masivo a `informe.md`: avisar **"cambios masivos, bk necesario"** y esperar el respaldo (siguiente: `informe 13.md`). Aplicar con `edit_file` por lotes, no reescribiendo el archivo. Una pregunta por mensaje, en español y directo.
 5. Al cerrar cada lote, actualizar `resumen_22.md` y marcar la bitácora.
 
 **Herramientas.**
@@ -17,7 +17,7 @@
 - Perplexity (Deep Research, foco Académico) sigue siendo la vía para fuentes externas y metadatos.
 - Si `edit_file` falla con `EPERM` al renombrar un archivo temporal, otro programa (Obsidian, sincronización) tiene el archivo abierto: avisar con el mensaje de `_start.md` y reintentar tras cerrarlo.
 
-**Respaldos del informe.** `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4). `resumen_22 1.md` es el respaldo del resumen. `informe 10.md` es el estado justo antes del lote 5 y `informe 11.md` el de justo antes de reordenar Pybricks (Valk). `informe.md` es el vigente (lotes 1 a 5 y Pybricks reordenado). Siguiente respaldo: `informe 12.md`.
+**Respaldos del informe.** `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4). `resumen_22 1.md` es el respaldo del resumen. `informe 10.md` es el estado justo antes del lote 5, `informe 11.md` el de justo antes de reordenar Pybricks (Valk) y `informe 12.md` el de justo antes del lote 6 parcial. `informe.md` es el vigente (lotes 1 a 5, Pybricks reordenado y lote 6 parcial). Siguiente respaldo: `informe 13.md`.
 
 ## 2. El proyecto
 
@@ -33,7 +33,7 @@ Informe universitario (materia investigativa), **puramente teórico y documental
 
 **Reglas.** No inventar datos; lo no verificado se marca `[verificar]`, `[pendiente]`, `[cita pendiente]` o «s. f.». Verificar cada dato contra el PDF antes de entregar.
 
-## 3. Estado de `informe.md` (lotes 1 a 5 y Pybricks reordenado)
+## 3. Estado de `informe.md` (lotes 1 a 5, Pybricks reordenado y lote 6 parcial)
 
 Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 a 2.5), 3 Justificación (3.1 a 3.3), 4 Desarrollo (4.1.1 a 4.1.9 con Tablas 2, 3 y 4; 4.2 prototipo; 4.3 propuesta con Figura 2; 4.4 pruebas), 5 Conclusiones y recomendaciones (Tabla 5), 6 Referencias, guía APA y anexo de acrónimos.
 
@@ -44,6 +44,7 @@ Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 
 - **Lote 5 (sesión 5; bk `informe 10.md`; solo datos ya verificados):** Tzompantzi (referencia: IJSR 8(4), pp. 775-780, DOI 10.21275/ART20196990); Rangarajan y Bianchini (4(6), 74-88); Capaldi y Shah sin `[verificar]`; Dang 54(1); 4.1.7 con «el artículo no indica el tamaño del modelo YOLOv8»; Capaldi advierte que el Wi-Fi tiene demasiado retraso para control en tiempo real (reconocido en 4.1.8 y en una viñeta nueva de 4.3); Tablas 1 y 4 y 4.1.9: Dang con interfaz local por USB, MQTT en la web y cámara integrada o USB (modelo no indicado).
 - **Dang, apellido (sesión 5):** se cita «Dang». Decisión sin certeza total: la portada dice «Dang Phuoc Thinh» y el PDF no marca el apellido; pero el resumen en serbio (p. 106) abrevia «Д.Ф. Тин» y los propios autores se citan como «Cong, V.D.» (convención de la revista: el último nombre como apellido). Si el docente lo pide, cambiar a «Thinh, D. P.» en la referencia y a «Thinh et al.» en el texto.
 - **Pybricks reordenado (sesión 5; bk `informe 11.md`):** *Robotic arm with vision* pasó a **Valk (2026)** (Laurens Valk; «Updated: March 23, 2026»; © 2026 Pybricks; apartado Projects). Referencia: Valk, L. (2026, 23 de marzo). *Robotic arm with vision*. Pybricks. Letras vigentes: a = BLE broadcast/observe, b = Mediciones con sniffer, c = Motor, d = Use your phone. La página no dice nada de motores simultáneos ni de alimentación: el `[pendiente]` de 4.3 queda para ver el video (C-7).
+- **Lote 6 parcial (sesión 5; bk `informe 12.md`):** se quitó el material interno (bloques «Estado del borrador» y «Citas y referencias», notas «Verificar contra los trabajos completos» de las Tablas 1 y 5, línea meta de la sección 3 y fila «Ambiental» de 3.3) y la frase repetida de *smart sensors* en 1.1. Falta el resto: compactar 1.1, «Autor pendiente» de Tampere y JRC (tras Perplexity B-5), acrónimos, 4.1.3 y 2.3. Las notas internas de la sección 6, de la guía APA y del anexo de acrónimos siguen, y se quitan al final.
 - **Imágenes (sesión 4):** el usuario insertó imágenes provisionales (embeds de Obsidian, varias sin pie ni número). Detalle y pendientes en `bitacora_22.md` sección G y `resumen_22.md` sección 11; fichas en `informe_img.md`.
 - **Brecha vigente:** la novedad no es la cámara, ni la PC con visión, ni el puente por separado. Es la combinación hub LEGO 51515 con Pybricks + página web servida por un ESP32 + módulo de visión externo, que no se halló completa en la literatura revisada (búsqueda no sistemática).
 
@@ -93,10 +94,10 @@ Estructura: 1 Introducción y antecedentes (1.1, 1.2; Tabla 1), 2 Objetivo (2.1 
 
 Lista completa y viva en `bitacora_22.md` (bloques A a F). Orden recomendado:
 
-1. **Verificar en los PDF** (prompts V1 a V11, sección 7); aplicar el resultado al informe con `informe 12.md`. Orden sugerido: V1 (Suhaeb), V2 (Monroy Moya), V3 y V4 (tesis), V5 y V6 (Intisar, Markvicka), V7 a V10 (metadatos). V11 ya se resolvió (Dang, Capaldi y Shah). Hechos en la sesión 5: apellido de Dang y atribución de Pybricks.
+1. **Verificar en los PDF** (prompts V1 a V11, sección 7); aplicar el resultado al informe con `informe 13.md`. Orden sugerido: V1 (Suhaeb), V2 (Monroy Moya), V3 y V4 (tesis), V5 y V6 (Intisar, Markvicka), V7 a V10 (metadatos). V11 ya se resolvió (Dang, Capaldi y Shah). Hechos en la sesión 5: apellido de Dang y atribución de Pybricks.
 2. **Perplexity** (A3 PID, A4 definiciones de IA, A5 aforo, A6 aprendizaje activo, metadatos B).
 3. **Tareas del usuario:** institución, carrera, asignatura, docente y fecha; costo real del montaje; confirmar con el docente el formato APA y qué significa «sustentar»; ver el video o la página de Pybricks (motores simultáneos y alimentación); verificar los README de los cuatro proyectos abiertos; opcional pero recomendado, medir el retraso orden-movimiento o hacer la prueba mínima de HSV para dar cifras propias al 4.4.
-4. **Prioridad 3 (formato y limpieza):** las letras de Pybricks ya se reordenaron en la sesión 5 (a = BLE broadcast, b = Mediciones, c = Motor, d = Use your phone; *Robotic arm* pasó a Valk, 2026); quitar material interno (bloque «Estado del borrador», notas «Verificar contra los trabajos completos», línea meta de 3.3 y fila «Ambiental»); figuras 1 y 2 como diagramas reales; formato APA 7 de tablas y figuras; acrónimos que sobran; frase repetida de *smart sensors* en 1.1; «Autor pendiente» de Tampere y JRC; compactar 1.1; aclarar cómo aplica la fórmula de 4.1.3 a un brazo sin hombro; aclarar en 2.3 cuántos de los 31 trabajos son PDF y cuántos proyectos web; sumar Dang y Capaldi a la Tabla 5 si aportan.
+4. **Prioridad 3 (formato y limpieza):** las letras de Pybricks ya se reordenaron en la sesión 5 (a = BLE broadcast, b = Mediciones, c = Motor, d = Use your phone; *Robotic arm* pasó a Valk, 2026); el material interno ya se quitó en el lote 6 parcial (sesión 5; quedan las notas de la sección 6, la guía APA y el anexo); figuras 1 y 2 como diagramas reales; formato APA 7 de tablas y figuras; acrónimos que sobran; «Autor pendiente» de Tampere y JRC; compactar 1.1; aclarar cómo aplica la fórmula de 4.1.3 a un brazo sin hombro; aclarar en 2.3 cuántos de los 31 trabajos son PDF y cuántos proyectos web; sumar Dang y Capaldi a la Tabla 5 si aportan.
 
 ## 7. Prompts listos para pegar
 
