@@ -48,7 +48,8 @@
         "informe_seccion1_introduccion_antecedentes.docx",
         "informe_seccion2_objetivo.docx",
         "informe_seccion3_justificacion.docx",
-        "informe_seccion4_desarrollo_proyecto.docx"
+        "informe_seccion4_desarrollo_proyecto.docx",
+        "respuestas para el informe 2 diciembre.md"
       ]
     },
     "MOC": {
@@ -2158,7 +2159,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1786995074292,
-      "mtime": 1795404237832
+      "mtime": 1796256800681
     },
     "_hangar/template/tpl_dropship.md": {
       "isPinned": false,
@@ -4673,7 +4674,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791168025834,
-      "mtime": 1795404384840
+      "mtime": 1796256879149
     },
     "_PDF/ETN-505": {
       "isPinned": false,
@@ -8760,6 +8761,10 @@
         "ha8.py",
         "ha9.py",
         "informe.md",
+        "informe 13.md",
+        "informe 12.md",
+        "informe 11.md",
+        "informe 10.md",
         "informe 9.md",
         "informe 8.md",
         "informe 7.md",
@@ -8767,13 +8772,9 @@
         "informe 5.md",
         "informe 1.md",
         "informe 2.md",
-        "informe 2 1.md",
         "informe 3.md",
         "informe 4.md",
-        "resumen_21.md",
-        "resumen_21 1.md",
         "resumen_22.md",
-        "resumen_22 1.md",
         "contexto22.md",
         "bitacora_22.md",
         "informe_img.md"
@@ -9321,12 +9322,6 @@
       "ctime": 1795268201291,
       "mtime": 1795268201291
     },
-    "python_arm/informe 2 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795315029013,
-      "mtime": 1795268232685
-    },
     "python_arm/informe 2.md": {
       "isPinned": false,
       "isHidden": false,
@@ -9349,25 +9344,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1795407138669
-    },
-    "python_arm/resumen_21 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795310250522,
-      "mtime": 1795306892022
-    },
-    "python_arm/resumen_21.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795310285357,
-      "mtime": 1795310285358
+      "mtime": 1796261444343
     },
     "python_arm/resumen_22.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795388089574,
-      "mtime": 1795400687209
+      "mtime": 1796261559997
     },
     "python_arm/informe 5.md": {
       "isPinned": false,
@@ -9397,7 +9380,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795391890428,
-      "mtime": 1795402350539
+      "mtime": 1796261583635
     },
     "Untitled 7.md": {
       "isPinned": false,
@@ -9445,13 +9428,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795400362367,
-      "mtime": 1795400362367
-    },
-    "python_arm/resumen_22 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795388089574,
-      "mtime": 1795396958531
+      "mtime": 1796261604836
     },
     "python_arm/informe_img.md": {
       "isPinned": false,
@@ -9937,6 +9914,36 @@
       "isHidden": false,
       "ctime": 1795660753621,
       "mtime": 1795660760302
+    },
+    "python_arm/informe 10.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1795407138669
+    },
+    "python_arm/informe 11.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796255886820
+    },
+    "python_arm/informe 12.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796256183788
+    },
+    "python_arm/informe 13.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796256681528
+    },
+    "respuestas para el informe 2 diciembre.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796262403097,
+      "mtime": 1796262403097
     }
   },
   "showHidden": false,
