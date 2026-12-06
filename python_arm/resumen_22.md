@@ -315,3 +315,28 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 1. **Metadatos que no están en los PDF** (búsqueda web o Perplexity, B-5): revista, volumen y DOI de Ntambara; revista y páginas de Zuiev; páginas de Kumar; revista y año de Medel, Fernández Panadero y Gunardi (nombre completo, volumen y páginas); congreso y DOI de Oliveira; la fuente `978-3-642-32527-4_17.pdf` (sin datos); y qué trabajo del informe es `2402.17243v1.pdf` (EDULEARN23).
 2. **Preguntas N3 a N11 al cuaderno** (prompts en `contexto22.md`, sección 7; orden: N10, N5, N3, N4, N8, N11, N6, N7, N9), de a una, con el cierre común. Cierran, en ese orden: el conteo de fuentes de 2.3 (E-10); la fórmula y el brazo sin hombro de 4.1.3 (E-9, A-16); los datos de Lim y Yilmaz; los de Mohammed, Monroy Moya y la referencia de Anusha; el `[verificar]` suelto de 3.1 (E-18); las portadas de Suhaeb y Monroy Moya (A-21); las figuras de Mada Sanjaya (A-17); Tzompantzi (A-15); y la discrepancia MQTT/Blynk de Dang.
 3. **Resto del lote 6 de limpieza** (compactar 1.1, Tampere y JRC, acrónimos, 4.1.3 y 2.3), **Perplexity** (B-1 a B-4), **tareas del usuario** (C-2 a C-9), **lote 7 (imágenes)** y **lote 8 (cierre)**.
+
+---
+
+## 15. Registro de la sesión 8 (6-dic-2026; inicio 19:13; skill 2 plan; worker `alx_gml`; tokens a las 00:13)
+
+**Alcance.** Se leyó `_start.md`, se hizo la verificación MCP y se activó la skill 2 (plan). Se leyeron `contexto22.md` y `Untitled 11.md` (respuestas del cuaderno a P-1 a P-4 y a una consulta extra sobre la sección 2 de Dang), y luego `informe.md`, `pendientes.md`, `resumen_22.md` y `bitacora_22.md`. Con el respaldo `informe 17.md` hecho por el usuario (mismo tamaño que `informe.md`, 72 792 bytes, estado previo a este lote), se aplicaron **4 ediciones** (lote 6e). Según `pendientes.md`, F2, F6 y F7 ya se habían aplicado a las 19:08 a 19:11 (bk `informe de paso.md`), antes del respaldo.
+
+**Resultados de P-1 a P-4 (NotebookLM; `Untitled 11.md`).**
+- **P-1, Dang:** Blynk **sí aparece**, una sola vez, en la sección 2 (p. 3), como plataforma de la interfaz web; el primer intento del cuaderno dijo «no está» (error; el usuario pasó el párrafo). MQTT: Abstract (p. 1), sección 3.3 y pie de la Fig. 10 (p. 4) y abreviaturas (p. 9). La contradicción interna es real y no se pudo resolver.
+- **P-2, Yilmaz:** la leyenda de la Fig. 5 (p. 6) dice «4.2V Glass Fuse»; las secciones 2.2.4 (p. 7) y 2.2.6 (p. 8) solo dicen «fusible de vidrio». El «fusible de 4,2 A» no tiene respaldo.
+- **P-3, Suhaeb:** la Fig. 6 (p. 253) es lectura visual de un gráfico (50, 60 y 70 ms con 1, 5 y 10 usuarios); el texto no da esas cifras.
+- **P-4, Capaldi:** Fig. 14B con Kp = 0,3 sola, con Ki = 0,003 y con Kd = 2 (objetivo de 45°; lectura de la leyenda); Fig. 4A camino del mensaje y 4B osciloscopio (p. 8); Fig. 1A en la p. 4. El cuaderno dijo que la Tabla 2 no existe en el PDF, lo que contradice la sesión 4: falta abrir el PDF.
+
+**Lote 6e (bk `informe 17.md`; 4 ediciones).**
+- **4.1.9:** Dang ofrece MQTT en su interfaz web, pero la sección 2 del artículo la describe como desarrollada con Blynk IoT (inconsistencia del propio artículo, sin resolver). **Tabla 1:** la celda de Dang agrega «(la sección 2 menciona Blynk IoT)».
+- **4.1.4:** «fusible de 4,2 A» pasa a «fusible de vidrio contra sobrecorriente» (Yilmaz et al., 2025).
+- **4.1.4:** Capaldi (2024) con los valores de la Fig. 14B (Kp = 0,3, Ki = 0,003, Kd = 2, objetivo de 45°, según la leyenda del gráfico).
+- **Sin cambios:** Suhaeb (el informe no usa las cifras de la Fig. 6) y la Tabla 4 (sigue con MQTT).
+
+**Estado al cierre.** `informe.md` incluye los lotes 1 a 6, 6b, 6c, 6d y 6e. Respaldos `informe 1.md` a `informe 17.md`; **siguiente respaldo: `informe 18.md`**. Abiertos de la sección 6 de `pendientes.md`: F1 (Kumar: ¿Wi-Fi o Bluetooth?, 4.1.8), F3 (Markvicka y la cámara), F4 (Intisar 94,6 %) y F5 (rojo contra café en Rangarajan y Bianchini); cada uno necesita su consulta al cuaderno antes de editar.
+
+**Qué sigue (en este orden).**
+1. F1, F3, F4 y F5 (prompts en `pendientes.md`, sección 6), de a uno.
+2. Abrir el PDF de Capaldi y ubicar la Tabla 2 (P-4).
+3. Metadatos que no están en los PDF (P-5 a P-14), citas que faltan (P-15 a P-19), tareas del usuario (P-20 a P-26), limpieza (P-27), datos nuevos de Rangarajan y Shah (P-28), imágenes (P-29) y cierre (P-30).

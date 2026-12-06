@@ -56,7 +56,7 @@ Leyenda: `[ ]` pendiente, `[x]` hecho, `[~]` en curso o parcial.
 - [x] (resuelto S6) Suhaeb: 85 a 92 ms (informe) frente a 85 a 110 ms (S4).
 - [x] (resuelto S6: es 2026) Monroy Moya: 2024 (referencia y 4.x), 2025 (S4 y S5), 2026 (S0 y 1.1).
 - [x] (resuelto S6) Las dos tesis (ESPE con uArm; UPS con xArm 1S) se mezclaron en NotebookLM y Gemini; se usó la atribución del informe.
-- [ ] Dang: MQTT en el Abstract y en 3.3, Blynk en la sección 2 (N9 pendiente: ubicar sección y página de cada mención).
+- [~] Dang: MQTT en el Abstract y en 3.3, Blynk en la sección 2 (p. 3, confirmado en la sesión 8): contradicción interna del artículo, sin resolver; el informe mantiene MQTT y anota la mención de Blynk (4.1.9 y Tabla 1, lote 6e).
 - [x] (resuelto S6: aforo en p. 3 y 36 participantes en pp. 10 y 16) Atribuciones por inferencia de Gemini: aforo de la UPS (Llerena y Salazar) y 36 participantes (Markvicka).
 
 ## E. Edición de `informe.md` (míos, con `edit_file`, previo bk `informe 10.md`)
@@ -169,3 +169,17 @@ Refs: `informe_img.md` (19 fichas; todas las anclas coinciden con el texto vigen
 - [ ] J-4 Resto del lote 6 de limpieza (H-2), Perplexity (B-1 a B-4), tareas del usuario (C-2 a C-9), lote 7 (imágenes, sección G) y lote 8 (cierre).
 - [x] J-6 HECHO (sesión 7, lote 6d, bk `informe 16.md`; N3 a N11 respondidas, 6 ediciones): Mohammed sin «under different illumination conditions» en la referencia (título exacto del PDF); Lim quitado de la confusión rojo/café (3.2 y 4.1.5; no está en la fuente); 3.1 sin Intisar y sin `[verificar]` (Ntambara: la holgura no se midió por separado; Eiammanussakul: fricción minimizada y error por gravedad); 4.1.3 aclara que la fórmula (Ec. 10, a₂ = 105 mm, a₃ = 100 mm, brazo de 5 GDL) es solo ilustrativa para este brazo sin hombro (cierra E-9 y A-16 en parte); 4.1.8 con las 2 pruebas por distancia de Tzompantzi. Cierra I-4 y avanza A-15, A-16, A-17 (Mada Sanjaya: Tabla 1 de calibración, Fig. 4 coordenadas por color p. 3, Fig. 7 red de 20 neuronas p. 4, Fig. 8 ángulos predichos p. 5; Mohammed: Fig. 3 esquema del robot p. 3 y Fig. 8 BGR a HSV p. 5; Tzompantzi: Fig. 9 a 1 m y Fig. 10 a 40 m, p. 5) y la parte de portadas de I-3 (Suhaeb: *JESSI* 5(3), 249-254; título de Monroy Moya confirmado). **Decisiones del usuario:** NO cambiar todavía (a) Dang: MQTT/Blynk (N9: el cuaderno dice que Blynk no aparece en ese PDF; el usuario lo verifica luego con Ctrl+F), (b) Yilmaz: el fusible (la leyenda de la Fig. 5 dice «4.2V Glass Fuse», no 4,2 A; confirmar en la figura) y (c) 2.3 (conteo de fuentes: el cuaderno tiene 34 = 32 PDF, 1 página web y 1 nota de chat de Gemini; se corrige luego). Monroy Moya se mantiene en 2026 (el cuaderno repite 2024 por error). Siguiente respaldo: `informe 17.md`.
 - [x] J-5 (hecho, ver J-6) **Preguntas N3 a N11 al cuaderno** (prompts en `contexto22.md`, sección 7; orden recomendado: N10, N5, N3, N4, N8, N11, N6, N7, N9; se pegan de a una con el cierre común). Qué cierra cada una: N10 → E-10 (conteo de 2.3); N5 → A-16 y E-9 (4.1.3, fórmula y brazo sin hombro); N3 → datos de Lim y Yilmaz (1.1, Tabla 1); N4 → Mohammed, Monroy Moya y referencia de Anusha; N8 → I-4 / E-18 (`[verificar]` suelto de 3.1); N11 → I-3 (portadas de Suhaeb y Monroy Moya); N6 → A-17 (figuras de Mada Sanjaya); N7 → A-15 (Tzompantzi); N9 → D (Dang: MQTT y Blynk) y E-16. Tras cada respuesta: decidir y aplicar con `informe 16.md`.
+
+---
+
+## K. Sesión 8 (6-dic-2026): lo hecho y el orden de lo que sigue
+
+**Hecho** (worker `alx_gml`, inicio 19:13, tokens a las 00:13; bk `informe 17.md`)
+- [x] K-1 **Lote 6e** (4 ediciones; detalle en `resumen_22.md`, sección 15): Dang con la mención de Blynk IoT (sección 2, p. 3) en 4.1.9 y la Tabla 1, manteniendo MQTT; Yilmaz sin «fusible de 4,2 A» (ahora «fusible de vidrio contra sobrecorriente», 4.1.4); Capaldi con Kp = 0,3, Ki = 0,003 y Kd = 2 de la Fig. 14B en 4.1.4 (lectura de la leyenda). Cierra P-1, P-2 y P-3 (sin cambios en el informe) y deja P-4 parcial.
+- [x] K-2 Antes del respaldo (19:08 a 19:11, bk `informe de paso.md`) ya se habían aplicado F2 (84,28 % como ensamblado en la conclusión 1), F6 (holgura de la Tabla 5 atribuida a Ntambara) y F7 (4.1.2 con Pybricks, s. f.-e, y su referencia).
+- [x] K-3 `pendientes.md` (P-1 a P-4 con resultados y estado), `resumen_22.md` (sección 15) y esta bitácora actualizados.
+
+**Lo que sigue, en orden** (siguiente respaldo: `informe 18.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
+- [ ] K-4 **F1, F3, F4 y F5** (sección 6 de `pendientes.md`, con sus prompts), de a uno al cuaderno: F1 Kumar (¿Wi-Fi o Bluetooth clásico? afecta 4.1.8), F3 Markvicka (¿usa cámara? afecta 1.1 y la Tabla 4), F4 Intisar (¿es 94,6 %? afecta 1.1, la Tabla 3 y la conclusión 3), F5 Rangarajan y Bianchini (¿rojo contra café? afecta 3.2 y 4.1.5).
+- [ ] K-5 Abrir el PDF de Capaldi y ubicar la Tabla 2 (el cuaderno dijo que no existe; la sesión 4 la confirmó en PeerJ). Confirmar a ojo Kp, Ki y Kd de la Fig. 14B.
+- [ ] K-6 Metadatos que no están en los PDF (J-1), cabos I-3 y I-5, limpieza (H-2), Perplexity (B-1 a B-4), tareas del usuario (C-2 a C-9), lote 7 (imágenes, sección G) y lote 8 (cierre).
