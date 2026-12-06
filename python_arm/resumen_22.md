@@ -1,6 +1,6 @@
 # Resumen 22 de noviembre de 2026: revisión y refinamiento de `informe.md`
 
-**Hora de inicio de sesión:** 18:39 (sesión 1), 20:06 (sesión 2; los tokens se reestablecen a las 01:06) y 21:43 (sesión 3, worker `alx_gml`; los tokens se reestablecen a las 02:43) y 23:25 (sesión 4, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 04:25) y 19:43 (sesión 5, 2-dic-2026, skill 2 plan, worker `alx_gml`; los tokens se reestablecen a las 00:43) y 20:14 (sesión 6, 2-dic-2026, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 01:14)
+**Hora de inicio de sesión:** 18:39 (sesión 1), 20:06 (sesión 2; los tokens se reestablecen a las 01:06) y 21:43 (sesión 3, worker `alx_gml`; los tokens se reestablecen a las 02:43) y 23:25 (sesión 4, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 04:25) y 19:43 (sesión 5, 2-dic-2026, skill 2 plan, worker `alx_gml`; los tokens se reestablecen a las 00:43) y 20:14 (sesión 6, 2-dic-2026, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 01:14) y 17:52 (sesión 7, 6-dic-2026, skill 2 plan, worker `alx_hot`; los tokens se reestablecen a las 22:52)
 **Bitácora de pendientes:** `bitacora_22.md` (estado vigente de lo que falta)
 **Objetivo del día:** refinar el primer borrador completo del informe (`informe.md`, secciones 1 a 6) y dejarlo listo como trabajo investigativo. Se corrige por una lista de pendientes ordenada por prioridad, de a uno.
 
@@ -42,7 +42,7 @@ Informe universitario de una materia investigativa:
 - **No inventar datos.** Lo no verificado se marca `[verificar]`, `[pendiente]` o "s. f.".
 - Estilo de citas: **APA 7**, `(Autor, año)`. Aún no es definitivo; confirmar con el docente.
 - Antes de reescribir archivos grandes: avisar **"cambios masivos, bk necesario"** y esperar la copia de respaldo.
-- Respaldos del informe: `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4; el 10, justo antes del lote 5; el 11, justo antes de reordenar Pybricks; el 12, justo antes del lote 6 parcial). El 13 es el estado justo antes del lote 6 de verificación (V1 a V6). Antes de otro cambio masivo: `informe 14.md`.
+- Respaldos del informe: `informe 1.md` a `informe 9.md` (el 5 y el 6 son el estado al inicio de la sesión 2; el 7 es posterior al lote 1; el 9 es el estado justo antes del lote 4; el 10, justo antes del lote 5; el 11, justo antes de reordenar Pybricks; el 12, justo antes del lote 6 parcial). El 13 es el estado justo antes del lote 6 de verificación (V1 a V6) y el 14, el estado justo antes del lote 6b de metadatos (V7 a V10 y extras). Antes de otro cambio masivo: `informe 15.md`.
 - Las preguntas pendientes para NotebookLM (A1 a A18), Perplexity (B1 a B10) y las tareas propias (C1 a C6) están en el contexto de sesión; se irán trayendo de a poco según la prioridad. El estado vigente de lo que falta está en `bitacora_22.md`.
 
 ## 4. Decisión sobre "sustentar la implementación de IA"
@@ -278,3 +278,32 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 1. **Prompts V7 a V10** (metadatos): archivos sin autor ni año (`2010S03C01.pdf`, `2402.17243v1.pdf`, `30-100-1-SP.pdf`, `978-3-642-32527-4_17.pdf`, `P-00W-KW7.pdf`), Ntambara, Zuiev, Kumar, Wu, Medel, Gunardi, Fernández Panadero y Narmadha. Los prompts están en `contexto22.md`, sección 7.
 2. **Pequeños cabos de V1 a V6:** abrir la primera página del PDF de Suhaeb (revista); confirmar el título exacto de Monroy Moya; buscar de dónde salió el «38 a 50 ms» (quizá Kumar, 38 ms de ida y vuelta) si se quiere conservar; consulta corta a Markvicka por «menos de 200 USD» del kit propio y «servos de bajo costo limitan la carga» (1.1, Tabla 1 y Tabla 5); enlace de ASEE (peer.asee.org); el `[verificar]` suelto de 3.1 sobre holgura (Ntambara) y fricción (Intisar, Eiammanussakul).
 3. **Resto del lote 6 de limpieza** (compactar 1.1, Tampere y JRC, acrónimos, 4.1.3 y 2.3), **Perplexity** (B-1 a B-5), **tareas del usuario** (C-2 a C-9), **lote 7 (imágenes)** y **lote 8 (cierre)**.
+
+---
+
+## 14. Registro de la sesión 7 (6-dic-2026; inicio 17:52; skill 2 plan; worker `alx_hot`; tokens a las 22:52)
+
+**Alcance.** Se leyó `_start.md`, se hizo la verificación MCP, se activó la skill 2 (plan) y se leyeron `resumen_22.md`, `contexto22.md`, `bitacora_22.md` y las respuestas de NotebookLM del 2-dic (`respuestas para el informe 2 diciembre.md`: V7 a V10 y dos consultas extra). Se aplicó un lote a `informe.md` con `edit_file` (16 ediciones, bk `informe 14.md`) y se actualizaron los tres archivos de trabajo. No se tocaron imágenes ni formato de tablas.
+
+**Resultados de V7 a V10 (NotebookLM, solo primera página de cada PDF).**
+- **V7:** `30-100-1-SP.pdf` = Gunardi y Jumadri, título «Design color sorting with conveyor and robot arm using LEGO Mindstorm NXT» (en el PDF dice «MINDSTROOM»), © 2020 IJATEC-IRIS. `P-00W-KW7.pdf` = Oliveira, Tinoco, Magalhães, Santos y Silva, **2022** (© 2022 IEEE, ISBN 978-1-6654-8217-2), «End-Effectors for Harvesting Manipulators - State Of The Art Review», sin DOI (el informe decía 2021). `2402.17243v1.pdf`: *Proceedings of EDULEARN23* (3 a 5 de julio de 2023), sin autores ni título; no está claro qué trabajo del informe es. `2010S03C01.pdf`: sin autores en V7 (V9 los dio) ni año ni revista. `978-3-642-32527-4_17.pdf`: sin ningún dato.
+- **V8 (Ntambara):** autores en el orden de la portada: Boniface Ntambara, Jean de Dieu Furaha, Gilbert Masengo, Jean Baptiste Niyigaba. Revista, volumen, artículo y DOI **no están en el PDF** (el nombre del archivo coincide con el DOI que dio Perplexity, 10.1007/s44430-026-00032-6, pero sigue sin confirmar).
+- **V9:** Zuiev: Andrii Zuiev, Viktoriia Krylova, Anatolii Hapon, Stanislav Honcharov, 2024 (por el DOI); revista y páginas no están en el PDF. Kumar: Akash Kumar, Akshay Verma, Vikash Pal, Vishal Chaudhary, Ashish Tripathi; *International Journal of Current Engineering and Technology* 16(1), ene-feb de 2026; páginas no están. Wu: Yi (Elisa) Wu, Charlotte de Vries, Melanie Ford, Andres Herrera; informe de proyecto de Penn State Erie con subvención IEEE CSS 2014; **sin año de publicación**. Medel: Kim Gabriel G. Medel, Alexis J. Sevilla, Mariel P. Perez; páginas **78 a 88**; sin año ni revista. Gunardi: 2020, IJATEC-IRIS. Fernández Panadero: Carmen Fernández Panadero, Julio Villena Román, Carlos Delgado Kloos; sin año ni revista (Universidad Carlos III de Madrid).
+- **V10 (Narmadha et al., 2022):** capítulo 15, «Composition of Robotic Arm Control and Color Identification Using Machine Learning Algorithm», **pp. 191 a 199** (el contexto decía 191 a 212), DOI 10.1007/978-981-16-8225-4_15; libro *Computer Vision and Robotics: Proceedings of CVR 2021*, editores Bansal, Engelbrecht y Shukla.
+- **Extra 1 (Markvicka):** el kit cuesta menos de 200 USD, con total de 172 USD en la Tabla 1 del artículo (pp. 3 a 5). Que los servos de bajo costo limiten la carga útil **no está en las fuentes**.
+- **Extra 2 («38 a 50 ms»):** sí están en la tesis de Aucapiña e Iza (2019), `T-ESPEL-MEC-0165.pdf`, p. 164, Cap. VI (Conclusiones): tiempo de inferencia (identificación de imágenes) del modelo MobileNet_0.5_224 con imágenes de 224×224 píxeles. No es latencia de comunicación y Kumar no era el origen. Esto contradice la respuesta de V3 (el cuaderno había dicho que no estaban); se toma el pasaje textual y se pide confirmar la página en el PDF.
+
+**Lote 6b de metadatos (bk `informe 14.md`; 16 ediciones con `edit_file`).**
+- 1.1: se quitó «carga o» y la cita de Markvicka de la limitación de los servos (queda «la alimentación de los servos es limitada», Llerena y Salazar, 2022); Wu et al. pasó a (s. f.).
+- 4.1.7 y Tabla 3: se repuso el tiempo de inferencia de 38 a 50 ms de Aucapiña e Iza (MobileNet_0.5_224, 224×224 píxeles, p. 164).
+- Tabla 5: la fila «Costo» ya no dice que los servos limiten la carga útil; ahora cita los 30 000 USD de un brazo industrial y los 1000 USD de los kits comerciales (Markvicka et al., 2023). Conclusión 3: «la iluminación, la calibración y la alimentación de los servos».
+- Oliveira: 2021 pasó a **2022** en las dos citas (Tabla 5 y recomendación 6) y en la referencia, con los cinco autores, el título y el ISBN (congreso, páginas y DOI pendientes).
+- Referencias: Narmadha (pp. 191-199 y DOI), Ntambara (iniciales B., J. D., G., J. B.), Medel (pp. 78-88), Gunardi (*IJATEC-IRIS*, «LEGO»), Wu (s. f.) y Fernández Panadero con `[verificar año]`.
+- 2.4: se agregó lo verificado contra los PDF.
+
+**Estado al cierre.** `informe.md` incluye los lotes 1 a 6 y el 6b. Respaldos `informe 1.md` a `informe 14.md`; **siguiente respaldo: `informe 15.md`**. Las imágenes siguen provisionales (bitácora, sección G).
+
+**Qué sigue (en este orden).**
+1. **Metadatos que no están en los PDF** (búsqueda web o Perplexity, B-5): revista, volumen y DOI de Ntambara; revista y páginas de Zuiev; páginas de Kumar; revista y año de Medel, Fernández Panadero y Gunardi (nombre completo, volumen y páginas); congreso y DOI de Oliveira; la fuente `978-3-642-32527-4_17.pdf` (sin datos); y qué trabajo del informe es `2402.17243v1.pdf` (EDULEARN23).
+2. **Cabos del usuario:** confirmar en el PDF de Aucapiña e Iza que la p. 164 tiene los 38 a 50 ms; abrir la primera página de Suhaeb (revista) y confirmar el título de Monroy Moya (A-21); y la consulta sobre fricción en Intisar (E-18).
+3. **Resto del lote 6 de limpieza** (compactar 1.1, Tampere y JRC, acrónimos, 4.1.3 y 2.3), **Perplexity** (B-1 a B-4), **tareas del usuario** (C-2 a C-9), **lote 7 (imágenes)** y **lote 8 (cierre)**.
