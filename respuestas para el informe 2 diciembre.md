@@ -131,3 +131,63 @@ A continuación se detalla la información bibliográfica disponible en las fuen
 ---
 # v10
 
+Sobre el capítulo de **R. Narmadha, G. D. Anbarasi Jebaselvi y U. Anitha (2022)**, la información solicitada extraída directamente del libro de actas es la siguiente:
+
+* **Título exacto del capítulo:** **"Composition of Robotic Arm Control and Color Identification Using Machine Learning Algorithm"** (archivo **Computer Vision and Robotics - Proceedings of CVR 2021 -- Jagdish Chand Bansal Andries P Engelbrecht Praveen Kumar -- ( WeLib.gl ).pdf**, Bansal et al., 2022, p. viii / Sección *Contents* y p. 191, Sección *Chapter 15*).
+* **Páginas exactas:** **191–199** (archivo **Computer Vision and Robotics - Proceedings of CVR 2021 -- Jagdish Chand Bansal Andries P Engelbrecht Praveen Kumar -- ( WeLib.gl ).pdf**, Bansal et al., 2022, p. viii–ix / Sección *Contents* y p. 191).
+* **DOI:** **https://doi.org/10.1007/978-981-16-8225-4_15** (DOI del capítulo) y **https://doi.org/10.1007/978-981-16-8225-4** (DOI general del libro) (archivo **Computer Vision and Robotics - Proceedings of CVR 2021 -- Jagdish Chand Bansal Andries P Engelbrecht Praveen Kumar -- ( WeLib.gl ).pdf**, Bansal et al., 2022, p. v, Sección de derechos/ISBN y p. 1).
+* **Editores del libro:** **Jagdish Chand Bansal, Andries Engelbrecht y Praveen Kumar Shukla** (archivo **Computer Vision and Robotics - Proceedings of CVR 2021 -- Jagdish Chand Bansal Andries P Engelbrecht Praveen Kumar -- ( WeLib.gl ).pdf**, Bansal et al., 2022, p. v, Portada de editores).
+* **Título del libro:** ***Computer Vision and Robotics: Proceedings of CVR 2021*** (archivo **Computer Vision and Robotics - Proceedings of CVR 2021 -- Jagdish Chand Bansal Andries P Engelbrecht Praveen Kumar -- ( WeLib.gl ).pdf**, Bansal et al., 2022, p. v, Portada interna).
+
+---
+---
+# extras
+# 1
+
+Sobre el trabajo de **Markvicka et al. (2023)** (archivo PDF exacto: `Markvicka_et_al-2023-asee.pdf`), las respuestas a las preguntas planteadas son las siguientes:
+
+---
+
+### 1. ¿El brazo robótico que diseñaron cuesta menos de 200 USD?
+
+**Sí**, el documento confirma de forma explícita que el kit del brazo robótico ensamblado cuesta menos de **200 USD** (con un costo total desglosado de **172 USD**).
+
+* **Pasaje 1 (Página 3, Sección 1: *Introduction*):**
+  > *"The assembled kit is low-cost (< \$200), easily transportable in a small plastic toolbox, and can be powered utilizing a built-in battery or standard 5V USB cable (< 500 mA) connected to a laptop computer."*
+
+* **Pasaje 2 (Página 4, Sección 3.1: *Hardware architecture*):**
+  > *"The low-cost robotic arm kit, which is priced under \$200, is comprised of a five-degree-of-freedom (DOF) serial robotic arm with a metal frame and a claw end effector (Figure 1)."*
+
+* **Pasaje 3 (Página 5, Table 1: *List of items included in the robotic arm kit*):**
+  En la desglose de precios de los componentes (brazo, microcontrolador, servo shield, controlador de servos, batería USB, cables, caja de herramientas y base acrílica) figura un costo total de **\$172**.
+
+---
+
+### 2. ¿Dice que los servomotores de bajo costo limitan la carga útil que puede levantar el brazo?
+
+**no está en las fuentes**
+
+*(El texto señala únicamente que cada articulación del brazo es impulsada por servomotores digitales con engranajes metálicos y alto torque modelo MG996R, pero no menciona que los servomotores de bajo costo limiten la carga útil que puede levantar el brazo)*.
+
+---
+---
+
+# extras
+# 2
+
+El trabajo que reporta un tiempo de inferencia de **38 a 50 ms** en las fuentes cargadas es la tesis de **Aucapiña e Iza (2019)**.
+
+A continuación se detallan los datos exactos solicitados:
+
+* **Archivo PDF exacto:** `T-ESPEL-MEC-0165.pdf` (Aucapiña e Iza, 2019, p. 1/Portada).
+* **Autores:** Ney Fernando Aucapiña Garnica y Brayan Iván Iza Guanochanga (Aucapiña e Iza, 2019, p. 1/Portada).
+* **Año:** 2019 (Aucapiña e Iza, 2019, p. 1/Portada).
+* **Página y sección:** Página 164, **Capítulo VI: Conclusiones** (Aucapiña e Iza, 2019, p. 164).
+* **Qué mide exactamente:** Mide el **tiempo de inferencia (identificación de imágenes)** del modelo de red neuronal convolucional `mobilenet_0.5_224` (TensorFlow) con imágenes de \\(224 \times 224\\) píxeles para clasificar las piezas/figuras del sistema de visión artificial (Aucapiña e Iza, 2019, p. 164, Capítulo VI: Conclusiones).
+
+---
+
+### Pasaje exacto del texto
+
+> *"Con todo esto presente, se recurrió al modelo MovileNet_0.5_224 debido a su alto grado de fiabilidad en comparación de otros con prestaciones similares, el cual con un dimensionamiento de imagen de 224x224 pixeles y un rango de entrenamiento de red de 0.5, da como resultado un tiempo de inferencia (identificación de imágenes) que oscila entre los 38 y 50 milisegundos (en otros modelos el tiempo incrementaba de manera drástica)."*  
+> (Archivo: `T-ESPEL-MEC-0165.pdf`, Aucapiña e Iza, 2019, p. 164, Capítulo VI: Conclusiones).
