@@ -365,3 +365,22 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 **Lote 6g (bk `informe 19.md`; 3 ediciones).** R-2: Fernández Panadero con referencia completa (*IEEE EDUCON 2010 Conference*, pp. 503-512), 1.1 con «98 % de los estudiantes encuestados (98 de 127), p. 508» y Tabla 5 con la atribución separada. R-1 lo quitó el usuario; R-3 no requirió cambio (Capaldi lista el M2 como CPU). El cuaderno dijo que el 98 % no estaba y sí estaba (III.B.4.d, p. 508).
 
 **Qué sigue.** (1) Metadatos por web (P-5 a P-14, sin bk; siguiente respaldo `informe 20.md`). (2) Tareas del usuario (P-20 a P-24 y R-8). (3) Verificación R-7 (conteo de 2.3). (4) Lote 7 (imágenes, R-1 y R-6) y lote 8 (cierre, R-4 y R-5), con bk.
+
+---
+
+## 17. Registro de la sesión 10 (inicio 23:29 del 6-dic-2026; trabajo hasta el 7-dic; skill 2 plan; tokens a las 04:29)
+
+**Alcance.** Se leyó `_start.md`, se hizo la verificación MCP y se activó la skill 2 (plan). Se leyeron `contexto22.md` y `pendientes.md` y se trabajó la **sección 7 de `pendientes.md`** (hallazgos R-1 a R-9 de la lectura completa de `informe.md`). El usuario creó el respaldo `informe 21.md` y autorizó editar `informe.md` con `edit_file`.
+
+**Lote 6i (bk `informe 21.md`; 5 ediciones).**
+- **R-4:** en 4.1.8, la frase sobre Kumar «revista de menor nivel y no es un brazo» pasó a «es evidencia complementaria, porque se trata de un vehículo y no de un brazo» (el juicio sobre la revista no tenía respaldo).
+- **R-5:** nota de la sección 6 reducida a «Formato APA 7. Solo se listan las fuentes citadas…» más la aclaración de la IFR y la ISO (se quitó lo de NotebookLM y los catálogos); guía APA sin «Preliminar: contrastar con el texto que envió el docente…»; anexo de acrónimos sin «(Actualizar a medida que se redacte el texto final.)».
+- **R-9:** en 4.1.6 se quitó el `[cita pendiente: no se identificó una fuente verificable]` y la frase termina con «Por eso esta opción se presenta como una propuesta propia de este trabajo y no como un método respaldado por la literatura revisada». Decisión: dejarlo como límite honesto de la revisión, sin una búsqueda nueva en Perplexity (para un trabajo teórico refuerza la novedad).
+
+**Siguen abiertos (decisión del usuario: no se marcan como resueltos).**
+- **R-6, figuras y tablas:** el usuario **planea agregar más imágenes** para que el informe no sea solo texto. Plan: (1) elegir y sumar las imágenes nuevas (fichas núcleo y opcionales de `informe_img.md` y las propias); (2) pie APA para todas (número en negrita, título en cursiva, nota «Adaptado de…» con licencia); (3) numerar por orden de aparición y actualizar las menciones de «Figura 1», «Figura 2» y de las Tablas 2 a 5 (pasarían a 3 a 6 si se numera la tabla de 3.3). Cada imagen nueva corre la numeración, por eso se numera al final. Decisiones pendientes: usar de terceros solo imágenes CC BY y si las Figuras 1 y 2 pasan de bloques de código a diagramas reales.
+- **R-8, cubo y base:** faltan tres datos del usuario (color y material de la base; qué es el cubo, con tamaño y material; diámetro de la pelota) para reemplazar el `[verificar la descripción del cubo y de la base]` de 3.2.
+
+**Estado al cierre.** `informe.md` incluye los lotes 1 a 6, 6b a 6i. Respaldos `informe 1.md` a `informe 21.md`; **siguiente respaldo: `informe 22.md`**. Del acrónimo ASEE (solo aparece en una referencia) queda para la limpieza P-27.
+
+**Qué sigue.** (1) Lote 7 con las imágenes nuevas (R-6, P-29), con bk `informe 22.md`. (2) Datos del usuario: R-8, P-20, P-21, P-23 y P-24. (3) Cabos de metadatos (autor de Tampere, revista de Medel, página final de Kumar, decisión sobre Gunardi, enlaces de las tesis). (4) Lote 8 de cierre (4.4, coherencia y P-27).
