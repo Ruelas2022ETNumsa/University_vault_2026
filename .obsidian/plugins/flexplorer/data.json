@@ -8796,7 +8796,8 @@
         "contexto22 1.md",
         "bitacora_22.md",
         "informe_img.md",
-        "pendientes.md"
+        "pendientes.md",
+        "informe 21.md"
       ],
       "ctime": 1793397348734,
       "mtime": 1793397348734
@@ -10092,6 +10093,12 @@
       "isHidden": false,
       "ctime": 1796613670842,
       "mtime": 1796613670842
+    },
+    "python_arm/informe 21.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796614286479,
+      "mtime": 1796613844288
     }
   },
   "showHidden": false,
