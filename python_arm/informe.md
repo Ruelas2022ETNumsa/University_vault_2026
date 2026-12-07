@@ -11,9 +11,9 @@
 
 ### 1.1 Antecedentes
 
-Los brazos robóticos que recogen un objeto y lo colocan en otro lugar (*pick and place*) son una de las aplicaciones más comunes de la robótica de manipulación. Para que el brazo sepa dónde está el objeto, un enfoque habitual es agregar una cámara y procesar la imagen. En proyectos de bajo costo, una solución frecuente es segmentar el color del objeto, obtener su centroide en la imagen y convertir esa posición en los ángulos de las articulaciones, ya sea con cinemática inversa o con calibraciones más simples (Autores [pendiente], 2026; Intisar et al., 2021).
+Los brazos robóticos que recogen un objeto y lo colocan en otro lugar (*pick and place*) son una de las aplicaciones más comunes de la robótica de manipulación. Para que el brazo sepa dónde está el objeto, un enfoque habitual es agregar una cámara y procesar la imagen. En proyectos de bajo costo, una solución frecuente es segmentar el color del objeto, obtener su centroide en la imagen y convertir esa posición en los ángulos de las articulaciones, ya sea con cinemática inversa o con calibraciones más simples (Hossain et al., 2026; Intisar et al., 2021).
 
-**Robótica educativa con LEGO y brazos de bajo costo.** LEGO Mindstorms se usa en cursos universitarios desde hace más de una década. Fernández Panadero et al. (2010) reportaron que el 98 % de los estudiantes dijo haber aumentado sus conocimientos en robótica tras una actividad con kits LEGO. Wu et al. (s. f.) usaron un brazo con pinza en un laboratorio de sistemas de control, y Gunardi y Jumadri (2020) coordinaron por Bluetooth una cinta transportadora y un brazo NXT con un sensor de color para clasificar tres colores. Con un enfoque similar, Markvicka et al. (2023) diseñaron un brazo de bajo costo (menos de 200 USD) y lo evaluaron en un curso: con 36 estudiantes, las calificaciones no difirieron de forma significativa entre las tareas tradicionales y las tareas con el brazo, y se aplicó además una encuesta de percepción al final del semestre, que respondieron 35 estudiantes (78 %). Ninguno de estos trabajos usa una cámara ni el hub Inventor 51515 con Pybricks.
+**Robótica educativa con LEGO y brazos de bajo costo.** LEGO Mindstorms se usa en cursos universitarios desde hace más de una década. Fernández Panadero et al. (2010, p. 508) reportaron que el 98 % de los estudiantes encuestados (98 de los 127 participantes de un taller de programación) dijo haber aumentado sus conocimientos en robótica tras una actividad con kits LEGO. Wu et al. (s. f.) usaron un brazo con pinza en un laboratorio de sistemas de control, y Gunardi y Jumadri (2020) coordinaron por Bluetooth una cinta transportadora y un brazo NXT con un sensor de color para clasificar tres colores. Con un enfoque similar, Markvicka et al. (2023) diseñaron un brazo de bajo costo (menos de 200 USD) y lo evaluaron en un curso: con 36 estudiantes, las calificaciones no difirieron de forma significativa entre las tareas tradicionales y las tareas con el brazo, y se aplicó además una encuesta de percepción al final del semestre, que respondieron 35 estudiantes (78 %). Ninguno de estos trabajos usa una cámara ni el hub Inventor 51515 con Pybricks.
 
 **Control remoto con ESP32 o desde el celular.** Tzompantzi Netzahual et al. (2019) controlaron un brazo didáctico de 4 GDL con un ESP32 y una aplicación Android, por Wi-Fi (servidor HTTP) y Bluetooth de bajo consumo (BLE), y reportan respuesta en tiempo real a menos de 40 m con ambas tecnologías, aunque solo midieron tiempos de respuesta para Wi-Fi. Suhaeb y Risal (2024) alojaron un servidor web en el ESP32 y midieron tiempos de respuesta de 85 a 110 ms según la acción (de 85 a 92 ms en los botones de incremento y decremento y 110 ms al reiniciar todos los parámetros). Yilmaz et al. (2025) construyeron un brazo IoT de 4 GDL con ESP32, interfaz web guardada en la memoria flash y parada de emergencia por hardware. Lim et al. (2021) manejaron un brazo de 6 GDL desde el celular con la aplicación Blynk y un sensor de color, con hasta 90 % de acierto. Shah y Arockia Doss (2026) controlan un brazo con ESP32 y servomotores MG996R desde una interfaz web con WebSockets, con una latencia menor a 150 ms entre la orden y la actuación (sin precisar cómo se midió) y una parada de emergencia en el navegador; su detección con YOLOv8-OBB y ROS/MoveIt se usó solo en simulación, y su enfoque es doméstico: los entornos hospitalarios quedan como trabajo futuro. Estos cinco trabajos controlan o clasifican **sin visión por cámara en el brazo físico**.
 
@@ -47,7 +47,7 @@ La Tabla 1 resume los antecedentes más cercanos y qué aporta cada uno.
 | Rangarajan y Bianchini (2026): brazo de 4 GDL | Cenital | Detector de aprendizaje profundo y HSV | Muestra cómo la IA y la planificación compensan un brazo sin muñeca. |
 | Dang et al. (2026): brazo de 4 GDL | Webcam integrada de la laptop o cámara USB externa (modelo no indicado) | Laptop con YOLOv12 solo con CPU; ESP32 con PCA9685; interfaz local por USB y MQTT en la interfaz web (la sección 2 menciona Blynk IoT) | Misma separación entre visión en PC y ESP32 como controlador; sin cifras de desempeño. Este proyecto agrega el hub LEGO y el enlace inalámbrico por BLE. |
 | Capaldi (2024): hub VEX V5 con brazo barredor | Cámara OpenMV H7 por USB a una PC | PC con YOLOv8, dos ESP32 con ESP-NOW y RS-485 al VEX V5 | Análogo más cercano de la cadena PC con visión, ESP32 y hub educativo; usa ESP-NOW y no Wi-Fi más BLE. Reporta 187 ms de ida y vuelta y menos de 1 % de pérdida hasta 40 m. |
-| Brazo de 3 GDL con una sola cámara (Autores [pendiente], 2026) | Cenital | HSV, centroide y cinemática inversa | Validado con luz controlada, cámara fija y pocas pruebas. |
+| Brazo de 3 GDL con una sola cámara (Hossain et al., 2026) | Cenital | HSV, centroide y cinemática inversa | Validado con luz controlada, cámara fija y pocas pruebas. |
 | VISION (LEGO Ideas, s. f.) | Webcam en PC | Hub Inventor 51515 | Es el más parecido al hardware; aquí la cámara estaría en una PC y las órdenes llegarían al hub por el ESP32. |
 | Brazo con visión de Pybricks (Valk, 2026) | Celular | Hub SPIKE Prime, Pybricks | Referencia más cercana de visión en LEGO. En este proyecto solo se probó, de forma preliminar, la detección de color de la pelota roja sobre una base café; no se calibró ni se integró. |
 | Wildlife Spotter Train (Johnson, 2026) | Cámara en el ESP32-S3 (video MJPEG) | Navegador, Wi-Fi, ESP32-S3, BLE [verificar GATT o difusión], City Hub con Pybricks | Muestra el ESP32 como puente de Wi-Fi a BLE hacia un hub Pybricks; es un tren y no procesa la imagen. |
@@ -79,7 +79,7 @@ Analizar, a partir de la literatura, las técnicas de visión por computadora e 
 
 El estudio es principalmente documental. Incluye:
 
-- La revisión de 32 trabajos distintos sobre brazos con visión, IA, control remoto y robótica educativa. Salen de 33 fuentes cargadas en NotebookLM: 32 archivos PDF (la tesis de Aucapiña e Iza está cargada dos veces, como tesis y como diapositivas) y una página web (Valk, 2026). Se citan 29; los otros tres (Petrovič y Agarshev, 2023, sobre juegos construccionistas con LEGO SPIKE Prime; un capítulo de Springer de 2012 sin autor identificado sobre un curso de robótica con LEGO Mindstorms NXT; y Wong et al., 2022, sobre un sistema de bin picking con ROS) se revisaron y no se usaron porque no tratan visión con brazos de bajo costo. Se suman la documentación oficial de Pybricks y proyectos en línea que no se cargaron en el cuaderno.
+- La revisión de 32 trabajos distintos sobre brazos con visión, IA, control remoto y robótica educativa. Salen de 33 fuentes cargadas en NotebookLM: 32 archivos PDF (la tesis de Aucapiña e Iza está cargada dos veces, como tesis y como diapositivas) y una página web (Valk, 2026). Se citan 29; los otros tres (Petrovič y Agarshev, 2023, sobre juegos construccionistas con LEGO SPIKE Prime; un capítulo de Springer de 2012 sin autor identificado sobre un curso de robótica con LEGO Mindstorms NXT; y Wong et al., 2022, sobre un sistema de bin picking con ROS) se revisaron y no se usaron porque no tratan visión con brazos de bajo costo. Se suman la documentación oficial de Pybricks, proyectos en línea y un artículo (Hossain et al., 2026) que no se cargaron en el cuaderno.
 - La descripción del prototipo ya implementado: un brazo de cuatro motores con hub LEGO, controlado desde el celular mediante una página web servida por un ESP32 con su propia red Wi-Fi. El ESP32 envía cada orden al hub por Bluetooth (mensajes de difusión de Pybricks) y el hub mueve una sola articulación por orden. Esta parte se probó con el brazo real y se documenta en otra materia.
 - Una propuesta de arquitectura de IA que se apoya en ese prototipo, sin implementarla ni evaluarla sobre el brazo.
 
@@ -191,7 +191,7 @@ Las fuentes reportan problemas típicos y sus soluciones (Tabla 2). Con los moto
 
 #### 4.1.5 Detección de objetos por color
 
-El flujo que describen las fuentes tiene cuatro pasos. Primero, la imagen se convierte de RGB a **HSV**, porque en RGB la luz afecta a los tres canales a la vez, mientras que HSV separa el tono (H), la pureza del color (S) y el brillo (V), lo que hace la selección de color menos sensible a las variaciones moderadas de luz (Anusha et al., 2018; Mohammed et al., 2023; Intisar et al., 2021). Segundo, la **umbralización** define un rango inferior y superior de H, S y V para cada color: los píxeles dentro del rango pasan a 1 y el resto a 0, y los umbrales pueden fijarse a mano con controles deslizantes o calcularse a partir de la luz medida (Llerena y Salazar, 2022; Mohammed et al., 2023). Tercero, la **segmentación** limpia la máscara con erosión, dilatación y filtros de suavizado, y descarta regiones menores que un tamaño mínimo (Mada Sanjaya et al., 2018; Mohammed et al., 2023; Anusha et al., 2018). Cuarto, se extraen los **contornos** y se calcula el **centroide** de cada región, con momentos de imagen o promediando los píxeles (Anusha et al., 2018; Mohammed et al., 2023; Medel et al., s. f.).
+El flujo que describen las fuentes tiene cuatro pasos. Primero, la imagen se convierte de RGB a **HSV**, porque en RGB la luz afecta a los tres canales a la vez, mientras que HSV separa el tono (H), la pureza del color (S) y el brillo (V), lo que hace la selección de color menos sensible a las variaciones moderadas de luz (Anusha et al., 2018; Mohammed et al., 2023; Intisar et al., 2021). Segundo, la **umbralización** define un rango inferior y superior de H, S y V para cada color: los píxeles dentro del rango pasan a 1 y el resto a 0, y los umbrales pueden fijarse a mano con controles deslizantes o calcularse a partir de la luz medida (Llerena y Salazar, 2022; Mohammed et al., 2023). Tercero, la **segmentación** limpia la máscara con erosión, dilatación y filtros de suavizado, y descarta regiones menores que un tamaño mínimo (Mada Sanjaya et al., 2018; Mohammed et al., 2023; Anusha et al., 2018). Cuarto, se extraen los **contornos** y se calcula el **centroide** de cada región, con momentos de imagen o promediando los píxeles (Anusha et al., 2018; Mohammed et al., 2023; Medel et al., 2018).
 
 ![[informe de paso-23-11-2026_00-00-28.png]]
 Figura N. Pasos de la detección de un objeto por color.
@@ -233,13 +233,13 @@ La Tabla 3 resume esas opciones.
 
 #### 4.1.8 Comunicación inalámbrica con ESP32
 
-El ESP32 es un sistema en chip de doble núcleo (160 a 240 MHz) que integra Wi-Fi 802.11 b/g/n y Bluetooth con BLE (Tzompantzi Netzahual et al., 2019). Puede crear su propia red Wi-Fi (modo punto de acceso), repartir direcciones en el rango 192.168.4.x y servir una interfaz web en el puerto 80 a la que el celular accede con un navegador, enviando peticiones HTTP que el ESP32 traduce en órdenes para el brazo (Tzompantzi Netzahual et al., 2019; Suhaeb y Risal, 2024). Suhaeb y Risal (2024) midieron entre 85 y 110 ms de respuesta según la acción (de 85 a 92 ms en los botones de incremento y decremento y 110 ms al reiniciar todos los parámetros) y una reconexión automática en menos de 5 s. Tzompantzi Netzahual et al. (2019) midieron con Wireshark, desde un navegador, tiempos de respuesta HTTP de unos 50 a 60 ms a distancias de 1 a 40 m (la Tabla 1 del artículo reporta solo dos pruebas por distancia, una por cada instrucción), y reportaron que si se envían instrucciones de forma simultánea la conexión se pierde unos 3 s y la aplicación muestra un aviso. Kumar et al. (2026), con un vehículo controlado por Wi-Fi, reportan una latencia de ida y vuelta de 38, 62 y unos 120 ms con señal fuerte, moderada y débil (RSSI mayor a -55 dBm, entre -55 y -70 dBm y menor a -70 dBm), en interiores y en un área de 30 × 20 m con un solo punto de acceso, sin indicar el instrumento de medición; es evidencia complementaria (revista de menor nivel y no es un brazo). Shah y Arockia Doss (2026) reportan menos de 150 ms entre la orden en la interfaz web y la actuación de los servos, con WebSockets sobre Wi-Fi, sin precisar cómo se midió. Capaldi (2024), con ESP-NOW (no Wi-Fi ni BLE) entre una PC y un hub VEX V5, midió 187 ms de ida y vuelta (desviación estándar de 57 ms), que incluye el tránsito por USB, los dos ESP32, la conversión a RS-485 y el procesamiento del hub, y una pérdida de paquetes menor a 1 % de 0 a 40 m y de 13,2 % a 60 m; recomienda 40 m o menos para control en lazo cerrado. Capaldi (2024) advierte además que el Wi-Fi tiene demasiado retraso para el control en tiempo real cuando una PC maneja el robot; la propuesta de este trabajo usa Wi-Fi (HTTP) hasta el ESP32, por lo que esa advertencia aplica y el retraso debe medirse (sección 4.3). Estas cifras usan métodos distintos y no son comparables entre sí.
+El ESP32 es un sistema en chip de doble núcleo (160 a 240 MHz) que integra Wi-Fi 802.11 b/g/n y Bluetooth con BLE (Tzompantzi Netzahual et al., 2019). Puede crear su propia red Wi-Fi (modo punto de acceso), repartir direcciones en el rango 192.168.4.x y servir una interfaz web en el puerto 80 a la que el celular accede con un navegador, enviando peticiones HTTP que el ESP32 traduce en órdenes para el brazo (Tzompantzi Netzahual et al., 2019; Suhaeb y Risal, 2024). Suhaeb y Risal (2024) midieron entre 85 y 110 ms de respuesta según la acción (de 85 a 92 ms en los botones de incremento y decremento y 110 ms al reiniciar todos los parámetros) y una reconexión automática en menos de 5 s. Tzompantzi Netzahual et al. (2019) midieron con Wireshark, desde un navegador, tiempos de respuesta HTTP de unos 50 a 60 ms a distancias de 1 a 40 m (la Tabla 1 del artículo reporta solo dos pruebas por distancia, una por cada instrucción), y reportaron que si se envían instrucciones de forma simultánea la conexión se pierde unos 3 s y la aplicación muestra un aviso. Kumar et al. (2026), con un vehículo controlado por Wi-Fi, reportan una latencia de ida y vuelta de 38, 62 y unos 120 ms con señal fuerte, moderada y débil (RSSI mayor a -55 dBm, entre -55 y -70 dBm y menor a -70 dBm), en interiores y en un área de 30 × 20 m con un solo punto de acceso, sin indicar el instrumento de medición; es evidencia complementaria, porque se trata de un vehículo y no de un brazo. Shah y Arockia Doss (2026) reportan menos de 150 ms entre la orden en la interfaz web y la actuación de los servos, con WebSockets sobre Wi-Fi, sin precisar cómo se midió. Capaldi (2024), con ESP-NOW (no Wi-Fi ni BLE) entre una PC y un hub VEX V5, midió 187 ms de ida y vuelta (desviación estándar de 57 ms), que incluye el tránsito por USB, los dos ESP32, la conversión a RS-485 y el procesamiento del hub, y una pérdida de paquetes menor a 1 % de 0 a 40 m y de 13,2 % a 60 m; recomienda 40 m o menos para control en lazo cerrado. Capaldi (2024) advierte además que el Wi-Fi tiene demasiado retraso para el control en tiempo real cuando una PC maneja el robot; la propuesta de este trabajo usa Wi-Fi (HTTP) hasta el ESP32, por lo que esa advertencia aplica y el retraso debe medirse (sección 4.3). Estas cifras usan métodos distintos y no son comparables entre sí.
 
 ![[informe de paso-23-11-2026_00-03-52.png]]
 Figura N. Interfaz web de control servida por un ESP32.
 Nota. Adaptado de «Development of service robot manipulator for pick and place applications in domestic environment» (Fig. 7), por R. Shah y A. S. Arockia Doss, 2026, EPJ Web of Conferences, 355, 01001 (https://doi.org/10.1051/epjconf/202635501001). CC BY 4.0.
 
-El **BLE** fue diseñado para consumir menos energía que el Bluetooth clásico (Tzompantzi Netzahual et al., 2019). En su uso habitual, un dispositivo anuncia un servicio y otro se conecta a él; el modo de **difusión** (*broadcast*) no requiere conexión y es el que usa Pybricks para enviar mensajes al hub (Pybricks, s. f.-a). Tzompantzi Netzahual et al. (2019) evaluaron BLE solo con la intensidad de señal (RSSI) de las balizas del ESP32: promedio de -47,8 dBm a 1 m y de -88,7 dBm a unos 40 m. Afirman que ambas tecnologías responden en tiempo real a menos de 40 m, pero sin cifras de latencia para BLE; los tiempos de 50 a 60 ms corresponden solo a Wi-Fi. Ninguna de las fuentes revisadas mide la latencia de BLE, ni en modo de difusión ni con conexión, por lo que el retraso del enlace del prototipo debe medirse (sección 4.3). Fuera de las fuentes cargadas, la latencia de BLE sin conexión depende del intervalo de anuncio, del ciclo de escaneo del receptor y de un retardo aleatorio de 0 a 10 ms entre anuncios (Cho et al., 2014 [verificar]; [cita pendiente: documentación de Espressif]). La única cifra con ESP32 que se encontró (44 y 85 ms) corresponde a un ESP32 que recibe anuncios y los publica por un protocolo de mensajería (MQTT): es una latencia de sistema y en sentido contrario al de este prototipo, por lo que no se toma como referencia (Vieira y Rizzetti, 2025 [verificar]).
+El **BLE** fue diseñado para consumir menos energía que el Bluetooth clásico (Tzompantzi Netzahual et al., 2019). En su uso habitual, un dispositivo anuncia un servicio y otro se conecta a él; el modo de **difusión** (*broadcast*) no requiere conexión y es el que usa Pybricks para enviar mensajes al hub (Pybricks, s. f.-a). Tzompantzi Netzahual et al. (2019) evaluaron BLE solo con la intensidad de señal (RSSI) de las balizas del ESP32: promedio de -47,8 dBm a 1 m y de -88,7 dBm a unos 40 m. Afirman que ambas tecnologías responden en tiempo real a menos de 40 m, pero sin cifras de latencia para BLE; los tiempos de 50 a 60 ms corresponden solo a Wi-Fi. Ninguna de las fuentes revisadas mide la latencia de BLE, ni en modo de difusión ni con conexión, por lo que el retraso del enlace del prototipo debe medirse (sección 4.3). Fuera de las fuentes cargadas, la latencia de BLE sin conexión depende del intervalo de anuncio, del ciclo de escaneo del receptor y de un retardo aleatorio de 0 a 10 ms entre anuncios (Cho et al., 2015; [cita pendiente: documentación de Espressif]). La única cifra con ESP32 que se encontró (44 y 85 ms) corresponde a un ESP32 que recibe anuncios y los publica por un protocolo de mensajería (MQTT): es una latencia de sistema y en sentido contrario al de este prototipo, por lo que no se toma como referencia (Vieira y Rizzetti, 2025).
 
 #### 4.1.9 Separación entre la visión y el control de los motores
 
@@ -333,12 +333,12 @@ La Tabla 5 resume lo que los trabajos revisados señalan como limitación y como
 | Categoría | Limitación frecuente | Trabajo futuro reportado |
 | --------- | -------------------- | ------------------------ |
 | Precisión | El detector de bordes falla con piezas irregulares o reflectantes (Monroy Moya et al., 2026); agarres que resbalan (Rangarajan y Bianchini, 2026); el brazo sigue la rutina aunque el objeto se caiga (Intisar et al., 2021); YOLOv8 omite objetos parcialmente tapados y duplica cajas delimitadoras (Capaldi, 2024). | Detectores de aprendizaje profundo (Monroy Moya et al., 2026); control visual continuo (Rangarajan y Bianchini, 2026); sensores de presencia o de fuerza en la pinza (Oliveira et al., 2022; Rangarajan y Bianchini, 2026); planificación automática de trayectorias, sensores de profundidad para percepción 3D y planificación de agarre con aprendizaje (Dang et al., 2026); más imágenes de entrenamiento para objetos difíciles de distinguir (Capaldi, 2024). |
-| Velocidad | Ciclo de 27 s por objeto, lento para producción (Mohammed et al., 2023); 187 ms de ida y vuelta que limitan el sistema a unas 4 o 5 identificaciones por segundo (Capaldi, 2024). | Cámaras con mayor resolución y tasa de cuadros (Medel et al., s. f.); control adaptativo de velocidad (Yilmaz et al., 2025); optimizar el protocolo de transmisión (Capaldi, 2024). |
+| Velocidad | Ciclo de 27 s por objeto, lento para producción (Mohammed et al., 2023); 187 ms de ida y vuelta que limitan el sistema a unas 4 o 5 identificaciones por segundo (Capaldi, 2024). | Cámaras con mayor resolución y tasa de cuadros (Medel et al., 2018); control adaptativo de velocidad (Yilmaz et al., 2025); optimizar el protocolo de transmisión (Capaldi, 2024). |
 | Costo | Un brazo industrial supera los 30 000 USD y los kits comerciales de robótica educativa, los 1000 USD (Markvicka et al., 2023). | Diseños modulares y abiertos de bajo costo, como un brazo de 4 GDL con piezas cortadas con láser y controlador Arduino abierto (Narmadha et al., 2022) o un kit abierto de menos de 200 USD (Markvicka et al., 2023). |
 | Actuadores | Los servos MG996R se calientan con carga sostenida, sobre todo en hombro y codo (Shah y Arockia Doss, 2026). | Actuadores con retroalimentación de posición y fuerza para control en lazo cerrado (Shah y Arockia Doss, 2026). |
-| Iluminación | Sombras, parpadeo y brillos descalibran la segmentación (Intisar et al., 2021; Llerena y Salazar, 2022; Rangarajan y Bianchini, 2026). | Ajuste automático de umbrales (Medel et al., s. f.); redes convolucionales más robustas a la luz (Monroy Moya et al., 2026). |
+| Iluminación | Sombras, parpadeo y brillos descalibran la segmentación (Intisar et al., 2021; Llerena y Salazar, 2022; Rangarajan y Bianchini, 2026). | Ajuste automático de umbrales (Medel et al., 2018); redes convolucionales más robustas a la luz (Monroy Moya et al., 2026). |
 | Calibración | Deriva de hasta 8 mm entre sesiones al mover cámara o base (Rangarajan y Bianchini, 2026); holgura de los engranajes, que no se midió por separado (Ntambara et al., 2026). | Reestimar los marcadores cuadro a cuadro (Rangarajan y Bianchini, 2026); calibración continua en línea (Enebuse et al., 2021). |
-| Uso educativo | Falta de programación previa en los estudiantes (Markvicka et al., 2023). | Módulos de aprendizaje asincrónico y coordinación entre teoría y taller (Markvicka et al., 2023; Fernández Panadero et al., 2010); evaluaciones en aulas de distintas edades para medir el impacto en el aprendizaje (Dang et al., 2026). |
+| Uso educativo | Falta de programación previa en los estudiantes (Markvicka et al., 2023). | Módulos de aprendizaje asincrónico (Markvicka et al., 2023); material de aprendizaje autónomo y mayor coordinación entre teoría y taller (Fernández Panadero et al., 2010); evaluaciones en aulas de distintas edades para medir el impacto en el aprendizaje (Dang et al., 2026). |
 
 *Nota.* Elaboración propia a partir de las fuentes citadas.
 
@@ -355,7 +355,7 @@ La Tabla 5 resume lo que los trabajos revisados señalan como limitación y como
 
 ## 6. Referencias bibliográficas e internet
 
-> Formato APA 7. Los datos de revista, volumen, páginas y DOI vienen de la lista que generó NotebookLM y no se han verificado en los PDF; las entradas con [verificar] tienen dudas conocidas. Solo se listan las fuentes citadas. La definición de la IFR (2016) y de la ISO (2012) se cita a través de Aucapiña e Iza (2019), por lo que no se listan por separado.
+> Formato APA 7. Solo se listan las fuentes citadas. La definición de la IFR (2016) y de la ISO (2012) se cita a través de Aucapiña e Iza (2019), por lo que no se listan por separado.
 
 Anton's Mindstorms. (2025). *HuskyLens + SPIKE Prime blocks* [Entrada de blog; verificar título y autor]. https://www.antonsmindstorms.com/2025/07/26/huskylens-spike-prime-blocks/
 
@@ -365,11 +365,9 @@ Aucapiña Garnica, N. F., e Iza Guanochanga, B. I. (2019). *Diseño e implementa
 
 [Autor pendiente]. (s. f.). *LEGO con Raspberry Pi y OpenCV* [Proyecto]. Tampere University. https://joedavid-tuni.github.io/MR3/
 
-[Autores pendientes]. (2026). Low cost single camera robotic arm for vision guided pick and place. *Journal of Robotics and Control (JRC)*. https://journal.umy.ac.id/index.php/jrc/article/view/28524
-
 Capaldi, E. I. (2024). A low-cost wireless extension for object detection and data logging for educational robotics using the ESP-NOW protocol. *PeerJ Computer Science, 10*, Artículo e1826. https://doi.org/10.7717/peerj-cs.1826
 
-Cho, K., [demás autores pendientes]. (2014). [título pendiente: análisis de la latencia de descubrimiento en BLE]. *Sensors, 15*(1). https://doi.org/10.3390/s150100059 [verificar]
+Cho, K., Park, W., Hong, M., Park, G., Cho, W., Seo, J., y Han, K. (2015). Analysis of latency performance of Bluetooth Low Energy (BLE) networks. *Sensors, 15*(1), 59-78. https://doi.org/10.3390/s150100059
 
 Dang, P. T., Van, T. N. H., Nguyen, N. T., Nguyen, V. D. H., Tran, Q. T., Huynh, N. D., Phi, T. D., Vo, C. H., y Vo, D. C. (2026). Development of an educational robotic platform with dual control interfaces and intelligent computer vision-based interaction. *FME Transactions, 54*(1), 93-106. https://doi.org/10.5937/fme2601093P
 
@@ -377,17 +375,19 @@ Eiammanussakul, T., y Sangveraphunsiri, V. (2018). A lower limb rehabilitation r
 
 Enebuse, I., Foo, M., Kader Ibrahim, B. K. S. M., Ahmed, H., Supmak, F., y Eyobu, O. S. (2021). A comparative review of hand-eye calibration techniques for vision guided robots. *IEEE Access, 9*, 113143-113154. https://doi.org/10.1109/ACCESS.2021.3104514
 
-Fernández Panadero, C., Villena Román, J., y Delgado Kloos, C. (2010 [verificar año: el PDF no lo indica]). Impact of learning experiences using LEGO Mindstorms in engineering courses. [revista o actas pendientes].
+Fernández Panadero, C., Villena Román, J., y Delgado Kloos, C. (2010). Impact of learning experiences using LEGO Mindstorms in engineering courses. En *IEEE EDUCON 2010 Conference* (pp. 503-512). IEEE.
 
 GC-TO. (2026). *WRO-2026-GC-FTO* [Código fuente]. GitHub. https://github.com/GC-TO/WRO-2026-GC-FTO
 
-Gunardi, Y., y Jumadri, J. N. (2020). Design color sorting with conveyor and robot arm using LEGO Mindstorm NXT. *IJATEC-IRIS* [verificar nombre completo de la revista, volumen y páginas].
+Gunardi, Y., y Jumadri, J. N. (2020). Design color sorting with conveyor and robot arm using LEGO Mindstorm NXT. *International Journal of Advanced Technology in Mechanical, Mechatronics and Material (IJATEC)* [verificar: el PDF cargado es un manuscrito de 2020 con dos autores; el catálogo Garuda registra la versión publicada en el vol. 2, n.º 1 (2021) con tres autores: Gunardi, Kuncoro y Jumadril JN].
+
+Hossain, M. S., Hossain, M. S., Ahmed, M., Niloy, S. J. A., Hasan, M. N., y Harun-Or-Rashid, M. (2026). Low cost single camera robotic arm for vision guided pick and place using inverse kinematics. *Journal of Robotics and Control, 7*(4), 3921-3931. https://doi.org/10.18196/jrc.v7i4.28524
 
 Intisar, M., Khan, M. M., Islam, M. R., y Masud, M. (2021). Computer vision based robotic arm controlled using interactive GUI. *Intelligent Automation & Soft Computing, 27*(2), 533-550. https://doi.org/10.32604/iasc.2021.015482
 
 Johnson, K. (2026). *Wildlife spotter train* [Código fuente]. GitHub. https://github.com/keenanjohnson/wildlife-spotter-train
 
-Kumar, A., Verma, A., Pal, V., Chaudhary, V., y Tripathi, A. (2026). Wireless robotic navigation via IoT-enabled Wi-Fi communication. *International Journal of Current Engineering and Technology, 16*(1). https://doi.org/10.14741/ijcet/v.16.1.4 [páginas pendientes]
+Kumar, A., Verma, A., Pal, V., Chaudhary, V., y Tripathi, A. (2026). Wireless robotic navigation via IoT-enabled Wi-Fi communication. *International Journal of Current Engineering and Technology, 16*(1). https://doi.org/10.14741/ijcet/v.16.1.4 [verificar página final: el artículo empieza en la p. 16]
 
 LEGO Ideas. (s. f.). *VISION* [Propuesta de proyecto]. https://ideas.lego.com/challenges/339f0029-37b3-4dad-9dd2-6bcec3b93349/application/1099c817-11f6-4d42-8224-381674d1c749
 
@@ -397,9 +397,9 @@ Llerena Buenaño, A. S., y Salazar Villamar, M. J. (2022). *Automatización de u
 
 Mada Sanjaya, W. S., Anggraeni, D., Munawwaroh, M., Nurasyidiek, M. Y. S., Rahayu, D. S., Samsudin, A., Santika, I. P., y Palupi, E. K. (2018). Colored object sorting using 5 DoF robot arm based artificial neural network (ANN) method. *Journal of Physics: Conference Series, 1090*, Artículo 012070. https://doi.org/10.1088/1742-6596/1090/1/012070
 
-Markvicka, E., Finnegan, J. D., Moomau, K., Sommers, A. S., Peteranetz, M. S., y Daher, T. A. (2023). Designing learning experiences with a low-cost robotic arm. *2023 ASEE Annual Conference & Exposition*, Artículo 37271.
+Markvicka, E., Finnegan, J. D., Moomau, K., Sommers, A. S., Peteranetz, M. S., y Daher, T. A. (2023). Designing learning experiences with a low-cost robotic arm. En *2023 ASEE Annual Conference & Exposition*. American Society for Engineering Education. https://doi.org/10.18260/1-2--42983
 
-Medel, K. G. G., Sevilla, A. J., y Perez, M. P. (s. f.). Major color detection in robot vision. [revista pendiente], 78-88.
+Medel, K. G. G., Sevilla, A. J., y Perez, M. P. (2018). Major color detection in robot vision. *[nombre exacto de la revista de LPU Laguna: verificar], 4*(1), 78-88.
 
 Mohammed, M. M., Al-Khafaji, M. M. H., y Abbas, T. F. (2023). Smart robot vision for a pick and place robotic system. *Engineering and Technology Journal, 41*(6). https://doi.org/10.30684/etj.2023.135966.1292
 
@@ -407,9 +407,9 @@ Monroy Moya, D. F., Barrera Prieto, F., y Rojas Sarmiento, D. A. (2026). Compute
 
 Narmadha, R., Anbarasi Jebaselvi, G. D., y Anitha, U. (2022). Composition of robotic arm control and color identification using machine learning algorithm. En J. C. Bansal, A. Engelbrecht, y P. K. Shukla (Eds.), *Computer vision and robotics: Proceedings of CVR 2021* (pp. 191-199). Springer. https://doi.org/10.1007/978-981-16-8225-4_15
 
-Ntambara, B., Furaha, J. D., Masengo, G., y Niyigaba, J. B. (2026). Design and prototyping of a smart powered lifting robotic arm (SPLRA). [revista, volumen y DOI pendientes: verificar; Perplexity indicó *Discover Robotics*, 2, artículo 17, https://doi.org/10.1007/s44430-026-00032-6]
+Ntambara, B., Furaha, J. D., Masengo, G., y Niyigaba, J. B. (2026). Design and prototyping of a smart powered lifting robotic arm (SPLRA). *Discover Robotics, 2*, Artículo 17. https://doi.org/10.1007/s44430-026-00032-6
 
-Oliveira, F., Tinoco, V., Magalhães, S., Santos, F. N., y Silva, M. F. (2022). End-effectors for harvesting manipulators: State of the art review. [Actas de congreso; nombre del congreso, páginas y DOI pendientes]. IEEE. ISBN 978-1-6654-8217-2
+Oliveira, F., Tinoco, V., Magalhães, S., Santos, F. N., y Silva, M. F. (2022). End-effectors for harvesting manipulators: State of the art review. En *2022 IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC)*. IEEE. https://doi.org/10.1109/ICARSC55462.2022.9784809
 
 osullivp. (2021). *Lego51515BLEArduinoTensorFlow* [Código fuente]. GitHub. https://github.com/osullivp/Lego51515BLEArduinoTensorFlow
 
@@ -435,19 +435,19 @@ Tzompantzi Netzahual, J. E., Nava Bautista, H., y Sánchez Hernández, M. J. (20
 
 Valk, L. (2026, 23 de marzo). *Robotic arm with vision*. Pybricks. https://pybricks.com/project/robot-arm-camera-tracker/
 
-Vieira, E. de F., y Rizzetti, T. A. (2025). [título pendiente: ESP32 detectando anuncios BLE y publicándolos por MQTT]. *[Escola Regional de Redes de Computadores (ERRC): verificar]*. https://doi.org/10.5753/errc.2025.17688
+Vieira, E. de F., y Rizzetti, T. A. (2025). Performance evaluation of an ESPresense/MQTT architecture for real-time locating system. En *Anais da XXII Escola Regional de Redes de Computadores (ERRC)* (pp. 68-73). Sociedade Brasileira de Computação. https://doi.org/10.5753/errc.2025.17688
 
 Wu, Y., de Vries, C., Ford, M., y Herrera, A. (s. f.). *Project report: Using Mindstorms in a control systems lab to impact next generation engineers* [Informe de proyecto]. Penn State Erie, The Behrend College.
 
 Yilmaz, S., Akay, C., y Kaysi, F. (2025). Design and implementation of a low-cost IoT-based robotic arm for product feeding and sorting in manufacturing lines. *Electronics, 14*(24), Artículo 4801. https://doi.org/10.3390/electronics14244801
 
-Zuiev, A., Krylova, V., Hapon, A., y Honcharov, S. (2024). Research of microprocessor device and software for remote control of a robotic system. *Technology Audit and Production Reserves, 1*(2(75)), 31-37 [verificar revista y páginas]. https://doi.org/10.15587/2706-5448.2024.297339
+Zuiev, A., Krylova, V., Hapon, A., y Honcharov, S. (2024). Research of microprocessor device and software for remote control of a robotic system. *Technology Audit and Production Reserves, 1*(2(75)), 31-37. https://doi.org/10.15587/2706-5448.2024.297339
 
 ---
 
 ## Guía resumen del manual de publicaciones con normas APA
 
-> Resumen breve de las reglas APA 7 que se aplican en este informe. Preliminar: contrastar con el texto que envió el docente y confirmar con él cómo debe presentarse esta sección.
+> Resumen breve de las reglas APA 7 que se aplican en este informe.
 
 - **Cita en el texto:** autor y año entre paréntesis, por ejemplo (Pybricks, s. f.). Con dos autores se unen con "y"; con tres o más se usa "et al.".
 - **Sin fecha:** se escribe "s. f.". Si hay varias obras del mismo autor sin fecha, se distinguen con letras: s. f.-a, s. f.-b.
@@ -460,8 +460,6 @@ Zuiev, A., Krylova, V., Hapon, A., y Honcharov, S. (2024). Research of microproc
 ---
 
 ## Anexo A. Lista de acrónimos
-
-*(Actualizar a medida que se redacte el texto final.)*
 
 | Acrónimo | Significado |
 | -------- | ----------- |
@@ -481,7 +479,6 @@ Zuiev, A., Krylova, V., Hapon, A., y Honcharov, S. (2024). Research of microproc
 | IFR | Federación Internacional de Robótica (*International Federation of Robotics*) |
 | IoT | Internet de las cosas (*Internet of Things*) |
 | ISO | Organización Internacional de Normalización |
-| JRC | Journal of Robotics and Control |
 | MQTT | Protocolo de mensajería ligero (*Message Queuing Telemetry Transport*) |
 | OpenCV | Open Source Computer Vision Library |
 | PD / PID | Controlador proporcional-derivativo / proporcional-integral-derivativo |

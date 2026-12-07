@@ -54,7 +54,9 @@
         "resp6dic.md",
         "Untitled 10.md",
         "Untitled 10 1.md",
-        "Untitled 11.md"
+        "Untitled 11.md",
+        "Untitled 12.md",
+        "Untitled 13 otro.md"
       ]
     },
     "MOC": {
@@ -4680,7 +4682,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791168025834,
-      "mtime": 1796596161974
+      "mtime": 1796613116273
     },
     "_PDF/ETN-505": {
       "isPinned": false,
@@ -8767,6 +8769,10 @@
         "ha8.py",
         "ha9.py",
         "informe.md",
+        "informe 20.md",
+        "informe 19.md",
+        "informe 18.md",
+        "informe 17.md",
         "informe de paso.md",
         "informe 16.md",
         "informe 15.md",
@@ -8786,6 +8792,7 @@
         "informe 4.md",
         "resumen_22.md",
         "contexto22.md",
+        "contexto22 2.md",
         "contexto22 1.md",
         "bitacora_22.md",
         "informe_img.md",
@@ -9356,13 +9363,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332504
+      "mtime": 1796612907856
     },
     "python_arm/resumen_22.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795388089574,
-      "mtime": 1796596515138
+      "mtime": 1796612938572
     },
     "python_arm/informe 5.md": {
       "isPinned": false,
@@ -9392,7 +9399,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795391890428,
-      "mtime": 1796597736932
+      "mtime": 1796613013948
     },
     "Untitled 7.md": {
       "isPinned": false,
@@ -9440,7 +9447,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795400362367,
-      "mtime": 1796596514802
+      "mtime": 1796612933318
     },
     "python_arm/informe_img.md": {
       "isPinned": false,
@@ -9523,25 +9530,25 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332490
+      "mtime": 1796598332781
     },
     "python_arm/informe 11.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332495
+      "mtime": 1796598332785
     },
     "python_arm/informe 12.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332498
+      "mtime": 1796598332788
     },
     "python_arm/informe 13.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332501
+      "mtime": 1796598332793
     },
     "respuestas para el informe 2 diciembre.md": {
       "isPinned": false,
@@ -9940,7 +9947,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332508
+      "mtime": 1796598332800
     },
     "resp6dic.md": {
       "isPinned": false,
@@ -9952,7 +9959,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332511
+      "mtime": 1796598332804
     },
     "Untitled 10.md": {
       "isPinned": false,
@@ -9970,13 +9977,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332514
+      "mtime": 1796598332808
     },
     "python_arm/pendientes.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1796596841612,
-      "mtime": 1796598153262
+      "mtime": 1796613020383
     },
     "Untitled 11.md": {
       "isPinned": false,
@@ -9994,7 +10001,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796598332518
+      "mtime": 1796598570092
     },
     "_assets/informe de paso-22-11-2026_23-31-13.png": {
       "isPinned": false,
@@ -10043,6 +10050,48 @@
       "isHidden": false,
       "ctime": 1795405986429,
       "mtime": 1795405986429
+    },
+    "python_arm/informe 17.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796598605528
+    },
+    "Untitled 12.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796610537663,
+      "mtime": 1796610938039
+    },
+    "python_arm/informe 18.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796599067291
+    },
+    "python_arm/contexto22 2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795391890428,
+      "mtime": 1796597736932
+    },
+    "python_arm/informe 19.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796612438593
+    },
+    "python_arm/informe 20.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795316196458,
+      "mtime": 1796612907856
+    },
+    "Untitled 13 otro.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796613670842,
+      "mtime": 1796613670842
     }
   },
   "showHidden": false,

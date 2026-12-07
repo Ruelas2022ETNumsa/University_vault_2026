@@ -362,4 +362,6 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 
 **Cambios en los archivos de control.** `pendientes.md`: estado y respaldos, P-13 y P-25 limpios, F1 a F5 sin las frases previas a la verificación, P-28 parcial, P-30 con 4.4, sección 7 nueva. `contexto22.md`: encabezado, sección 3, respaldos y sección 6 al día. `bitacora_22.md`: K-4 hecho, K-7 (lote 6f) y sección L. Siguiente respaldo del informe: `informe 19.md`.
 
-**Qué sigue.** (1) Metadatos por web (P-5 a P-14, sin bk). (2) Tareas del usuario (P-20 a P-24 y R-8). (3) Verificaciones R-2, R-3 y R-7. (4) Lote 7 (imágenes, R-1 y R-6) y lote 8 (cierre, R-4 y R-5), con bk.
+**Lote 6g (bk `informe 19.md`; 3 ediciones).** R-2: Fernández Panadero con referencia completa (*IEEE EDUCON 2010 Conference*, pp. 503-512), 1.1 con «98 % de los estudiantes encuestados (98 de 127), p. 508» y Tabla 5 con la atribución separada. R-1 lo quitó el usuario; R-3 no requirió cambio (Capaldi lista el M2 como CPU). El cuaderno dijo que el 98 % no estaba y sí estaba (III.B.4.d, p. 508).
+
+**Qué sigue.** (1) Metadatos por web (P-5 a P-14, sin bk; siguiente respaldo `informe 20.md`). (2) Tareas del usuario (P-20 a P-24 y R-8). (3) Verificación R-7 (conteo de 2.3). (4) Lote 7 (imágenes, R-1 y R-6) y lote 8 (cierre, R-4 y R-5), con bk.

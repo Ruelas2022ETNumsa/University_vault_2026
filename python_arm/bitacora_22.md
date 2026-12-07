@@ -193,10 +193,11 @@ Refs: `informe_img.md` (19 fichas; todas las anclas coinciden con el texto vigen
 - [x] L-1 Se leyó `informe.md` completo y se cotejó con `contexto22.md`, `pendientes.md`, `resumen_22.md` y esta bitácora. Los puntos de Prioridad 1 de la revisión del 22-nov (resumen, sección 5) están todos resueltos en el texto del informe.
 - [x] L-2 `pendientes.md`: estado y respaldos al día (6f hecho; siguiente `informe 19.md`); P-13 y P-25 limpios (se quitó el texto duplicado); F1, F3, F4 y F5 sin las frases anteriores a la verificación; P-28 como parcial; P-30 con 4.4 en versión mínima; sección 7 nueva con los hallazgos R-1 a R-9.
 - [x] L-3 `contexto22.md` y `resumen_22.md` actualizados (sección 16 del resumen).
+- [x] L-7 **Lote 6g** (bk `informe 19.md`; 3 ediciones): R-2 Fernández Panadero (referencia con *IEEE EDUCON 2010 Conference*, pp. 503-512; 1.1 con el 98 % de 98 encuestados, p. 508; Tabla 5 con la atribución separada). R-1 lo quitó el usuario. R-3 (Apple M2) resuelto sin cambios: la Tabla 6 de Capaldi lo lista como CPU. P-4: la Tabla 2 de Capaldi existe (falta su página en el PDF). NotebookLM se equivocó al decir que el 98 % no estaba en las fuentes.
 
-**Lo que sigue, en orden** (siguiente respaldo: `informe 19.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
+**Lo que sigue, en orden** (siguiente respaldo: `informe 20.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
 - [ ] L-4 **Metadatos por web** (P-5 a P-14; no necesitan bk porque solo tocan referencias).
 - [ ] L-5 Tareas del usuario: P-20 a P-24 y **R-8** (descripción del cubo y de la base en 3.2); opcional P-26.
-- [ ] L-6 Cabos de `pendientes.md` sección 7 (R-1 a R-9): R-2 (año de Fernández Panadero), R-3 (Apple M2) y R-7 (conteo de 2.3) piden verificación; R-1, R-4, R-5 y R-6 son de edición.
+- [ ] L-6 Cabos de `pendientes.md` sección 7 (R-1 a R-9): R-7 (conteo de 2.3) pide verificación; R-4, R-5 y R-6 son de edición (R-1, R-2 y R-3 ya cerrados).
 - [ ] K-5 sigue abierto: ubicar la Tabla 2 de Capaldi en el PDF y confirmar a ojo Kp, Ki y Kd de la Fig. 14B.
 - [ ] Lote 7 (imágenes, sección G) y lote 8 (cierre: 4.4 con cifras propias, coherencia de años, conteos y citas).
