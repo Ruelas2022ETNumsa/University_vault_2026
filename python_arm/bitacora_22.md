@@ -180,6 +180,23 @@ Refs: `informe_img.md` (19 fichas; todas las anclas coinciden con el texto vigen
 - [x] K-3 `pendientes.md` (P-1 a P-4 con resultados y estado), `resumen_22.md` (sección 15) y esta bitácora actualizados.
 
 **Lo que sigue, en orden** (siguiente respaldo: `informe 18.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
-- [ ] K-4 **F1, F3, F4 y F5** (sección 6 de `pendientes.md`, con sus prompts), de a uno al cuaderno: F1 Kumar (¿Wi-Fi o Bluetooth clásico? afecta 4.1.8), F3 Markvicka (¿usa cámara? afecta 1.1 y la Tabla 4), F4 Intisar (¿es 94,6 %? afecta 1.1, la Tabla 3 y la conclusión 3), F5 Rangarajan y Bianchini (¿rojo contra café? afecta 3.2 y 4.1.5).
+- [x] K-4 HECHO (lote 6f, bk `informe 18.md`; respuestas en `Untitled 12.md`) **F1, F3, F4 y F5** (sección 6 de `pendientes.md`, con sus prompts), de a uno al cuaderno: F1 Kumar (¿Wi-Fi o Bluetooth clásico? afecta 4.1.8), F3 Markvicka (¿usa cámara? afecta 1.1 y la Tabla 4), F4 Intisar (¿es 94,6 %? afecta 1.1, la Tabla 3 y la conclusión 3), F5 Rangarajan y Bianchini (¿rojo contra café? afecta 3.2 y 4.1.5).
 - [ ] K-5 Abrir el PDF de Capaldi y ubicar la Tabla 2 (el cuaderno dijo que no existe; la sesión 4 la confirmó en PeerJ). Confirmar a ojo Kp, Ki y Kd de la Fig. 14B.
 - [ ] K-6 Metadatos que no están en los PDF (J-1), cabos I-3 y I-5, limpieza (H-2), Perplexity (B-1 a B-4), tareas del usuario (C-2 a C-9), lote 7 (imágenes, sección G) y lote 8 (cierre).
+- [x] K-7 **Lote 6f** (bk `informe 18.md`; 6 ediciones, a las 19:50): F3 Markvicka (no usa cámara; fila quitada de la Tabla 4), F4 Intisar (94,6 % es solo por forma; 93,33 % por color), F1 Kumar (Wi-Fi; umbrales de RSSI y área de 30 × 20 m en 4.1.8) y F5 Rangarajan y Bianchini (sin rojo-café; 3.2 y 4.1.5 reescritos). Con esto quedan hechos F1 a F7. También 2.3 reescrito (P-25: 32 trabajos distintos, 29 citados).
+
+---
+
+## L. Sesión 9 (6-dic-2026): lectura completa de `informe.md` y actualización de los archivos de control
+
+**Hecho** (skill 2 plan; inicio 22:51, tokens a las 03:51; sin lote de edición al informe)
+- [x] L-1 Se leyó `informe.md` completo y se cotejó con `contexto22.md`, `pendientes.md`, `resumen_22.md` y esta bitácora. Los puntos de Prioridad 1 de la revisión del 22-nov (resumen, sección 5) están todos resueltos en el texto del informe.
+- [x] L-2 `pendientes.md`: estado y respaldos al día (6f hecho; siguiente `informe 19.md`); P-13 y P-25 limpios (se quitó el texto duplicado); F1, F3, F4 y F5 sin las frases anteriores a la verificación; P-28 como parcial; P-30 con 4.4 en versión mínima; sección 7 nueva con los hallazgos R-1 a R-9.
+- [x] L-3 `contexto22.md` y `resumen_22.md` actualizados (sección 16 del resumen).
+
+**Lo que sigue, en orden** (siguiente respaldo: `informe 19.md`; avisar «cambios masivos, bk necesario» antes de cada lote)
+- [ ] L-4 **Metadatos por web** (P-5 a P-14; no necesitan bk porque solo tocan referencias).
+- [ ] L-5 Tareas del usuario: P-20 a P-24 y **R-8** (descripción del cubo y de la base en 3.2); opcional P-26.
+- [ ] L-6 Cabos de `pendientes.md` sección 7 (R-1 a R-9): R-2 (año de Fernández Panadero), R-3 (Apple M2) y R-7 (conteo de 2.3) piden verificación; R-1, R-4, R-5 y R-6 son de edición.
+- [ ] K-5 sigue abierto: ubicar la Tabla 2 de Capaldi en el PDF y confirmar a ojo Kp, Ki y Kd de la Fig. 14B.
+- [ ] Lote 7 (imágenes, sección G) y lote 8 (cierre: 4.4 con cifras propias, coherencia de años, conteos y citas).

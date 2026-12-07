@@ -26,8 +26,6 @@ Estos trabajos coinciden en tres limitaciones que también aplican a este proyec
 
 ![[informe de paso-22-11-2026_23-31-13.png]]
 
-https://pybricks.com/project/spike-prime/arm/camera-arm.jpg
-
 ![[informe de paso-23-11-2026_00-10-13.png]]
 
 **Brecha que atiende este trabajo.** Los trabajos con ESP32 controlan el brazo desde el celular o el navegador, casi siempre sin cámara; los de visión e IA procesan la imagen en una PC o en una Raspberry Pi y envían los ángulos a un microcontrolador; y los de LEGO con cámara la conectan al propio hub o a una computadora. Dang et al. (2026) y Capaldi (2024) ya combinan una PC con visión de aprendizaje profundo y un ESP32 en plataformas educativas; Pybricks y LEGO Ideas muestran que se puede dar visión a un hub LEGO; y hay proyectos abiertos con el ESP32 como puente Wi-Fi a BLE hacia un hub Pybricks. Por eso la novedad que se plantea no es la cámara, ni la PC con visión, ni el puente por separado. En la literatura académica revisada no aparece una combinación de brazo de 4 GDL con hub LEGO Inventor 51515 y Pybricks, control remoto desde una página web servida por un ESP32 y un módulo de visión o IA externo que le envíe las órdenes; los proyectos abiertos encontrados tienen solo partes de esa cadena (Tabla 1), y no se halló una tesis ni un artículo arbitrado que la documente completa. Este informe investiga cómo se puede lograr esa integración con equipo de bajo costo.
@@ -81,7 +79,7 @@ Analizar, a partir de la literatura, las técnicas de visión por computadora e 
 
 El estudio es principalmente documental. Incluye:
 
-- La revisión de 31 trabajos distintos (32 archivos; la tesis de Aucapiña e Iza está cargada dos veces, como tesis y como diapositivas) sobre brazos con visión, IA, control remoto y robótica educativa, más la documentación oficial de Pybricks y proyectos en línea.
+- La revisión de 32 trabajos distintos sobre brazos con visión, IA, control remoto y robótica educativa. Salen de 33 fuentes cargadas en NotebookLM: 32 archivos PDF (la tesis de Aucapiña e Iza está cargada dos veces, como tesis y como diapositivas) y una página web (Valk, 2026). Se citan 29; los otros tres (Petrovič y Agarshev, 2023, sobre juegos construccionistas con LEGO SPIKE Prime; un capítulo de Springer de 2012 sin autor identificado sobre un curso de robótica con LEGO Mindstorms NXT; y Wong et al., 2022, sobre un sistema de bin picking con ROS) se revisaron y no se usaron porque no tratan visión con brazos de bajo costo. Se suman la documentación oficial de Pybricks y proyectos en línea que no se cargaron en el cuaderno.
 - La descripción del prototipo ya implementado: un brazo de cuatro motores con hub LEGO, controlado desde el celular mediante una página web servida por un ESP32 con su propia red Wi-Fi. El ESP32 envía cada orden al hub por Bluetooth (mensajes de difusión de Pybricks) y el hub mueve una sola articulación por orden. Esta parte se probó con el brazo real y se documenta en otra materia.
 - Una propuesta de arquitectura de IA que se apoya en ese prototipo, sin implementarla ni evaluarla sobre el brazo.
 

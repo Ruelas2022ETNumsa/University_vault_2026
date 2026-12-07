@@ -58,6 +58,8 @@ La sección 3.2 dice que la materia "requiere sustentar la implementación de IA
 
 ### Prioridad 1: errores de fondo o contradicciones (se corrigen primero, de a uno)
 
+*Estado al 6-dic (sesión 9, tras leer `informe.md`): los puntos 1 a 7 están resueltos en el texto del informe; el punto 8 sigue parcial (V1 a V11 y N1 a N12 hechos; faltan los metadatos P-5 a P-12 de `pendientes.md`).*
+
 1. **Cámara y módulo de IA: tres versiones distintas.** Tabla 1 (cámara = celular conectado al hub), sección 4.1.6 (versión con cámara de celular, tablas con interpolación) y sección 4.3 (cámara con PC o Raspberry Pi hacia el ESP32). Fijar una sola arquitectura y explicar cómo convive el Bluetooth del hub (emisión del ESP32 frente a la cámara del celular).
 2. **Sección 4.1.8 dice que no hay mediciones de latencia BLE en las fuentes,** pero Tzompantzi et al. (2019) tiene una tabla de tiempos de respuesta (A4). Verificar. También aclarar si los 40 m son de Wi-Fi, BLE o ambos.
 3. **Conclusión 1: rango de acierto 84 % a 94,6 %,** pero 4.1.7 y la Tabla 3 reportan 97,28 %; además el 84 % es "confiabilidad global" (otra métrica).
@@ -334,10 +336,10 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 - **4.1.4:** Capaldi (2024) con los valores de la Fig. 14B (Kp = 0,3, Ki = 0,003, Kd = 2, objetivo de 45°, según la leyenda del gráfico).
 - **Sin cambios:** Suhaeb (el informe no usa las cifras de la Fig. 6) y la Tabla 4 (sigue con MQTT).
 
-**Estado al cierre.** `informe.md` incluye los lotes 1 a 6, 6b, 6c, 6d y 6e. Respaldos `informe 1.md` a `informe 17.md`; **siguiente respaldo: `informe 18.md`**. Abiertos de la sección 6 de `pendientes.md`: F1 (Kumar: ¿Wi-Fi o Bluetooth?, 4.1.8), F3 (Markvicka y la cámara), F4 (Intisar 94,6 %) y F5 (rojo contra café en Rangarajan y Bianchini); cada uno necesita su consulta al cuaderno antes de editar.
+**Estado al cierre.** `informe.md` incluye los lotes 1 a 6, 6b, 6c, 6d, 6e y 6f (el 6f se aplicó después con `informe 18.md`; ver abajo). Respaldos `informe 1.md` a `informe 18.md`; **siguiente respaldo: `informe 19.md`**. Los abiertos que figuraban aquí (F1, F3, F4 y F5) se cerraron en el lote 6f.
 
 **Qué sigue (en este orden).**
-1. F1, F3, F4 y F5 (prompts en `pendientes.md`, sección 6), de a uno.
+1. (Hecho en el lote 6f, abajo) F1, F3, F4 y F5 (prompts en `pendientes.md`, sección 6), de a uno.
 2. Abrir el PDF de Capaldi y ubicar la Tabla 2 (P-4).
 3. Metadatos que no están en los PDF (P-5 a P-14), citas que faltan (P-15 a P-19), tareas del usuario (P-20 a P-26), limpieza (P-27), datos nuevos de Rangarajan y Shah (P-28), imágenes (P-29) y cierre (P-30).
 
@@ -347,3 +349,17 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 - **F1, Kumar:** usa Wi-Fi (IEEE 802.11b/g/n, ESP8266/ESP32); Bluetooth solo aparece como trabajos previos. Los 38, 62 y ~120 ms son de ida y vuelta con RSSI fuerte, moderado y débil, en 30 × 20 m; el instrumento no está en la fuente. 4.1.8 agrega esos datos.
 - **F5, Rangarajan y Bianchini:** no mencionan naranja ni café; sí reportan brillo (p. 8), un bolígrafo azul marino clasificado como gris, un marcador rosa asignado al rojo y uno dorado y granate dividido entre rojo y gris (p. 5). 3.2 y 4.1.5 reescritos sin atribuirles la confusión rojo-café.
 - Con esto quedan hechos F1 a F7.
+
+---
+
+## 16. Registro de la sesión 9 (6-dic-2026; inicio 22:51; skill 2 plan; tokens a las 03:51)
+
+**Alcance.** Se leyó `_start.md`, se hizo la verificación MCP y se activó la skill 2 (plan). Se leyeron `contexto22.md`, `pendientes.md`, `resumen_22.md` y `bitacora_22.md` y se listó qué correcciones críticas seguían abiertas. Luego se leyó `informe.md` completo y se actualizaron esos cuatro archivos. **No se editó `informe.md` ni se hizo ningún respaldo.**
+
+**Lo confirmado en `informe.md`.** Están aplicados los lotes 1 a 6f. Los siete puntos de Prioridad 1 de la sección 5 están resueltos en el texto (arquitectura única, sniffer con City Hub, brecha suavizada, tarea descrita en 3.2, BLE sin cifras de latencia, conclusiones 1 y 3). También existen 2.5 (método de la revisión) y 4.4 en versión mínima; no hay fila «Ambiental» ni bloques internos en 3.3. Las citas del texto y la lista de referencias coinciden entre sí.
+
+**Hallazgos nuevos (R-1 a R-9, en `pendientes.md`, sección 7).** Línea suelta con una URL en 1.1; año 2010 de Fernández Panadero sin marca en el texto aunque la referencia lo marca `[verificar]`; «inferencia en CPU» de la conclusión 3 sin confirmar para el Apple M2 de Capaldi; frase sobre la revista de Kumar que es un juicio sin respaldo; nota de la sección 6 desactualizada; figuras y tabla de 3.3 sin numerar ni titular; conteo de 2.3 (29 citados) que no cuadra con 30 candidatas; `[verificar la descripción del cubo y de la base]` en 3.2 (tarea del usuario); `[cita pendiente]` de 4.1.6 sin búsqueda asignada.
+
+**Cambios en los archivos de control.** `pendientes.md`: estado y respaldos, P-13 y P-25 limpios, F1 a F5 sin las frases previas a la verificación, P-28 parcial, P-30 con 4.4, sección 7 nueva. `contexto22.md`: encabezado, sección 3, respaldos y sección 6 al día. `bitacora_22.md`: K-4 hecho, K-7 (lote 6f) y sección L. Siguiente respaldo del informe: `informe 19.md`.
+
+**Qué sigue.** (1) Metadatos por web (P-5 a P-14, sin bk). (2) Tareas del usuario (P-20 a P-24 y R-8). (3) Verificaciones R-2, R-3 y R-7. (4) Lote 7 (imágenes, R-1 y R-6) y lote 8 (cierre, R-4 y R-5), con bk.
