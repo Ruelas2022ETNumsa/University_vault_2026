@@ -2285,7 +2285,11 @@
         "informe de paso-23-11-2026_00-06-38.png",
         "informe de paso-23-11-2026_00-07-42.png",
         "informe de paso-23-11-2026_00-10-13.png",
-        "informe de paso-23-11-2026_00-12-18.png"
+        "informe de paso-23-11-2026_00-12-18.png",
+        "informe-07-12-2026_18-21-11.png",
+        "informe-07-12-2026_18-23-12.png",
+        "informe-07-12-2026_18-24-27.png",
+        "informe-07-12-2026_18-28-49.png"
       ]
     },
     "_hangar/_legacy/tsk_update-rclone.md": {
@@ -4682,7 +4686,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791168025834,
-      "mtime": 1796613116273
+      "mtime": 1796680616347
     },
     "_PDF/ETN-505": {
       "isPinned": false,
@@ -9364,7 +9368,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795316196458,
-      "mtime": 1796612907856
+      "mtime": 1796682529990
     },
     "python_arm/resumen_22.md": {
       "isPinned": false,
@@ -10099,6 +10103,30 @@
       "isHidden": false,
       "ctime": 1796614286479,
       "mtime": 1796613844288
+    },
+    "_assets/informe-07-12-2026_18-21-11.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796682071699,
+      "mtime": 1796682071699
+    },
+    "_assets/informe-07-12-2026_18-23-12.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796682192726,
+      "mtime": 1796682192726
+    },
+    "_assets/informe-07-12-2026_18-24-27.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796682267542,
+      "mtime": 1796682267542
+    },
+    "_assets/informe-07-12-2026_18-28-49.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796682529408,
+      "mtime": 1796682529408
     }
   },
   "showHidden": false,
