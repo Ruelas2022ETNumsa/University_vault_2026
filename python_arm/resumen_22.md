@@ -340,3 +340,10 @@ Embeds de Obsidian (`![[…]]`); no pude ver su contenido, se asumió que son la
 1. F1, F3, F4 y F5 (prompts en `pendientes.md`, sección 6), de a uno.
 2. Abrir el PDF de Capaldi y ubicar la Tabla 2 (P-4).
 3. Metadatos que no están en los PDF (P-5 a P-14), citas que faltan (P-15 a P-19), tareas del usuario (P-20 a P-26), limpieza (P-27), datos nuevos de Rangarajan y Shah (P-28), imágenes (P-29) y cierre (P-30).
+
+**Lote 6f (bk `informe 18.md`; 6 ediciones; respuestas en `Untitled 12.md`).**
+- **F3, Markvicka:** el artículo no usa cámara ni visión (laptop con Arduino IDE y MATLAB, USB serie al ATmega328; secciones 3.1 y 3.2, pp. 2-4). Se quitó su fila de la Tabla 4; 1.1 estaba bien.
+- **F4, Intisar:** el 94,6 % es real pero es solo clasificación por forma (71/75); por color 93,33 % (70/75) y por tamaño 98,6 % (74/75); sin cifra global. Tabla 3 y conclusión 3 ahora dicen forma y color.
+- **F1, Kumar:** usa Wi-Fi (IEEE 802.11b/g/n, ESP8266/ESP32); Bluetooth solo aparece como trabajos previos. Los 38, 62 y ~120 ms son de ida y vuelta con RSSI fuerte, moderado y débil, en 30 × 20 m; el instrumento no está en la fuente. 4.1.8 agrega esos datos.
+- **F5, Rangarajan y Bianchini:** no mencionan naranja ni café; sí reportan brillo (p. 8), un bolígrafo azul marino clasificado como gris, un marcador rosa asignado al rojo y uno dorado y granate dividido entre rojo y gris (p. 5). 3.2 y 4.1.5 reescritos sin atribuirles la confusión rojo-café.
+- Con esto quedan hechos F1 a F7.
