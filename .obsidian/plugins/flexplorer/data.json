@@ -57,8 +57,7 @@
         "Untitled 11.md",
         "Untitled 12.md",
         "Untitled 13 otro.md",
-        "Nueva carpeta",
-        "desktop.ini"
+        "Nueva carpeta"
       ]
     },
     "MOC": {
@@ -288,8 +287,7 @@
         "_prompt-system.md",
         "_comments-system.md",
         "_sidenotes-system.md",
-        "_habits-system.md",
-        "_assets-section.tmp"
+        "_habits-system.md"
       ]
     },
     "_app/_config/_basic-memory-system.md": {
@@ -4659,14 +4657,17 @@
       "customOrder": [
         "tmp",
         "section.md",
-        "2026-11-08",
         "2026-11-13",
         "2026-11-23",
         "2026-11-26",
         "2026-12-04",
-        "2026-08-12",
-        "2026-11-21",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-08-09",
+        "2026-11-11",
+        "2026-11-12",
+        "draft.md",
+        "promtpx.md",
+        "update_claude_obsidian.md"
       ]
     },
     "Rubbish/tmp": {
@@ -9136,21 +9137,6 @@
       "ctime": 1793805514261,
       "mtime": 1793805514261
     },
-    "Rubbish/2026-11-08": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "data.json",
-        "logbook.md"
-      ]
-    },
-    "Rubbish/2026-11-08/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1793736927840,
-      "mtime": 1793726013000
-    },
     "python_arm/detect_motor.py": {
       "isPinned": false,
       "isHidden": false,
@@ -9222,7 +9208,13 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "data.json"
+        "data.json",
+        "2026-11-13 18.09.41.0",
+        "2026-11-13 18.09.48.0",
+        "2026-11-13 18.53.38.0",
+        "2026-11-13 18.53.40.0",
+        "ha6.py",
+        "resumen_13_nov.md"
       ]
     },
     "Rubbish/2026-11-13/data.json": {
@@ -9465,8 +9457,7 @@
       "sortOrder": "custom",
       "customOrder": [
         "data.json",
-        "informe.md",
-        "logbook.md"
+        "scanned_words.txt"
       ]
     },
     "Rubbish/2026-11-23/data.json": {
@@ -9510,7 +9501,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "data.json"
+        "informe_seccion4_desarrollo_proyecto.docx"
       ]
     },
     "informe_seccion1_introduccion_antecedentes.docx": {
@@ -9555,15 +9546,7 @@
       "sortOrder": "custom",
       "customOrder": [
         "data.json",
-        "bitacora_22.md",
-        "contexto22.md",
-        "informe.md",
-        "informe 2 1.md",
-        "logbook.md",
-        "resumen_21.md",
-        "resumen_21 1.md",
-        "resumen_22.md",
-        "resumen_22 1.md"
+        "scanned_words.txt"
       ]
     },
     "Rubbish/2026-12-04/data.json": {
@@ -9758,25 +9741,22 @@
       "ctime": 1796682529408,
       "mtime": 1796682529408
     },
-    "desktop.ini": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1781385033420,
-      "mtime": 1781385033422
-    },
     "Nueva carpeta": {
       "isPinned": false,
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "~$forme_s1 - copia.docx",
         "informe_s1.docx",
         "informe_s1 - copia.docx",
         "informe_s2.docx",
         "informe_s3.docx",
         "informe_s4.docx",
         "informe_s5.docx",
-        "informe_s6.docx"
+        "informe_s6.docx",
+        "informe_s1 - copiaqqq.docx",
+        "informe_s1_version_limpia.docx",
+        "LAB11_finalaaaa.docx",
+        "PROY_brazo_robotico.pdf"
       ]
     },
     "Nueva carpeta/informe_s1 - copia.docx": {
@@ -9821,12 +9801,6 @@
       "ctime": 1796691257730,
       "mtime": 1796686283000
     },
-    "Nueva carpeta/~$forme_s1 - copia.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796691291918,
-      "mtime": 1796691291918
-    },
     "python_arm/informe 22.md": {
       "isPinned": false,
       "isHidden": false,
@@ -9839,269 +9813,15 @@
       "ctime": 1796691258332,
       "mtime": 1796686272000
     },
-    "Rubbish/2026-08-12": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "PDF-903",
-        "PDF-921",
-        "PDF-Microprocesadores"
-      ]
-    },
-    "Rubbish/2026-08-12/PDF-903": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "903_LIBRO_ING",
-        "img903",
-        "ING_PDF",
-        "intel"
-      ]
-    },
-    "Rubbish/2026-08-12/PDF-903/img903": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "Cap1"
-      ]
-    },
-    "Rubbish/2026-08-12/PDF-903/img903/Cap1": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-08-12/PDF-903/903_LIBRO_ING": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-08-12/PDF-903/ING_PDF": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-08-12/PDF-903/intel": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-08-12/PDF-921": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-08-12/PDF-Microprocesadores": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "lobrossss",
-        "Temas"
-      ]
-    },
-    "Rubbish/2026-08-12/PDF-Microprocesadores/lobrossss": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-08-12/PDF-Microprocesadores/Temas": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": []
-    },
-    "Rubbish/2026-11-21": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "2026-11-21 19.29.00.0",
-        "2026-11-21 19.29.06.0",
-        "2026-11-21 19.40.26.0",
-        "2026-11-21 20.21.37.0",
-        "2026-11-21 21.23.26.0",
-        "data.json",
-        "ha9.py",
-        "informe.md",
-        "logbook.md",
-        "main.py",
-        "resumen_21.md",
-        "web_control.py"
-      ]
-    },
-    "Rubbish/2026-11-21/2026-11-21 19.29.06.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "data.json"
-      ]
-    },
-    "Rubbish/2026-11-21/2026-11-21 19.29.06.0/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794604526562,
-      "mtime": 1794605915563
-    },
-    "Rubbish/2026-11-21/2026-11-21 19.29.00.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "data.json"
-      ]
-    },
-    "Rubbish/2026-11-21/2026-11-21 19.29.00.0/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1788818414684,
-      "mtime": 1787551993000
-    },
-    "Rubbish/2026-11-21/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1788818414588,
-      "mtime": 1788571331000
-    },
-    "Rubbish/2026-11-21/2026-11-21 19.40.26.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "resumen_21.md"
-      ]
-    },
-    "Rubbish/2026-11-21/2026-11-21 19.40.26.0/resumen_21.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795304086701,
-      "mtime": 1795304083000
-    },
-    "Rubbish/2026-11-21/ha9.py": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795306254071,
-      "mtime": 1795306217000
-    },
-    "Rubbish/2026-11-21/2026-11-21 21.23.26.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "logbook.md",
-        "resumen_21.md"
-      ]
-    },
-    "Rubbish/2026-11-21/2026-11-21 21.23.26.0/logbook.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795305610460,
-      "mtime": 1795304691000
-    },
-    "Rubbish/2026-11-21/2026-11-21 21.23.26.0/resumen_21.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795306896152,
-      "mtime": 1795306892000
-    },
-    "Rubbish/2026-11-21/informe.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795303737651,
-      "mtime": 1795268232000
-    },
-    "Rubbish/2026-11-21/2026-11-21 20.21.37.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "resumen_21.md"
-      ]
-    },
-    "Rubbish/2026-11-21/2026-11-21 20.21.37.0/resumen_21.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795304424800,
-      "mtime": 1795304421000
-    },
-    "Rubbish/2026-11-21/logbook.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1794172480444,
-      "mtime": 1793759374000
-    },
-    "Rubbish/2026-11-21/resumen_21.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795303737651,
-      "mtime": 1795270297000
-    },
-    "Rubbish/2026-11-21/web_control.py": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795305610636,
-      "mtime": 1795305322000
-    },
-    "Rubbish/2026-11-21/main.py": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1786229032001,
-      "mtime": 1785777190000
-    },
-    "Rubbish/2026-11-08/logbook.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1792675969193,
-      "mtime": 1792379566000
-    },
-    "Rubbish/2026-11-23/logbook.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795310604606,
-      "mtime": 1795310547000
-    },
-    "Rubbish/2026-11-23/informe.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795317191953,
-      "mtime": 1795316196000
-    },
     "Rubbish/2026-12-07": {
       "isPinned": false,
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
-        "bitacora_22.md",
-        "contexto22.md",
         "data.json",
-        "informe.md",
-        "informe 10.md",
-        "informe 11.md",
-        "informe 12.md",
-        "informe 13.md",
-        "resumen_22.md"
+        "informe_s1_version_limpia.docx",
+        "scanned_words.txt"
       ]
-    },
-    "Rubbish/2026-12-07/bitacora_22.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339458,
-      "mtime": 1796261604000
-    },
-    "Rubbish/2026-12-07/contexto22.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339458,
-      "mtime": 1796261583000
     },
     "Rubbish/2026-12-07/data.json": {
       "isPinned": false,
@@ -10109,113 +9829,283 @@
       "ctime": 1796396341923,
       "mtime": 1796400462079
     },
-    "Rubbish/2026-12-07/informe 11.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339556,
-      "mtime": 1796255886000
-    },
-    "Rubbish/2026-12-07/informe 12.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339556,
-      "mtime": 1796256183000
-    },
-    "Rubbish/2026-12-07/informe 13.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339556,
-      "mtime": 1796256681000
-    },
-    "Rubbish/2026-12-07/informe.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339458,
-      "mtime": 1796261444000
-    },
-    "Rubbish/2026-12-07/informe 10.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339556,
-      "mtime": 1795407139000
-    },
-    "Rubbish/2026-12-07/resumen_22.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1796396339458,
-      "mtime": 1796261559000
-    },
-    "Rubbish/2026-12-04/contexto22.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438359288,
-      "mtime": 1795402350000
-    },
-    "Rubbish/2026-12-04/informe 2 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795317192840,
-      "mtime": 1795268232000
-    },
-    "Rubbish/2026-12-04/bitacora_22.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438359288,
-      "mtime": 1795407756000
-    },
-    "Rubbish/2026-12-04/informe.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438359288,
-      "mtime": 1795407139000
-    },
-    "Rubbish/2026-12-04/logbook.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438359201,
-      "mtime": 1795404237000
-    },
-    "Rubbish/2026-12-04/resumen_22 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438359304,
-      "mtime": 1795396958000
-    },
-    "Rubbish/2026-12-04/resumen_21.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795310604483,
-      "mtime": 1795310285000
-    },
-    "Rubbish/2026-12-04/resumen_21 1.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795310254037,
-      "mtime": 1795306892000
-    },
-    "Rubbish/2026-12-04/resumen_22.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438359304,
-      "mtime": 1795407720000
-    },
-    "Rubbish/2026-11-26/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795438366297,
-      "mtime": 1795438387038
-    },
     "_assets/Pasted image 20261207183519.png": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1796691258629,
       "mtime": 1796682919000
     },
-    "_app/_config/_assets-section.tmp": {
+    "Nueva carpeta/informe_s1_version_limpia.docx": {
       "isPinned": false,
       "isHidden": false,
-      "ctime": 1781384733037,
-      "mtime": 1779920740000
+      "ctime": 1796692854600,
+      "mtime": 1796693465000
+    },
+    "Nueva carpeta/informe_s1 - copiaqqq.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796692265070,
+      "mtime": 1796692260000
+    },
+    "Nueva carpeta/PROY_brazo_robotico.pdf": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796693797773,
+      "mtime": 1796693792000
+    },
+    "Nueva carpeta/LAB11_finalaaaa.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796693091242,
+      "mtime": 1745704678019
+    },
+    "Rubbish/2026-08-09": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "img903"
+      ]
+    },
+    "Rubbish/2026-08-09/img903": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Cap1"
+      ]
+    },
+    "Rubbish/2026-08-09/img903/Cap1": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": []
+    },
+    "Rubbish/2026-11-11": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "2026-11-11 16.22.00.0",
+        "2026-11-11 16.22.36.0",
+        "2026-11-11 16.22.44.0",
+        "2026-11-11 16.23.18.0",
+        "2026-11-11 16.23.50.0",
+        "data.json",
+        "scanned_words.txt"
+      ]
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.22.00.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "scanned_words.txt"
+      ]
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.22.00.0/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794428466000
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.22.36.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "scanned_words.txt"
+      ]
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.22.36.0/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794428505000
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.22.44.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "scanned_words.txt"
+      ]
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.22.44.0/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794428545000
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.23.18.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "scanned_words.txt"
+      ]
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.23.18.0/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794428554000
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.23.50.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "scanned_words.txt"
+      ]
+    },
+    "Rubbish/2026-11-11/2026-11-11 16.23.50.0/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794428583000
+    },
+    "Rubbish/2026-11-11/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794182763000
+    },
+    "Rubbish/2026-11-11/data.json": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1781109169958,
+      "mtime": 1794335789305
+    },
+    "Rubbish/2026-11-12": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "data.json"
+      ]
+    },
+    "Rubbish/2026-11-12/data.json": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1781109169958,
+      "mtime": 1794428466000
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.09.41.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "ha6.py"
+      ]
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.09.41.0/ha6.py": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794606717209,
+      "mtime": 1794607420000
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.09.48.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "resumen_13_nov.md"
+      ]
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.09.48.0/resumen_13_nov.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794606717234,
+      "mtime": 1794607420000
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.53.38.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "resumen_13_nov.md"
+      ]
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.53.38.0/resumen_13_nov.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794606717234,
+      "mtime": 1794607785000
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.53.40.0": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "ha6.py"
+      ]
+    },
+    "Rubbish/2026-11-13/2026-11-13 18.53.40.0/ha6.py": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794606717209,
+      "mtime": 1794607776000
+    },
+    "Rubbish/2026-11-13/ha6.py": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794606717209,
+      "mtime": 1794606712000
+    },
+    "Rubbish/2026-11-13/resumen_13_nov.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794606717234,
+      "mtime": 1794606712000
+    },
+    "Rubbish/2026-11-23/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1794606086000
+    },
+    "Rubbish/2026-11-26/informe_seccion4_desarrollo_proyecto.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795662264403,
+      "mtime": 1795662266334
+    },
+    "Rubbish/2026-12-04/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1795438405000
+    },
+    "Rubbish/2026-12-07/scanned_words.txt": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1780114193327,
+      "mtime": 1796691421000
+    },
+    "Rubbish/2026-12-07/informe_s1_version_limpia.docx": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796692854600,
+      "mtime": 1796692854809
+    },
+    "Rubbish/draft.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1787873236332,
+      "mtime": 1787873236332
+    },
+    "Rubbish/promtpx.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1788059578784,
+      "mtime": 1788216286937
+    },
+    "Rubbish/update_claude_obsidian.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1790993910267,
+      "mtime": 1790993910267
     }
   },
   "showHidden": false,
