@@ -154,3 +154,69 @@ $$FSL = 20\log_{10}(80) + 20\log_{10}(5.8) + 92.4 = 38.06 + 15.27 + 92.4 = 145.7
 
 **Resultado: la pérdida en el espacio libre es de aproximadamente 145.7 dB.**
 
+---
+---
+
+# Tarea 3
+
+## 1. Investiga en la red de tu casa o en otro lugar, donde te conectas a una red inalámbrica, si el dispositivo es un punto de acceso inalámbrico (AP) o un router inalámbrico, y explica ¿cómo te diste cuenta?.
+
+---
+
+El equipo que entrega Internet y WiFi en mi casa es un **router inalámbrico** (un equipo Huawei del proveedor de Internet, Entel) y no un punto de acceso (AP). Un AP trabaja en la Capa 2 y solo conecta la red cableada con la inalámbrica, mientras que un router trabaja en la Capa 3, conecta redes distintas y entrega el acceso a Internet. Me di cuenta por estas cuatro comprobaciones:
+
+1. **Puertos físicos:** al equipo llega un cable amarillo (fibra óptica) por un puerto marcado como **PON**, que es la entrada del proveedor (equivale al puerto WAN), y además tiene puertos LAN separados para los equipos de la casa. Un AP normalmente solo tiene un puerto Ethernet de enlace hacia un router.
+2. **Puerta de enlace:** con el comando `ipconfig` en mi PC, la puerta de enlace predeterminada es **192.168.100.1**, que es la misma dirección del equipo (la aplicación WiFiman también la muestra como "portal"). Es decir, el equipo es la salida de toda la red hacia Internet. En un AP, la puerta de enlace sería otro dispositivo.
+3. **DHCP:** mi PC (192.168.100.10) y mi celular (192.168.100.7) recibieron su dirección IP automáticamente, ambos en la misma red 192.168.100.0/24. Eso indica que el equipo tiene un servidor DHCP, función propia de un router y no de un AP.
+4. **NAT:** los dispositivos de mi casa usan direcciones IP privadas (192.168.100.x), pero hacia Internet salen con una **IP pública del proveedor**, que WiFiman muestra por separado. Esa traducción de direcciones (NAT) solo la hace un router.
+
+**Conclusión:** es un **router inalámbrico** que integra la conexión de fibra del proveedor y un punto de acceso WiFi.
+
+## 2. Utilizando la aplicación móvil que te recomendaron en la sesión en vivo, identifica qué estándar WiFi está utilizando tu dispositivo móvil, con qué canal, a qué frecuencia y qué protocolo de seguridad tiene configurado?
+
+---
+
+Usé la aplicación **WiFiman** en mi celular (Realme 11 5G) conectado al WiFi de mi casa. Estos son los datos que mostró sobre mi conexión:
+
+| Dato | Resultado |
+|---|---|
+| **Estándar WiFi** | Wi-Fi 5 (IEEE 802.11ac) |
+| **Canal** | 149 |
+| **Frecuencia** | 5 GHz (el canal 149 corresponde a 5745 MHz) |
+| **Seguridad** | WPA/WPA2-Personal |
+
+Los datos son coherentes entre sí: el estándar 802.11ac opera exclusivamente en la banda de 5 GHz, y el canal 149 pertenece a esa banda. Esta banda ofrece mayor velocidad y menos interferencia que la de 2.4 GHz, aunque la señal se debilita más con paredes y muebles. En la prueba obtuve una señal de **-72 dBm**, una velocidad de **41.1 Mbps de bajada y 9.1 Mbps de subida**, y una latencia de 88 ms.
+
+Sobre la seguridad, **WPA/WPA2-Personal** significa que la red acepta ambos protocolos por compatibilidad con equipos antiguos. WPA2 es mucho más robusto que WPA (que usa TKIP), por lo que lo recomendable sería configurar el router solo en WPA2 o, mejor aún, en WPA3 si los equipos lo permiten.
+
+
+
+## 3. Vamos a suponer que acabas de comprar un enrutador inalámbrico. Sugiere al menos dos tareas de configuración para brindar mayor seguridad al dispositivo.
+
+---
+
+Un enrutador es la puerta de enlace de la red y su primera línea de defensa, por eso lo primero que haría al configurarlo es lo siguiente:
+
+1. **Cambiar la contraseña de administración que viene de fábrica** por una clave robusta (mayúsculas, minúsculas, números y símbolos). Con la clave por defecto, cualquiera que la conozca o la pruebe por fuerza bruta o diccionario podría entrar a la configuración y tomar el control del equipo.
+2. **Activar el cifrado inalámbrico WPA2 o WPA3** (nunca WEP) con una contraseña WiFi segura. Así se evita que personas no autorizadas se conecten a la red o capturen el tráfico que viaja por el aire.
+3. **Actualizar el firmware** del enrutador a la última versión. Los parches corrigen vulnerabilidades conocidas que un atacante podría aprovechar para tomar el control del equipo o dejarlo fuera de servicio.
+
+Como medidas adicionales, desactivar la administración remota desde Internet, cambiar el nombre de red (SSID) de fábrica y desactivar WPS.
+
+## 4. De los tres enfoques utilizados para la solución de problemas en la red: De arriba hacia abajo, de abajo hacia arriba o del medio hacia abajo, ¿cuál prefieres tú y por qué?
+
+---
+
+Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`. Según el resultado se decide hacia dónde seguir:
+
+- Si el `ping` **responde**, la conectividad IP funciona y el problema está en las capas superiores (transporte, sesión, presentación o aplicación), así que se sigue **hacia arriba**.
+- Si el `ping` **falla**, el problema está en las capas inferiores (enlace de datos o física: WiFi, cables, equipos), así que se sigue **hacia abajo**.
+
+**Por qué lo prefiero:** porque con una sola prueba se descarta la mitad del modelo OSI, lo que lo hace el método más rápido cuando no se sabe de antemano si la falla es de hardware o de software. Los otros dos enfoques parten de un supuesto: el de abajo hacia arriba revisa primero cables y equipos aunque el problema sea una aplicación, y el de arriba hacia abajo revisa primero el software aunque el problema sea físico, y en ambos se puede perder tiempo.
+
+**Ejemplo en mi casa:** si una página no abre, hago `ping` a la puerta de enlace (192.168.100.1). Si responde, mi red local está bien y busco el problema más allá (Internet, DNS o el sitio). Si no responde, reviso la conexión WiFi, el cable y el router.
+
+**Limitación:** este enfoque ayuda a ubicar el tramo donde está la falla, pero después hay que hacer pruebas adicionales para encontrar y reparar la causa exacta.
+
+
+
