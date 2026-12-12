@@ -74,7 +74,9 @@
         "resp CRIC T2.md",
         "resp CRIC 1.md",
         "informe CRIC.md",
-        "informe CRIC 1.md"
+        "informe CRIC 2.md",
+        "informe CRIC 1.md",
+        "Untitled 13.md"
       ]
     },
     "MOC": {
@@ -2308,7 +2310,11 @@
         "informe-07-12-2026_18-23-12.png",
         "informe-07-12-2026_18-24-27.png",
         "informe-07-12-2026_18-28-49.png",
-        "Pasted image 20261207183519.png"
+        "Pasted image 20261207183519.png",
+        "informe CRIC-12-12-2026_18-40-26.png",
+        "informe CRIC-12-12-2026_18-41-25.png",
+        "informe CRIC-12-12-2026_18-43-32.png",
+        "informe CRIC-12-12-2026_18-47-02.png"
       ]
     },
     "_hangar/_legacy/tsk_update-rclone.md": {
@@ -10073,7 +10079,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109907432,
-      "mtime": 1797110956165
+      "mtime": 1797115623512
     },
     "resp CRIC 1.md": {
       "isPinned": false,
@@ -10127,7 +10133,43 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109127165,
-      "mtime": 1797109593414
+      "mtime": 1797114288447
+    },
+    "informe CRIC 2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109907432,
+      "mtime": 1797113920357
+    },
+    "Untitled 13.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797115077339,
+      "mtime": 1797115121140
+    },
+    "_assets/informe CRIC-12-12-2026_18-40-26.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797115226771,
+      "mtime": 1797115226771
+    },
+    "_assets/informe CRIC-12-12-2026_18-41-25.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797115285614,
+      "mtime": 1797115285614
+    },
+    "_assets/informe CRIC-12-12-2026_18-43-32.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797115412319,
+      "mtime": 1797115412319
+    },
+    "_assets/informe CRIC-12-12-2026_18-47-02.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797115622967,
+      "mtime": 1797115622967
     }
   },
   "showHidden": false,

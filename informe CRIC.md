@@ -89,6 +89,8 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 
 El **espectro electromagnético** es la escala que clasifica todas las ondas electromagnéticas según su **frecuencia**, su **longitud de onda** y su **energía**. Se ordena como una regla: a un extremo están las ondas de **mayor longitud de onda y menor frecuencia** (ondas de radio) y, a medida que se avanza, las ondas se vuelven más cortas, de mayor frecuencia y más energéticas: microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma.
 
+![[informe CRIC-12-12-2026_18-41-25.png]]
+
 La frecuencia y la longitud de onda son **inversamente proporcionales**:
 
 $$\lambda = \frac{c}{f}$$
@@ -118,6 +120,8 @@ Primero, un resumen de los cuatro fenómenos:
 | **Refracción** | La onda cambia de velocidad y dirección al pasar a un medio de distinta densidad (aire, agua, capas de la atmósfera). | Dobla la trayectoria de la señal. |
 
 **Mi elección: la difracción.** Es la que mejor ayuda a la propagación porque permite que la señal llegue a lugares **sin línea de vista directa** (NLOS). Como las ondas de radio viajan en línea recta, un cerro o un edificio las bloquearía por completo, pero por difracción la onda se curva en los bordes del obstáculo y alcanza al receptor que queda detrás.
+
+![[informe CRIC-12-12-2026_18-43-32.png]]
 
 **Circunstancias en las que más ayuda:**
 
@@ -207,7 +211,11 @@ Como medidas adicionales, desactivar la administración remota desde Internet, c
 
 ---
 
-Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`. Según el resultado se decide hacia dónde seguir:
+Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`.
+
+![[informe CRIC-12-12-2026_18-47-02.png]]
+
+ Según el resultado se decide hacia dónde seguir:
 
 - Si el `ping` **responde**, la conectividad IP funciona y el problema está en las capas superiores (transporte, sesión, presentación o aplicación), así que se sigue **hacia arriba**.
 - Si el `ping` **falla**, el problema está en las capas inferiores (enlace de datos o física: WiFi, cables, equipos), así que se sigue **hacia abajo**.
@@ -217,6 +225,59 @@ Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste e
 **Ejemplo en mi casa:** si una página no abre, hago `ping` a la puerta de enlace (192.168.100.1). Si responde, mi red local está bien y busco el problema más allá (Internet, DNS o el sitio). Si no responde, reviso la conexión WiFi, el cable y el router.
 
 **Limitación:** este enfoque ayuda a ubicar el tramo donde está la falla, pero después hay que hacer pruebas adicionales para encontrar y reparar la causa exacta.
+
+---
+---
+
+# Tarea 4
+
+## 1. Después de conocer el Estudio de Viabilidad, ¿Hay algún componente o idea que recomendarías incluir en este estudio?
+
+---
+
+Recomendaría incluir una **proyección financiera a 3-5 años con un fondo de reserva para la renovación de equipos**.
+
+El estudio de viabilidad analiza los ingresos y egresos (CAPEX y OPEX) solo hasta los 24 meses. En ese período la red puede funcionar con subvenciones o donaciones para comprar los equipos. Sin embargo, los equipos instalados a la intemperie (radios, fuentes de poder, baterías) tienen una vida útil limitada y pueden dañarse por descargas eléctricas o por el clima. Si la tarifa solo cubre los gastos de operación, cuando se acabe el subsidio y falle un equipo importante no habrá dinero para reemplazarlo y la red podría dejar de funcionar.
+
+Por eso propondría:
+
+- **Ampliar el horizonte de proyección** a 3-5 años, considerando también la inflación.
+- **Incluir en la tarifa mensual una partida de amortización** de los equipos.
+- **Crear un fondo de reserva obligatorio** para reponer equipos dañados o desgastados.
+
+De esta forma, el proyecto sería sostenible más allá del período inicial y no dependería únicamente de subvenciones externas.
+
+## 2. Habiendo aprendido a calcular el Presupuesto de Enlace en una conexión punto a punto. ¿Cuál de los elementos incluidos en el análisis, serían marginales o inexistentes en las redes inalámbricas modernas que utilizan equipos como Ubiquiti o Mikrotik?
+
+---
+
+En los equipos modernos como Ubiquiti (LiteBeam, PowerBeam, NanoStation) o MikroTik (LHG, SXT), la radio y la antena vienen integradas en una sola unidad. Por eso, los siguientes elementos del presupuesto de enlace son **marginales o inexistentes**:
+
+1. **Pérdidas en el cable coaxial de RF:** la radio está conectada directamente a la antena dentro del mismo equipo, así que no hay metros de cable coaxial. El cable que baja de la torre es un cable de red Ethernet con alimentación PoE, que lleva datos y corriente, no señal de radiofrecuencia.
+2. **Pérdidas en conectores y pigtails:** la ruta de la señal es interna y sellada. El único conector externo es el puerto RJ45 de datos, por lo que desaparece la pérdida de 0.25 a 0.5 dB por conector y de cerca de 1 dB por pararrayos de RF.
+3. **Amplificadores externos:** la radio ya incorpora su propio amplificador, así que no se necesitan amplificadores externos (que además agregan ruido y pueden superar los límites legales de potencia).
+
+**Siguen siendo necesarios** en el cálculo: la potencia de transmisión, la ganancia de las antenas, la pérdida en el espacio libre (FSL), las pérdidas por obstáculos, la sensibilidad del receptor y el margen de enlace, porque dependen de la física del enlace y no del tipo de equipo.
+
+Esto aplica a equipos **integrados**. Si se usa una radio con antena externa, los cables, pigtails y conectores sí deben incluirse en el cálculo.
+
+## 3. En el marco del plan de implementación, menciona dos ejemplos que podrían poner en riesgo el éxito del proyecto, pese a que el estudio de viabilidad hubiera logrado resultados positivos y favorables para la ejecución del proyecto.
+
+---
+
+Un estudio de viabilidad favorable valida las condiciones iniciales (línea de vista, costos y ingresos proyectados), pero no garantiza el éxito durante la ejecución. Dos ejemplos de riesgos son:
+
+**1. Falta de apropiación de la comunidad y conflictos político-sociales**
+
+Aunque el proyecto sea técnica y financieramente viable, si la comunidad lo percibe como algo impuesto desde afuera, o si se asocia con un grupo político o un líder en particular, los usuarios no lo adoptan ni pagan las cuotas, y la infraestructura queda expuesta a rechazo, sabotaje o remoción de los equipos. El material cita el caso de los antiguos telecentros estatales, que fueron abandonados por no consultar a la comunidad desde el inicio.
+
+*Mitigación:* realizar reuniones públicas transparentes desde la etapa inicial, someter las decisiones a una prueba de consenso, diversificar al grupo impulsor y establecer una estructura de gobernanza clara. También se puede involucrar a los miembros de la comunidad en la instalación y en el uso de espacios para los nodos, para que sientan la red como propia.
+
+**2. Falta de sostenibilidad financiera para reemplazar equipos**
+
+El estudio proyecta ingresos y gastos a 24 meses. En ese período la red puede funcionar con donaciones o subsidios, pero los equipos de exterior se desgastan o se dañan con el tiempo. Si las tarifas solo cubren los gastos de operación y no se ahorró para reponer equipos, la red colapsa en la primera falla grave de hardware por falta de dinero, aunque el estudio inicial haya sido positivo.
+
+*Mitigación:* diseñar un plan financiero con márgenes por encima del punto de equilibrio para formar un fondo de reserva obligatorio, incluir una partida mensual de amortización de equipos, exigir garantías y acuerdos de nivel de servicio (SLA) a los proveedores, y diversificar los ingresos (por ejemplo, cobrar a empresas locales para subsidiar el acceso público).
 
 
 
