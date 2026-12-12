@@ -3,11 +3,11 @@
 
 ---
 
-La red que describo es la de **mi casa**. Está formada por un solo dispositivo central, un **router Huawei** entregado por el proveedor de Internet (ISP), que integra tres funciones:
+La red que describo es la de **mi casa**. Está formada por un solo dispositivo central, un **router Huawei** entregado por el proveedor de Internet (ISP, Entel), conectado por **fibra óptica**, que integra tres funciones:
 
-- **Módem:** recibe el cable de Internet del ISP y convierte la señal externa en señal digital utilizable por la red.
-- **Router:** actúa como puerta de enlace (*gateway*) hacia Internet, asigna direcciones IP a los dispositivos mediante DHCP y realiza NAT.
-- **Punto de acceso (AP):** emite la señal Wi-Fi que cubre toda la casa.
+- **Módem / terminal óptico (ONT):** recibe la fibra óptica del ISP por su puerto **PON** y convierte las señales de luz en señales digitales utilizables por la red.
+- **Router:** actúa como puerta de enlace (*gateway*) hacia Internet, asigna direcciones IP a los dispositivos mediante DHCP y realiza NAT. La red interna es la **192.168.100.0/24** y la puerta de enlace es **192.168.100.1**.
+- **Punto de acceso (AP):** emite la señal Wi-Fi (IEEE 802.11) que cubre toda la casa.
 
 **Dispositivos conectados y cómo se conectan:**
 
@@ -18,9 +18,13 @@ La red que describo es la de **mi casa**. Está formada por un solo dispositivo 
 | TV de la sala                    | Cable Ethernet al router         |
 | Teléfonos celulares              | Inalámbrica, Wi-Fi (IEEE 802.11) |
 
-**Cómo está organizada:** el cable de Internet del ISP llega únicamente al router Huawei. Desde ahí, los tres equipos fijos se conectan por **cable Ethernet (UTP)**, que ofrece estabilidad y velocidad en distancias cortas, y los celulares se conectan por **Wi-Fi en modo infraestructura**, coordinados por el punto de acceso del propio router.
+**Cómo está organizada:** el cable de **fibra óptica** del ISP llega únicamente al router Huawei, por su puerto PON. Desde ahí, los tres equipos fijos (mi PC, la PC de mi hermana y la TV de la sala) se conectan por **cable Ethernet (UTP)** a los puertos LAN del router, que ofrece estabilidad y velocidad en distancias cortas, y los celulares se conectan por **Wi-Fi en modo infraestructura**, coordinados por el punto de acceso del propio router.
 
 **Topología:** física en **estrella**, porque todos los dispositivos se conectan directamente a un nodo central (el router). Su ventaja es que si un equipo o cable falla, los demás siguen funcionando. Su desventaja es que el router es un **punto único de falla**: si se cae, toda la red queda sin servicio.
+
+![[informe CRIC bk-12-12-2026_18-55-07.png]]
+
+
 
 ## 2. ¿Conoces alguna organización además de la IEEE que trabaja o desarrolla estándares de Redes o Telecomunicaciones?
 
@@ -79,8 +83,7 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 - **Ventaja:** **alta confiabilidad.** Los datos llegan completos, sin errores y en el orden correcto.
 - **Desventaja:** **mayor sobrecarga y menor velocidad.** Establecer la conexión, enviar confirmaciones y controlar el flujo agrega latencia. UDP, en cambio, es más rápido y ligero, pero no garantiza la entrega.
 
-
-
+![[informe CRIC bk-12-12-2026_18-58-55.png]]
 
 
 ## 2. En tus propias palabras, describe el Espectro Electromagnético. Además, menciona dos tipos de ondas y sus aplicaciones.
@@ -89,7 +92,9 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 
 El **espectro electromagnético** es la escala que clasifica todas las ondas electromagnéticas según su **frecuencia**, su **longitud de onda** y su **energía**. Se ordena como una regla: a un extremo están las ondas de **mayor longitud de onda y menor frecuencia** (ondas de radio) y, a medida que se avanza, las ondas se vuelven más cortas, de mayor frecuencia y más energéticas: microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma.
 
-![[informe CRIC-12-12-2026_18-41-25.png]]
+![[informe CRIC bk-12-12-2026_18-41-25.png]]
+
+*Espectro electromagnético: de izquierda a derecha aumentan la frecuencia y la energía, y disminuye la longitud de onda. Fuente: M05_Radiofísica.pdf, diapositiva 6.*
 
 La frecuencia y la longitud de onda son **inversamente proporcionales**:
 
@@ -121,7 +126,9 @@ Primero, un resumen de los cuatro fenómenos:
 
 **Mi elección: la difracción.** Es la que mejor ayuda a la propagación porque permite que la señal llegue a lugares **sin línea de vista directa** (NLOS). Como las ondas de radio viajan en línea recta, un cerro o un edificio las bloquearía por completo, pero por difracción la onda se curva en los bordes del obstáculo y alcanza al receptor que queda detrás.
 
-![[informe CRIC-12-12-2026_18-43-32.png]]
+![[informe CRIC-12-12-2026_19-17-24.png]]
+
+*Difracción: la señal rodea el cerro y llega al receptor sin línea de vista directa. Fuente: M05_Radiofísica.pdf, diapositiva 19.*
 
 **Circunstancias en las que más ayuda:**
 
@@ -213,7 +220,7 @@ Como medidas adicionales, desactivar la administración remota desde Internet, c
 
 Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`.
 
-![[informe CRIC-12-12-2026_18-47-02.png]]
+![[informe CRIC bk-12-12-2026_18-47-02.png]]
 
  Según el resultado se decide hacia dónde seguir:
 
@@ -256,6 +263,11 @@ En los equipos modernos como Ubiquiti (LiteBeam, PowerBeam, NanoStation) o Mikro
 1. **Pérdidas en el cable coaxial de RF:** la radio está conectada directamente a la antena dentro del mismo equipo, así que no hay metros de cable coaxial. El cable que baja de la torre es un cable de red Ethernet con alimentación PoE, que lleva datos y corriente, no señal de radiofrecuencia.
 2. **Pérdidas en conectores y pigtails:** la ruta de la señal es interna y sellada. El único conector externo es el puerto RJ45 de datos, por lo que desaparece la pérdida de 0.25 a 0.5 dB por conector y de cerca de 1 dB por pararrayos de RF.
 3. **Amplificadores externos:** la radio ya incorpora su propio amplificador, así que no se necesitan amplificadores externos (que además agregan ruido y pueden superar los límites legales de potencia).
+
+![[informe CRIC bk-12-12-2026_18-51-17.png]]
+
+*Esquema clásico de un enlace: hay un cable entre el equipo y la antena. En equipos integrados (Ubiquiti, MikroTik) ese cable no existe, por eso sus pérdidas desaparecen. Fuente: M10_Presupuesto_de_enlace.pdf, diapositiva 3.*
+
 
 **Siguen siendo necesarios** en el cálculo: la potencia de transmisión, la ganancia de las antenas, la pérdida en el espacio libre (FSL), las pérdidas por obstáculos, la sensibilidad del receptor y el margen de enlace, porque dependen de la física del enlace y no del tipo de equipo.
 
