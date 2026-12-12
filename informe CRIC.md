@@ -60,10 +60,97 @@ La **MAC** es como el número de casa grabado en la estructura de un edificio: n
 | **Alcance** | Local (mismo segmento de red) | Global, permite enrutar entre redes |
 | **Uso** | Entregar tramas entre dispositivos adyacentes | Identificar el dispositivo y enrutar paquetes entre redes |
 
+---
+---
+
 # Tarea 2
 
-1. ¿Cuál es la diferencia entre un protocolo orientado a conexión y otro no orientado a conexión?. Menciona una ventaja y una desventaja, de uno con relación al otro.
-2. En tus propias palabras, describe el Espectro Electromagnético. Además, menciona dos tipos de ondas y sus aplicaciones.
-3. Entre los fenómenos que hemos estudiado: absorción, reflexión, difracción y refracción, ¿cuál consideras que puede ayudar mejor a la propagación de las señales y por qué, o en qué circunstancia?
-4. Si tienes un enlace que usa una frecuencia de 5.8 Gigahertz, entre dos puntos situados a 80 kilómetros. ¿Cuál será la pérdida en el espacio libre (FSL)?
+## 1. ¿Cuál es la diferencia entre un protocolo orientado a conexión y otro no orientado a conexión?. Menciona una ventaja y una desventaja, de uno con relación al otro.
+
+---
+
+La diferencia está en si se establece o no una conexión antes de enviar los datos:
+
+- **Protocolo orientado a conexión:** primero establece una conexión entre emisor y receptor (*handshake*) y recién después transmite. Durante la comunicación confirma la recepción con mensajes de acuse (**ACK**), controla el flujo, mantiene el orden de los datos, verifica errores y retransmite lo que se pierde. Ejemplo: **TCP**.
+- **Protocolo no orientado a conexión:** envía los datos directamente, sin sesión previa y sin esperar confirmación, bajo el principio de **"mejor esfuerzo"** (*best effort*). No reordena ni retransmite: si un paquete se pierde o se daña, simplemente se descarta. Ejemplo: **UDP** (el protocolo **IP** de la capa de red también funciona sin conexión).
+
+**Ventaja y desventaja (de TCP en relación con UDP):**
+
+- **Ventaja:** **alta confiabilidad.** Los datos llegan completos, sin errores y en el orden correcto.
+- **Desventaja:** **mayor sobrecarga y menor velocidad.** Establecer la conexión, enviar confirmaciones y controlar el flujo agrega latencia. UDP, en cambio, es más rápido y ligero, pero no garantiza la entrega.
+
+
+
+
+
+## 2. En tus propias palabras, describe el Espectro Electromagnético. Además, menciona dos tipos de ondas y sus aplicaciones.
+
+---
+
+El **espectro electromagnético** es la escala que clasifica todas las ondas electromagnéticas según su **frecuencia**, su **longitud de onda** y su **energía**. Se ordena como una regla: a un extremo están las ondas de **mayor longitud de onda y menor frecuencia** (ondas de radio) y, a medida que se avanza, las ondas se vuelven más cortas, de mayor frecuencia y más energéticas: microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma.
+
+La frecuencia y la longitud de onda son **inversamente proporcionales**:
+
+$$\lambda = \frac{c}{f}$$
+
+donde $\lambda$ es la longitud de onda, $c$ la velocidad de la luz y $f$ la frecuencia. A mayor frecuencia, menor longitud de onda y más energía.
+
+**Dos tipos de ondas y sus aplicaciones:**
+
+1. **Ondas de radio:** viajan grandes distancias y se usan en radiodifusión AM y FM, telefonía móvil (bandas como 700 MHz, 850 MHz, 1800 MHz o 3.5 GHz) y enlaces de redes inalámbricas comunitarias. La información se transporta modulando la onda en amplitud, frecuencia o fase.
+2. **Microondas:** se usan en redes inalámbricas locales (**Wi-Fi**), enlaces satelitales y enlaces punto a punto y punto a multipunto. El Wi-Fi opera en las bandas de **2.4 GHz**, **5 GHz** y **6 GHz** (Wi-Fi 6E). Los hornos microondas trabajan en una frecuencia cercana a los 2.4 GHz, por eso pueden interferir con el Wi-Fi.
+
+
+
+
+
+## 3. Entre los fenómenos que hemos estudiado: absorción, reflexión, difracción y refracción, ¿cuál consideras que puede ayudar mejor a la propagación de las señales y por qué, o en qué circunstancia?
+
+---
+
+Primero, un resumen de los cuatro fenómenos:
+
+| Fenómeno | En qué consiste | Efecto sobre la señal |
+|---|---|---|
+| **Absorción** | La onda cede energía al material que atraviesa (metal, agua, concreto, madera, árboles). | Debilita la señal. A mayor frecuencia (ej. 5 GHz), mayor absorción por paredes y muebles. |
+| **Reflexión** | La onda rebota al chocar con una superficie (metal, agua, edificios). | Cambia su dirección y puede causar **multitrayectoria** (varias copias de la señal con interferencias). En antenas parabólicas se aprovecha para concentrar energía y ganar ganancia. |
+| **Difracción** | La onda se desvía y bordea obstáculos como esquinas, edificios o cerros. | Curva la trayectoria y permite rodear el obstáculo. Ocurre más fácilmente con **mayor longitud de onda** (frecuencias bajas). |
+| **Refracción** | La onda cambia de velocidad y dirección al pasar a un medio de distinta densidad (aire, agua, capas de la atmósfera). | Dobla la trayectoria de la señal. |
+
+**Mi elección: la difracción.** Es la que mejor ayuda a la propagación porque permite que la señal llegue a lugares **sin línea de vista directa** (NLOS). Como las ondas de radio viajan en línea recta, un cerro o un edificio las bloquearía por completo, pero por difracción la onda se curva en los bordes del obstáculo y alcanza al receptor que queda detrás.
+
+**Circunstancias en las que más ayuda:**
+
+- Con **frecuencias bajas** (mayor longitud de onda), que rodean mejor los obstáculos. Por eso tecnologías como TVWS llegan a zonas con relieve.
+- Cuando hay **bordes o crestas** en el camino, que generan nuevos frentes de onda detrás del obstáculo.
+
+Cabe aclarar que la reflexión también puede ayudar: combinada con la difracción, el efecto multitrayectoria permite que algunas tecnologías modernas mantengan enlaces estables sin línea de vista.
+
+
+
+
+## 4. Si tienes un enlace que usa una frecuencia de 5.8 Gigahertz, entre dos puntos situados a 80 kilómetros. ¿Cuál será la pérdida en el espacio libre (FSL)?
+
+---
+
+La **pérdida en el espacio libre (FSL)** es la pérdida de potencia de una onda al propagarse por el espacio sin obstáculos. Se calcula con:
+
+$$FSL\ (dB) = 20\log_{10}(d) + 20\log_{10}(f) + K$$
+
+- $d$: distancia en **km**.
+- $f$: frecuencia en **MHz** (con $K = 32.4$) o en **GHz** (con $K = 92.4$).
+
+**Datos:** $d = 80\ km$ y $f = 5.8\ GHz = 5800\ MHz$.
+
+**Con la frecuencia en MHz ($K = 32.4$):**
+
+$$FSL = 20\log_{10}(80) + 20\log_{10}(5800) + 32.4$$
+
+$$FSL = 38.06 + 75.27 + 32.4 = 145.73\ dB$$
+
+**Comprobación con la frecuencia en GHz ($K = 92.4$):**
+
+$$FSL = 20\log_{10}(80) + 20\log_{10}(5.8) + 92.4 = 38.06 + 15.27 + 92.4 = 145.73\ dB$$
+
+**Resultado: la pérdida en el espacio libre es de aproximadamente 145.7 dB.**
 

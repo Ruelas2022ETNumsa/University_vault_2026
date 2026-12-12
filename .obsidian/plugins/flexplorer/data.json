@@ -65,8 +65,16 @@
         "class 5.md",
         "tareas CRIC.md",
         "tarea EPRC.md",
-        "resp CRIC.md",
-        "informe CRIC.md"
+        "resp CRIC T1.md",
+        "resp CRIC T1 6.md",
+        "resp CRIC T1 5.md",
+        "resp CRIC T1 4.md",
+        "resp CRIC T1 3.md",
+        "resp CRIC T3.md",
+        "resp CRIC T2.md",
+        "resp CRIC 1.md",
+        "informe CRIC.md",
+        "informe CRIC 1.md"
       ]
     },
     "MOC": {
@@ -4672,7 +4680,6 @@
         "2026-12-04",
         "2026-12-07",
         "2026-08-09",
-        "2026-11-11",
         "2026-11-12",
         "draft.md",
         "promtpx.md",
@@ -9890,102 +9897,6 @@
       "sortOrder": "custom",
       "customOrder": []
     },
-    "Rubbish/2026-11-11": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "2026-11-11 16.22.00.0",
-        "2026-11-11 16.22.36.0",
-        "2026-11-11 16.22.44.0",
-        "2026-11-11 16.23.18.0",
-        "2026-11-11 16.23.50.0",
-        "data.json",
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.22.00.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.22.00.0/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794428466000
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.22.36.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.22.36.0/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794428505000
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.22.44.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.22.44.0/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794428545000
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.23.18.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.23.18.0/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794428554000
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.23.50.0": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-11/2026-11-11 16.23.50.0/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794428583000
-    },
-    "Rubbish/2026-11-11/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794182763000
-    },
-    "Rubbish/2026-11-11/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1781109169958,
-      "mtime": 1794335789305
-    },
     "Rubbish/2026-11-12": {
       "isPinned": false,
       "isHidden": false,
@@ -10158,17 +10069,65 @@
       "ctime": 1797108989096,
       "mtime": 1797108991964
     },
-    "resp CRIC.md": {
+    "informe CRIC.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109907432,
+      "mtime": 1797110956165
+    },
+    "resp CRIC 1.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109127165,
       "mtime": 1797109593414
     },
-    "informe CRIC.md": {
+    "resp CRIC T1.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797109593414
+    },
+    "resp CRIC T1 3.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797109593414
+    },
+    "resp CRIC T1 4.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797109593414
+    },
+    "resp CRIC T1 5.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797109593414
+    },
+    "resp CRIC T1 6.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797109593414
+    },
+    "resp CRIC T2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797110774079
+    },
+    "informe CRIC 1.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109907432,
-      "mtime": 1797109907432
+      "mtime": 1797110554672
+    },
+    "resp CRIC T3.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109127165,
+      "mtime": 1797109593414
     }
   },
   "showHidden": false,
