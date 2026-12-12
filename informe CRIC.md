@@ -1,3 +1,52 @@
+<div style="text-align:center; font-size:20pt; line-height:1.3;">
+
+UNIVERSIDAD MAYOR DE SAN ANDRES<br>FACULTAD DE INGENIERIA
+
+</div>
+
+![[informe CRIC-12-12-2026_19-40-11.png]]
+
+<br>
+
+<div style="text-align:center; font-size:16pt;">
+
+INGENIERIA ELECTRÓNICA
+
+</div>
+
+<div style="text-align:center; font-size:24pt; font-weight:bold; line-height:1.3;">
+
+Construyendo Redes<br>Inalámbricas Comunitarias
+
+</div>
+
+<br>
+
+<div style="text-align:center; font-size:14pt;">
+
+Materia: Redes de Computadoras<br>Sigla: ETN 1050
+
+</div>
+
+<br>
+
+<div style="font-size:13pt; line-height:2;">
+
+**Estudiante:** Mijahel Alexander Ruelas Machicado<br>
+**Fecha:** 13 de diciembre de 2026
+
+</div>
+
+<br><br>
+
+<div style="text-align:center; font-size:11pt;">
+
+LA PAZ – BOLIVIA
+
+</div>
+
+<div style="page-break-after: always;"></div>
+
 # Tarea 1
 ## 1. Describe alguna red que conozcas, por ejemplo la red de tu casa, o del lugar donde trabajas o donde estudias. Incluye los dispositivos que la conforman y cómo están conectados.
 
@@ -22,9 +71,9 @@ La red que describo es la de **mi casa**. Está formada por un solo dispositivo 
 
 **Topología:** física en **estrella**, porque todos los dispositivos se conectan directamente a un nodo central (el router). Su ventaja es que si un equipo o cable falla, los demás siguen funcionando. Su desventaja es que el router es un **punto único de falla**: si se cae, toda la red queda sin servicio.
 
-![[informe CRIC bk-12-12-2026_18-55-07.png]]
+![[informe CRIC bk-12-12-2026_18-55-07.png|500]]
 
-
+<div style="page-break-after: always;"></div>
 
 ## 2. ¿Conoces alguna organización además de la IEEE que trabaja o desarrolla estándares de Redes o Telecomunicaciones?
 
@@ -49,6 +98,8 @@ Un **estándar** es el marco general que garantiza compatibilidad entre equipos 
 - **Ejemplo de estándar: IEEE 802.11 (Wi-Fi).** Define el marco de las redes inalámbricas locales: frecuencias (2.4, 5 y 6 GHz), modulación, anchos de canal y acceso al medio (CSMA/CA), para que una tarjeta WiFi de cualquier marca funcione con cualquier punto de acceso.
 - **Ejemplo de protocolo: TCP.** Opera en la capa de transporte y ofrece transmisión confiable y orientada a conexión: establece la sesión, segmenta los datos, los ordena, verifica errores y usa confirmaciones (ACK) para retransmitir lo perdido.
 
+<div style="page-break-after: always;"></div>
+
 ## 4. ¿Cuáles son las diferencias entre una dirección MAC y una dirección IP?
 
 ---
@@ -64,8 +115,7 @@ La **MAC** es como el número de casa grabado en la estructura de un edificio: n
 | **Alcance** | Local (mismo segmento de red) | Global, permite enrutar entre redes |
 | **Uso** | Entregar tramas entre dispositivos adyacentes | Identificar el dispositivo y enrutar paquetes entre redes |
 
----
----
+<div style="page-break-after: always;"></div>
 
 # Tarea 2
 
@@ -165,8 +215,7 @@ $$FSL = 20\log_{10}(80) + 20\log_{10}(5.8) + 92.4 = 38.06 + 15.27 + 92.4 = 145.7
 
 **Resultado: la pérdida en el espacio libre es de aproximadamente 145.7 dB.**
 
----
----
+<div style="page-break-after: always;"></div>
 
 # Tarea 3
 
@@ -222,6 +271,8 @@ Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste e
 
 ![[informe CRIC bk-12-12-2026_18-47-02.png]]
 
+<div style="page-break-after: always;"></div>
+
  Según el resultado se decide hacia dónde seguir:
 
 - Si el `ping` **responde**, la conectividad IP funciona y el problema está en las capas superiores (transporte, sesión, presentación o aplicación), así que se sigue **hacia arriba**.
@@ -233,8 +284,7 @@ Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste e
 
 **Limitación:** este enfoque ayuda a ubicar el tramo donde está la falla, pero después hay que hacer pruebas adicionales para encontrar y reparar la causa exacta.
 
----
----
+<div style="page-break-after: always;"></div>
 
 # Tarea 4
 
@@ -284,6 +334,8 @@ Un estudio de viabilidad favorable valida las condiciones iniciales (línea de v
 Aunque el proyecto sea técnica y financieramente viable, si la comunidad lo percibe como algo impuesto desde afuera, o si se asocia con un grupo político o un líder en particular, los usuarios no lo adoptan ni pagan las cuotas, y la infraestructura queda expuesta a rechazo, sabotaje o remoción de los equipos. El material cita el caso de los antiguos telecentros estatales, que fueron abandonados por no consultar a la comunidad desde el inicio.
 
 *Mitigación:* realizar reuniones públicas transparentes desde la etapa inicial, someter las decisiones a una prueba de consenso, diversificar al grupo impulsor y establecer una estructura de gobernanza clara. También se puede involucrar a los miembros de la comunidad en la instalación y en el uso de espacios para los nodos, para que sientan la red como propia.
+
+<div style="page-break-after: always;"></div>
 
 **2. Falta de sostenibilidad financiera para reemplazar equipos**
 

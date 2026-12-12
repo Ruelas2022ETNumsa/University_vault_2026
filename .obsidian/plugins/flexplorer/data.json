@@ -74,6 +74,7 @@
         "resp CRIC T2.md",
         "resp CRIC 1.md",
         "informe CRIC.md",
+        "informe CRIC 3.md",
         "informe CRIC bk.md",
         "informe CRIC 2.md",
         "informe CRIC 1.md",
@@ -2321,7 +2322,8 @@
         "informe CRIC bk-12-12-2026_18-57-08.png",
         "informe CRIC bk-12-12-2026_18-58-55.png",
         "informe CRIC-12-12-2026_19-15-20.png",
-        "informe CRIC-12-12-2026_19-17-24.png"
+        "informe CRIC-12-12-2026_19-17-24.png",
+        "informe CRIC-12-12-2026_19-40-11.png"
       ]
     },
     "_hangar/_legacy/tsk_update-rclone.md": {
@@ -4717,7 +4719,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791168025834,
-      "mtime": 1796680616347
+      "mtime": 1797118312275
     },
     "_PDF/ETN-505": {
       "isPinned": false,
@@ -10086,7 +10088,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109907432,
-      "mtime": 1797117444826
+      "mtime": 1797118813476
     },
     "resp CRIC 1.md": {
       "isPinned": false,
@@ -10219,6 +10221,18 @@
       "isHidden": false,
       "ctime": 1797117444190,
       "mtime": 1797117444190
+    },
+    "informe CRIC 3.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109907432,
+      "mtime": 1797117895337
+    },
+    "_assets/informe CRIC-12-12-2026_19-40-11.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797118811453,
+      "mtime": 1797118811453
     }
   },
   "showHidden": false,
