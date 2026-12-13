@@ -4,7 +4,7 @@ UNIVERSIDAD MAYOR DE SAN ANDRES<br>FACULTAD DE INGENIERIA
 
 </div>
 
-![[informe CRIC-12-12-2026_19-40-11.png|150]]
+![[informe EPRC-12-12-2026_19-40-11.png|150]]
 
 <br>
 
@@ -69,7 +69,7 @@ La red que describo es la de **mi casa**. Está formada por un solo dispositivo 
 
 **Topología:** física en **estrella**, porque todos los dispositivos se conectan directamente a un nodo central (el router). Su ventaja es que si un equipo o cable falla, los demás siguen funcionando. Su desventaja es que el router es un **punto único de falla**: si se cae, toda la red queda sin servicio.
 
-![[informe CRIC bk-12-12-2026_18-55-07.png|300]]
+![[informe EPRC-12-12-2026_19-04-52.png|320]]
 
 
 
@@ -125,7 +125,7 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 - **Ventaja:** **alta confiabilidad.** Los datos llegan completos, sin errores y en el orden correcto.
 - **Desventaja:** **mayor sobrecarga y menor velocidad.** Establecer la conexión, enviar confirmaciones y controlar el flujo agrega latencia. UDP, en cambio, es más rápido y ligero, pero no garantiza la entrega.
 
-![[informe CRIC bk-12-12-2026_18-58-55.png|600]]
+![[informe EPRC-12-12-2026_18-58-55.png|600]]
 
 <div style="page-break-after: always;"></div>
 
@@ -133,7 +133,7 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 
 El **espectro electromagnético** es la escala que clasifica todas las ondas electromagnéticas según su **frecuencia**, su **longitud de onda** y su **energía**. Se ordena como una regla: a un extremo están las ondas de **mayor longitud de onda y menor frecuencia** (ondas de radio) y, a medida que se avanza, las ondas se vuelven más cortas, de mayor frecuencia y más energéticas: microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma.
 
-![[informe CRIC bk-12-12-2026_18-41-25.png]]
+![[informe EPRC-12-12-2026_18-41-25.png]]
 
 *Espectro electromagnético: de izquierda a derecha aumentan la frecuencia y la energía, y disminuye la longitud de onda. Fuente: M05_Radiofísica.pdf, diapositiva 6.*
 
@@ -165,9 +165,11 @@ Primero, un resumen de los cuatro fenómenos:
 
 **Mi elección: la difracción.** Es la que mejor ayuda a la propagación porque permite que la señal llegue a lugares **sin línea de vista directa** (NLOS). Como las ondas de radio viajan en línea recta, un cerro o un edificio las bloquearía por completo, pero por difracción la onda se curva en los bordes del obstáculo y alcanza al receptor que queda detrás.
 
-![[informe CRIC-12-12-2026_19-17-24.png|450]]
+![[informe EPRC-12-12-2026_19-17-24.png|520]]
 
 *Difracción: la señal rodea el cerro y llega al receptor sin línea de vista directa. Fuente: M05_Radiofísica.pdf, diapositiva 19.*
+
+<div style="page-break-after: always;"></div>
 
 **Circunstancias en las que más ayuda:**
 
@@ -205,8 +207,6 @@ $$FSL = 20\log_{10}(80) + 20\log_{10}(5.8) + 92.4 = 38.06 + 15.27 + 92.4 = 145.7
 # Tarea 3
 
 ### 1. Investiga en la red de tu casa o en otro lugar, donde te conectas a una red inalámbrica, si el dispositivo es un punto de acceso inalámbrico (AP) o un router inalámbrico, y explica ¿cómo te diste cuenta?.
-
----
 
 El equipo que entrega Internet y WiFi en mi casa es un **router inalámbrico** (un equipo Huawei del proveedor de Internet, Entel) y no un punto de acceso (AP). Un AP trabaja en la Capa 2 y solo conecta la red cableada con la inalámbrica, mientras que un router trabaja en la Capa 3, conecta redes distintas y entrega el acceso a Internet. Me di cuenta por estas cuatro comprobaciones:
 
@@ -248,11 +248,9 @@ Como medidas adicionales, desactivar la administración remota desde Internet, c
 
 ### 4. De los tres enfoques utilizados para la solución de problemas en la red: De arriba hacia abajo, de abajo hacia arriba o del medio hacia abajo, ¿cuál prefieres tú y por qué?
 
----
-
 Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`.
 
-![[informe CRIC bk-12-12-2026_18-47-02.png]]
+![[informe EPRC-12-12-2026_18-47-02.png]]
 
  Según el resultado se decide hacia dónde seguir:
 
@@ -268,8 +266,6 @@ Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste e
 # Tarea 4
 
 ### 1. Después de conocer el Estudio de Viabilidad, ¿Hay algún componente o idea que recomendarías incluir en este estudio?
-
----
 
 Recomendaría incluir una **proyección financiera a 3-5 años con un fondo de reserva para la renovación de equipos**.
 
@@ -291,7 +287,7 @@ En los equipos modernos como Ubiquiti (LiteBeam, PowerBeam, NanoStation) o Mikro
 2. **Pérdidas en conectores y pigtails:** la ruta de la señal es interna y sellada. El único conector externo es el puerto RJ45 de datos, por lo que desaparece la pérdida de 0.25 a 0.5 dB por conector y de cerca de 1 dB por pararrayos de RF.
 3. **Amplificadores externos:** la radio ya incorpora su propio amplificador, así que no se necesitan amplificadores externos (que además agregan ruido y pueden superar los límites legales de potencia).
 
-![[informe CRIC bk-12-12-2026_18-51-17.png]]
+![[informe EPRC-12-12-2026_18-51-17.png]]
 
 *Esquema clásico de un enlace: hay un cable entre el equipo y la antena. En equipos integrados (Ubiquiti, MikroTik) ese cable no existe, por eso sus pérdidas desaparecen. Fuente: M10_Presupuesto_de_enlace.pdf, diapositiva 3.*
 

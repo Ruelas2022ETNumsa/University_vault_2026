@@ -22,7 +22,7 @@ La red que describo es la de **mi casa**. Está formada por un solo dispositivo 
 
 **Topología:** física en **estrella**, porque todos los dispositivos se conectan directamente a un nodo central (el router). Su ventaja es que si un equipo o cable falla, los demás siguen funcionando. Su desventaja es que el router es un **punto único de falla**: si se cae, toda la red queda sin servicio.
 
-![[informe CRIC bk-12-12-2026_18-55-07.png]]
+![[informe EPRC-12-12-2026_19-04-52.png]]
 
 
 
@@ -86,7 +86,7 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 ![[informe CRIC bk-12-12-2026_18-57-08.png]]
 
 
-![[informe CRIC bk-12-12-2026_18-58-55.png]]
+![[informe EPRC-12-12-2026_18-58-55.png]]
 
 
 ## 2. En tus propias palabras, describe el Espectro Electromagnético. Además, menciona dos tipos de ondas y sus aplicaciones.
@@ -95,7 +95,7 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 
 El **espectro electromagnético** es la escala que clasifica todas las ondas electromagnéticas según su **frecuencia**, su **longitud de onda** y su **energía**. Se ordena como una regla: a un extremo están las ondas de **mayor longitud de onda y menor frecuencia** (ondas de radio) y, a medida que se avanza, las ondas se vuelven más cortas, de mayor frecuencia y más energéticas: microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma.
 
-![[informe CRIC bk-12-12-2026_18-41-25.png]]
+![[informe EPRC-12-12-2026_18-41-25.png]]
 
 La frecuencia y la longitud de onda son **inversamente proporcionales**:
 
@@ -219,7 +219,7 @@ Como medidas adicionales, desactivar la administración remota desde Internet, c
 
 Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`.
 
-![[informe CRIC bk-12-12-2026_18-47-02.png]]
+![[informe EPRC-12-12-2026_18-47-02.png]]
 
  Según el resultado se decide hacia dónde seguir:
 
@@ -263,7 +263,7 @@ En los equipos modernos como Ubiquiti (LiteBeam, PowerBeam, NanoStation) o Mikro
 2. **Pérdidas en conectores y pigtails:** la ruta de la señal es interna y sellada. El único conector externo es el puerto RJ45 de datos, por lo que desaparece la pérdida de 0.25 a 0.5 dB por conector y de cerca de 1 dB por pararrayos de RF.
 3. **Amplificadores externos:** la radio ya incorpora su propio amplificador, así que no se necesitan amplificadores externos (que además agregan ruido y pueden superar los límites legales de potencia).
 
-![[informe CRIC bk-12-12-2026_18-51-17.png]]
+![[informe EPRC-12-12-2026_18-51-17.png]]
 
 
 **Siguen siendo necesarios** en el cálculo: la potencia de transmisión, la ganancia de las antenas, la pérdida en el espacio libre (FSL), las pérdidas por obstáculos, la sensibilidad del receptor y el margen de enlace, porque dependen de la física del enlace y no del tipo de equipo.
