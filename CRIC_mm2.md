@@ -80,8 +80,8 @@ La topología física es en **estrella**: si falla un equipo o cable, los demás
 
 Un **estándar** define *qué debe suceder* para que los equipos sean compatibles; un **protocolo** define *cómo se hace* el intercambio de datos.
 
-- **Estándar:** IEEE 802.11 (Wi-Fi).
-- **Protocolo:** TCP.
+- **Estándar: IEEE 802.11 (Wi-Fi).** Define las frecuencias (2.4, 5 y 6 GHz), la modulación y el acceso al medio (CSMA/CA) de las redes inalámbricas locales, para que equipos de distintas marcas funcionen entre sí.
+- **Protocolo: TCP.** Opera en la capa de transporte y transmite de forma confiable y orientada a conexión: ordena los datos, verifica errores y retransmite lo perdido mediante confirmaciones (ACK).
 
 ### 4. ¿Cuáles son las diferencias entre una dirección MAC y una dirección IP?
 
@@ -150,13 +150,14 @@ $$FSL = 20\log_{10}(80) + 20\log_{10}(5800) + 32.4 = 38.06 + 75.27 + 32.4$$
 
 ### 1. Investiga en la red de tu casa o en otro lugar, donde te conectas a una red inalámbrica, si el dispositivo es un punto de acceso inalámbrico (AP) o un router inalámbrico, y explica ¿cómo te diste cuenta?
 
-Es un **router inalámbrico** (Huawei, de Entel) y no un AP: un AP trabaja en la Capa 2 y solo une la red cableada con la inalámbrica, mientras que un router trabaja en la Capa 3 y conecta redes distintas. Lo comprobé así:
+El equipo que entrega Internet y Wi-Fi en mi casa (un Huawei del proveedor, Entel) es un **router inalámbrico** y no un punto de acceso (AP). Un AP trabaja en la Capa 2 y solo conecta la red cableada con la inalámbrica, mientras que un router trabaja en la Capa 3, conecta redes distintas y entrega el acceso a Internet. Me di cuenta por estas cuatro comprobaciones:
 
-1. **Puertos:** la fibra entra por un puerto **PON** (equivale al WAN) y hay puertos LAN separados. Un AP normalmente tiene un solo puerto Ethernet.
-2. **Puerta de enlace:** `ipconfig` muestra **192.168.100.1**, que es la dirección del propio equipo. Con un AP sería otro dispositivo.
-3. **DHCP:** mi PC (192.168.100.10) y mi celular (192.168.100.7) recibieron su IP automáticamente.
-4. **NAT:** los equipos usan IP privadas y salen a Internet con una **IP pública** del proveedor, visible en WiFiman.
+1. **Puertos físicos:** el cable de fibra óptica llega a un puerto marcado como **PON**, que es la entrada del proveedor (equivale al puerto WAN), y además tiene puertos LAN separados para los equipos de la casa. Un AP normalmente solo tiene un puerto Ethernet para enlazarse con un router.
+2. **Puerta de enlace:** con el comando `ipconfig` en mi PC vi que la puerta de enlace predeterminada es **192.168.100.1**, la misma dirección del equipo (WiFiman la muestra como "portal"). Es decir, toda la red sale a Internet a través de él; en un AP, la puerta de enlace sería otro dispositivo.
+3. **DHCP:** mi PC (192.168.100.10) y mi celular (192.168.100.7) recibieron su dirección IP automáticamente, ambos en la red 192.168.100.0/24. Esto indica que el equipo tiene un servidor DHCP, una función típica de un router.
+4. **NAT:** los dispositivos de mi casa usan direcciones IP privadas, pero salen a Internet con una **IP pública** del proveedor, que WiFiman muestra por separado. Esa traducción de direcciones la realiza el router.
 
+**Conclusión:** es un router inalámbrico que integra la conexión de fibra del proveedor y un punto de acceso Wi-Fi.
 ### 2. Utilizando la aplicación móvil que te recomendaron en la sesión en vivo, identifica qué estándar WiFi está utilizando tu dispositivo móvil, con qué canal, a qué frecuencia y qué protocolo de seguridad tiene configurado.
 
 Usé **WiFiman** en mi celular (Realme 11 5G):
