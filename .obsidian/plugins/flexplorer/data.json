@@ -85,7 +85,8 @@
         "informe CRIC 1.md",
         "Untitled 13.md",
         "resp EPRC T1.md",
-        "Untitled 14.md"
+        "Untitled 14.md",
+        "EPRIC Resumen.md"
       ]
     },
     "MOC": {
@@ -10211,7 +10212,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109907432,
-      "mtime": 1797132044179
+      "mtime": 1797132106068
     },
     "_assets/informe EPRC-12-12-2026_19-40-11.png": {
       "isPinned": false,
@@ -10338,6 +10339,12 @@
       "isHidden": false,
       "ctime": 1797132043750,
       "mtime": 1797132043750
+    },
+    "EPRIC Resumen.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797132708693,
+      "mtime": 1797132708693
     }
   },
   "showHidden": false,

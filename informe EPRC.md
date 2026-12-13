@@ -1,6 +1,6 @@
 <div style="text-align:center; font-size:20pt; line-height:1.3;">
 
-UNIVERSIDAD MAYOR DE SAN ANDRES<br>FACULTAD DE INGENIERIA
+UNIVERSIDAD MAYOR DE SAN ANDRÉS<br>FACULTAD DE INGENIERÍA
 
 </div>
 
@@ -10,7 +10,7 @@ UNIVERSIDAD MAYOR DE SAN ANDRES<br>FACULTAD DE INGENIERIA
 
 <div style="text-align:center; font-size:16pt;">
 
-INGENIERIA ELECTRÓNICA
+INGENIERÍA ELECTRÓNICA
 
 </div>
 
@@ -272,7 +272,7 @@ La reserva de Bs 300 **no alcanza para reponer todo el equipo**: suponiendo una 
 
 ![[informe EPRC-12-12-2026_23-08-44.png]]
 
-<div style="text-align:center; font-size:10pt;"><em>Figura 6. Vehículos legales según el curso; para este caso se propone además la cooperativa. Fuente: CN_T6 Organizational Structure, diapositiva 2.</em></div>
+<div style="text-align:center; font-size:10pt;"><em>Figura 5. Vehículos legales según el curso; para este caso se propone además la cooperativa. Fuente: CN_T6 Organizational Structure, diapositiva 2.</em></div>
 
 | Figura | Ventaja | Desventaja |
 | --- | --- | --- |
@@ -313,7 +313,7 @@ Como estudiante de Ingeniería Electrónica pertenezco al **nivel meso**: aporto
 
 ![[informe EPRC-12-12-2026_23-09-56.png]]
 
-<div style="text-align:center; font-size:10pt;"><em>Figura 7. Prueba de consenso previa al despliegue. Fuente: material del curso, CN_T7 Evaluate Readiness, diapositiva 8.</em></div>
+<div style="text-align:center; font-size:10pt;"><em>Figura 6. Prueba de consenso previa al despliegue. Fuente: material del curso, CN_T7 Evaluate Readiness, diapositiva 8.</em></div>
 
 **Estrategia 1: Asamblea comunal de validación**
 
