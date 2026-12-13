@@ -65,6 +65,8 @@
         "class 5.md",
         "tareas CRIC.md",
         "tarea EPRC.md",
+        "tarea EPRC 2.md",
+        "tarea EPRC 3.md",
         "resp CRIC T1.md",
         "resp CRIC T1 6.md",
         "resp CRIC T1 5.md",
@@ -10198,7 +10200,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109907432,
-      "mtime": 1797128229686
+      "mtime": 1797129269981
     },
     "_assets/informe EPRC-12-12-2026_19-40-11.png": {
       "isPinned": false,
@@ -10246,7 +10248,19 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797128426564,
-      "mtime": 1797128426564
+      "mtime": 1797128722392
+    },
+    "tarea EPRC 2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797108989096,
+      "mtime": 1797129183441
+    },
+    "tarea EPRC 3.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797108989096,
+      "mtime": 1797129183441
     }
   },
   "showHidden": false,
