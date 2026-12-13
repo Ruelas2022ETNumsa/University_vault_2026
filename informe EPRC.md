@@ -16,7 +16,7 @@ INGENIERIA ELECTRÓNICA
 
 <div style="text-align:center; font-size:24pt; font-weight:bold; line-height:1.3;">
 
-C...<br>I...
+Evaluación de la Preparación<br>de Redes Comunitarias
 
 </div>
 
@@ -62,6 +62,10 @@ LA PAZ – BOLIVIA
 - **Validar la sostenibilidad financiera:** permite proyectar costos e ingresos realistas y comprobar si las cuotas se ajustan a los ingresos de las familias agricultoras.
 - **Construir consenso y apropiación:** involucrar a la población desde el inicio genera confianza y facilita la aprobación de las autoridades originarias y la asamblea comunal.
 
+![[informe EPRC-12-12-2026_23-12-59.png]]
+
+<div style="text-align:center; font-size:10pt;"><em>Figura 1. Hitos de la evaluación de la preparación. Fuente: material del curso, CN_T7 Evaluate Readiness, diapositiva 6.</em></div>
+
 **Parte más difícil:** considero que es **lograr el consenso y el compromiso real de los actores locales sin conflictos**. Las dinámicas políticas y personales pueden generar disputas sobre quién opera la red o dónde se alojan los nodos, y eso divide a la población. Se puede enfrentar con reuniones públicas transparentes, presentando datos técnicos y económicos de forma neutral e incorporando los ajustes que pida la comunidad.
 
 ### 2. Sobre los niveles micro, meso y macro. Enumera ejemplos de organizaciones o instituciones micro y macro en tu contexto. Describe brevemente alguna organización meso (quiénes son, y si existe conexión con los niveles micro y macro objetivo).
@@ -79,11 +83,14 @@ LA PAZ – BOLIVIA
 | ATT (Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes) | Macro | Regula el sector y otorga licencias |
 | Viceministerio de Telecomunicaciones | Macro | Formula las políticas públicas de telecomunicaciones |
 | Entel | Macro | Operador estatal y posible proveedor del enlace a Internet |
+| Gobierno Autónomo Departamental de La Paz | Macro | Autoridad departamental que puede apoyar el proyecto |
 
-**Organización meso: Internet Society, Capítulo Bolivia.** Es el capítulo local de una organización internacional sin fines de lucro que promueve un Internet abierto y accesible, y que apoya redes comunitarias. Sí existe conexión con los otros niveles:
+Otros ejemplos en Bolivia son, a nivel micro, la comunidad de los Mosetenes y las comunidades de Ixiamas; y a nivel meso, el Instituto Técnico Severiano Bermúdez (El Alto) y la Alcaldía de Ixiamas.
 
-- **Con el nivel micro:** puede capacitar a los comunarios en alfabetización digital y mantenimiento, para que la red sea autónoma. Ha trabajado en redes comunitarias en el país, como la documentada para la comunidad de Salinas.
-- **Con el nivel macro:** puede dialogar con la ATT y el Viceministerio para adecuar los proyectos a la normativa. El capítulo implementó una red con apoyo de la ATT, junto a la Internet Society Foundation y voluntarios del Instituto Sebastián Obermaier.
+**Organización meso: Universidad Mayor de San Andrés (UMSA).** Es la universidad pública de La Paz, que puede participar mediante sus carreras y estudiantes voluntarios. Puede conectar los dos niveles:
+
+- **Con el nivel micro:** apoyando con el diseño técnico y la capacitación de los comunarios, para que la red sea autónoma.
+- **Con el nivel macro:** orientando a la comunidad para adecuar el proyecto a la normativa y relacionarse con la ATT y el Viceministerio.
 
 ### 3. Nos referimos a las redes comunitarias como una herramienta. ¿Qué significa esto para ti?
 
@@ -113,6 +120,10 @@ Para que realmente sirva hay una condición: los servicios y la infraestructura 
 
 ### 2. Con base a ese listado, propone los servicios que podrían ofrecerse desde una red comunitaria.
 
+![[informe EPRC-12-12-2026_23-07-49.png]]
+
+<div style="text-align:center; font-size:10pt;"><em>Figura 2. De las necesidades a los servicios de la red. Fuente: material del curso, CN_T2 Define Functions Services, diapositiva 2.</em></div>
+
 | Servicio | Cubre | Beneficio | ¿Funciona sin Internet? | Prioridad |
 | --- | --- | --- | --- | --- |
 | Acceso a Internet con cupones asequibles | N1, N3, N6 | Conecta a las familias según su capacidad de gasto | No | Alta |
@@ -132,14 +143,19 @@ La gobernanza comunal (N2) y la energía solar con respaldo (N4) no son servicio
 
 ### 1. Con base al mapeo de servicios necesarios identificados en la Tarea semana 1, Paso 2, haz un listado de los equipos y otros servicios colaterales que podrías necesitar.
 
-**Supuestos:** unas 80 familias (cerca de 350 habitantes), con un centro poblado (plaza, escuela y sede comunal) y viviendas dispersas en un radio de 1 a 3 km. El nodo central se ubica en la escuela o sede comunal. Las cantidades son estimadas y las antenas receptoras cubren inicialmente solo viviendas o puntos alejados seleccionados.
+**Supuestos:** unas 80 familias (cerca de 350 habitantes), con un centro poblado (plaza, escuela y sede comunal) y viviendas dispersas en un radio de 1 a 3 km. El nodo central se ubica en la escuela o sede comunal. Las cantidades son estimadas. Cada usuario o cliente requiere su propia antena receptora y router; al inicio se consideran 40 hogares y 6 instituciones o comercios.
+
+![[informe EPRC-12-12-2026_23-06-38.png]]
+
+<div style="text-align:center; font-size:10pt;"><em>Figura 3. Arquitectura de una red comunitaria. Fuente: material del curso, CN_T3 Technology Requirements, diapositiva 3.</em></div>
 
 | Equipo | Función | Servicio que soporta | Cantidad |
 | --- | --- | --- | --- |
 | Router gateway | DHCP, NAT, control de tráfico y gestión de cupones | Internet con cupones | 1 |
 | Radios punto a punto | Enlace troncal hasta el punto de acceso a la red | Internet | 2 (un par) |
 | Radios sectoriales punto a multipunto | Distribución desde el nodo central | Internet, contenidos, telefonía, comercio | 2 a 3 |
-| Antenas receptoras (CPE) | Recepción en viviendas o nodos alejados | Internet, telefonía | 15 a 20 |
+| Antenas receptoras (CPE) | Recepción en cada usuario o cliente | Internet, telefonía | 46 |
+| Routers domésticos | Red interna de cada usuario o cliente | Internet, telefonía | 46 |
 | Puntos de acceso Wi-Fi | Cobertura en plaza, escuela y posta | Internet, alfabetización, centro comunal | 3 a 4 |
 | Servidor local | Contenidos en aymara y catálogo de productos | Contenidos, comercio | 1 |
 | Central telefónica IP (PBX) | Llamadas internas y de emergencia | Telefonía IP | 1 (puede integrarse al servidor) |
@@ -153,7 +169,7 @@ La gobernanza comunal (N2) y la energía solar con respaldo (N4) no son servicio
 | Instalación física | Cableado, tubería de protección y gabinetes de intemperie | Inicial |
 | Torres, mástiles y protección eléctrica | Altura para línea de vista, pararrayos, puesta a tierra y supresores de picos | Inicial; inspecciones periódicas |
 | Enlace a Internet | Instalación y ancho de banda contratado | Inicial y pago mensual |
-| Mantenimiento y soporte | Estipendio del técnico local | Recurrente |
+| Mantenimiento y administración | Estipendio del técnico local y del administrador | Recurrente |
 | Capacitación | Formación de operadores y talleres para la comunidad | Inicial y recurrente |
 | Licencias | Trámites y pagos ante la ATT | Inicial y recurrente, según la licencia |
 
@@ -169,26 +185,30 @@ La gobernanza comunal (N2) y la energía solar con respaldo (N4) no son servicio
 
 | Banda | Condición en Bolivia | Alcance | Interferencia | Uso recomendado |
 | --- | --- | --- | --- | --- |
-| 2.4 GHz (2.400 a 2.483,5 MHz) | Uso libre, con condiciones | Mayor | Alta | Acceso de los usuarios por Wi-Fi |
-| 5 GHz (5.250 a 5.350 y 5.725 a 5.850 MHz) | Uso libre, con condiciones | Medio | Baja a moderada | Enlaces direccionales |
+| 2.4 GHz | Uso libre | Mayor | Alta | Acceso de los usuarios por Wi-Fi |
+| 5 GHz (o 5.8 GHz) | Uso libre | Medio | Baja a moderada | Enlaces direccionales |
 | TVWS (espacios libres de TV) | Requiere confirmación regulatoria | Muy alto | Baja | Terrenos accidentados |
+| 6 GHz | Aún no liberada en Bolivia | Corto | Baja | No se considera |
 
 **Elección para el altiplano de La Paz:** **2.4 GHz** para el acceso Wi-Fi de los usuarios, por su alcance y compatibilidad con casi todos los celulares; y **5 GHz** para el enlace troncal y la distribución punto a multipunto hacia las antenas receptoras, aprovechando que el terreno plano facilita la línea de vista.
 
 ### 2. ¿Averigua cuáles son los tipos de licencias más comunes que se requieren para establecer/operar una red comunitaria en tu país?
 
-En Bolivia el sector se rige por la **Ley 164** y su reglamento (**DS 1391**), y las licencias las otorga la **ATT**.
+En Bolivia el ente regulador es la **ATT**. Según los componentes que se operen, las licencias más comunes son:
 
-| Licencia | Para qué sirve | Norma |
-| --- | --- | --- |
-| Licencia única | Operar redes o prestar servicios de telecomunicaciones al público | Ley 164, art. 29; DS 1391, art. 37 |
-| Licencia para uso de frecuencias | Usar frecuencias del espectro radioeléctrico | Ley 164, art. 32; DS 1391, art. 39 |
-| Licencia de red privada | Redes propias que se extienden fuera del predio del propietario | Ley 164; DS 1391, art. 44 |
-| Licencia de banda de uso libre en área rural | Prestar servicio al público con 2.4 o 5 GHz en zonas rurales | DS 1391, art. 12 (modificado por DS 4286) |
+| Licencia                        | Para qué sirve                                     | Quién la otorga                               |
+| ------------------------------- | -------------------------------------------------- | --------------------------------------------- |
+| Servicios de telecomunicaciones | Prestar el servicio de conectividad a los usuarios | ATT                                           |
+| Espectro                        | Transmitir en bandas reguladas                     | ATT                                           |
+| Despliegue de infraestructura   | Instalar torres, mástiles y cableado               | Gobiernos locales u otra autoridad competente |
 
-**Punto clave sobre las bandas libres:** el usuario común no necesita licencia, pero estas bandas no pueden usarse para prestar servicios al público con cobro. La excepción son los servicios prestados **exclusivamente en áreas rurales**, y aun así se debe tramitar la licencia ante la ATT. Estas licencias no dan exclusividad ni protección contra interferencias.
+![[informe EPRC-12-12-2026_23-20-43.png]]
 
-Por lo tanto, como la red propuesta cobra mediante cupones, necesitaría licencia de la ATT aunque use bandas libres. Los requisitos y plazos vigentes deben confirmarse directamente con la ATT.
+<div style="text-align:center; font-size:10pt;"><em>Figura 4. Factores que determinan el tipo de licencia. Fuente: material del curso, CN_T4 Telecom Requirements, diapositiva 10.</em></div>
+
+Las bandas de 2.4 y 5 GHz son de uso libre y la red puede cobrar tarifas para cubrir su operación.
+
+> **Nota complementaria (fuente externa a la materia):** el art. 12 del DS 1391, modificado por el DS 4286, permite cobrar por servicios en bandas libres solo en redes que operan exclusivamente en áreas rurales, y exige tramitar la licencia ante la ATT. Los requisitos vigentes deben confirmarse con la ATT.
 
 <div style="page-break-after: always;"></div>
 
@@ -198,14 +218,15 @@ Por lo tanto, como la red propuesta cobra mediante cupones, necesitaría licenci
 
 ### 1. En función de los requerimientos establecidos en la asignación de equipamientos y servicios colaterales, haz una estimación de los costos asociados, tanto iniciales (de inversión o capital) como recurrentes (de operación).
 
-Los precios son referenciales y deben confirmarse con cotizaciones. Tipo de cambio usado: aproximadamente Bs 12 por dólar (diciembre de 2026).
+Los precios son referenciales y deben confirmarse con cotizaciones. Salvo el radioenlace punto a punto y la fibra óptica, los montos, usuarios y horas son **supuestos propios**. Tipo de cambio usado (dato externo): aproximadamente Bs 12 por dólar, diciembre de 2026.
 
 | Inversión inicial (CAPEX) | Cantidad | Unitario (USD) | Subtotal (USD) |
 | --- | --- | --- | --- |
 | Router gateway | 1 | 150 | 150 |
 | Radios punto a punto 5 GHz | 2 | 200 | 400 |
 | Radios sectoriales | 3 | 250 | 750 |
-| Antenas receptoras (CPE) | 20 | 80 | 1.600 |
+| Antenas receptoras (CPE) | 46 | 80 | 3.680 |
+| Routers domésticos | 46 | 30 | 1.380 |
 | Puntos de acceso Wi-Fi | 4 | 120 | 480 |
 | Servidor local con PBX | 1 | 500 | 500 |
 | Switches Ethernet | 2 | 100 | 200 |
@@ -216,37 +237,42 @@ Los precios son referenciales y deben confirmarse con cotizaciones. Tipo de camb
 | Instalación y montaje | 1 lote | 800 | 800 |
 | Capacitación inicial | 1 programa | 500 | 500 |
 | Licencias y trámites | 1 gestión | 200 | 200 |
-| **Total** |  |  | **12.030 (aprox. Bs 144.000)** |
+| **Total** |  |  | **15.490 (aprox. Bs 186.000)** |
 
 | Operación mensual (OPEX) | Bs |
 | --- | --- |
-| Enlace a Internet (referencia: plan satelital residencial) | 610 |
+| Enlace a Internet (fibra óptica troncal de 200 Mbps) | 200 |
 | Estipendio del técnico local (40 horas) | 1.000 |
 | Estipendio del administrador (20 horas) | 500 |
 | Consumibles e insumos | 300 |
-| Fondo de reserva | 600 |
-| **Total** | **3.010 (aprox. USD 250)** |
+| Fondo de reserva (15% de la operación) | 300 |
+| **Total** | **2.300 (aprox. USD 192)** |
 
-El plan de Internet que se contrate debe permitir compartir el servicio con la comunidad.
+La opción principal es la fibra óptica troncal, cuyo ancho de banda la red redistribuye a la comunidad. Si no hubiera fibra ni radioenlace posible, la alternativa es el Internet satelital (Starlink), con un costo mayor y sujeto a cuota de datos.
 
 ### 2. Reflexiona sobre los probables servicios que podrías ofrecer y los precios que podrías proponer.
 
 | Servicio | Precio | Usuarios estimados | Ingreso mensual (Bs) |
 | --- | --- | --- | --- |
-| Internet en el hogar | Bs 50 al mes | 40 familias | 2.000 |
+| Internet en el hogar | Bs 40 al mes | 40 familias | 1.600 |
 | Cupones Wi-Fi en plaza y escuela | Bs 3 por día | 150 cupones | 450 |
 | Instituciones y comercios | Bs 100 al mes | 6 | 600 |
 | Impresiones | Bs 0,50 por página | 200 páginas | 100 |
 | Telefonía local y contenidos en aymara | Gratuito | Toda la comunidad | 0 |
-| **Total** |  |  | **3.150** |
+| **Total** |  |  | **2.750** |
 
-Para atender 40 hogares con 20 antenas, cada antena se comparte entre dos viviendas vecinas. Los ingresos cubren la operación con un margen pequeño (Bs 140), siempre que se logren estos usuarios.
+Los ingresos cubren la operación y el fondo de reserva, con un margen de Bs 450, siempre que se logren estos usuarios. La proyección se debe revisar en un horizonte de 24 meses.
 
-La reserva de Bs 600 **no alcanza para reponer todo el equipo**: renovarlo en unos cinco años requeriría cerca de Bs 2.100 al mes. Por eso la inversión inicial y los reemplazos grandes (baterías, paneles, computadoras) deberían apoyarse en subvenciones o cooperación, y las tarifas destinarse sobre todo a la operación. Las tarifas tienen que validarse con la comunidad.
+La reserva de Bs 300 **no alcanza para reponer todo el equipo**: suponiendo una renovación en cinco años, se requerirían cerca de Bs 2.800 al mes. Por eso la inversión inicial y los reemplazos grandes (baterías, paneles, computadoras) deberían apoyarse en subvenciones o cooperación, y las tarifas destinarse sobre todo a la operación. Las tarifas tienen que validarse con la comunidad.
 
 ## Paso 6: Definir la estructura organizativa
 
 ### 1. De acuerdo a las regulaciones locales de tu país, ¿cuál crees que es la figura legal que mejor se acomodaría para administrar una red comunitaria?
+
+
+![[informe EPRC-12-12-2026_23-08-44.png]]
+
+<div style="text-align:center; font-size:10pt;"><em>Figura 6. Vehículos legales según el curso; para este caso se propone además la cooperativa. Fuente: CN_T6 Organizational Structure, diapositiva 2.</em></div>
 
 | Figura | Ventaja | Desventaja |
 | --- | --- | --- |
@@ -255,7 +281,7 @@ La reserva de Bs 600 **no alcanza para reponer todo el equipo**: renovarlo en un
 | Asociación civil sin fines de lucro | Útil para recibir donaciones | Menor participación económica de los usuarios |
 | Empresa privada | Agilidad para operar | Puede priorizar el lucro |
 
-Considero que la mejor figura es una **cooperativa comunitaria de telecomunicaciones**, respaldada por la asamblea del ayllu. La Ley 164 reconoce expresamente a las entidades cooperativas y comunitarias como proveedoras de servicios de telecomunicaciones. Además, el modelo de un socio, un voto es afin a las decisiones colectivas y permite reinvertir los excedentes en la red.
+Considero que la mejor figura es una **cooperativa**, respaldada por la asamblea del ayllu. Es una alternativa común y conveniente, sobre todo si ya existe una en la comunidad; si no, una asociación sin fines de lucro también es una buena opción. Además, el modelo de un socio, un voto es afín a las decisiones colectivas y permite reinvertir los excedentes en la red.
 
 ### 2. Ya sea que conozcas una comunidad indígena o te la imagines en el contexto de tu país, ¿qué estructura organizativa crees que se adecuaría para un funcionamiento eficiente, pero a la vez austero?
 
@@ -276,7 +302,7 @@ Las decisiones importantes (tarifas, servicios e infraestructura) se aprueban en
 | Asamblea comunal y autoridades originarias | Micro | Alta | Implementación, tarifas, sitios de antenas y gobierno |
 | Familias usuarias | Micro | Alta | Necesidades, tarifas y adopción |
 | Técnico y administrador local | Micro | Media | Mantenimiento, soporte y cupones |
-| Internet Society y otras organizaciones de apoyo | Meso | Media | Asesoría, capacitación y financiamiento |
+| UMSA y otras organizaciones de apoyo | Meso | Media | Asesoría y capacitación |
 | Estudiantes de Ingeniería Electrónica | Meso | Media | Diseño técnico, viabilidad y capacitación |
 | Proveedor de Internet | Macro | Media | Punto de conexión y condiciones del enlace |
 | ATT y Viceministerio de Telecomunicaciones | Macro | Alta | Licencias, frecuencias y políticas |
@@ -284,6 +310,10 @@ Las decisiones importantes (tarifas, servicios e infraestructura) se aprueban en
 Como estudiante de Ingeniería Electrónica pertenezco al **nivel meso**: aporto conocimiento técnico y sirvo de puente entre la comunidad y el sector de telecomunicaciones, sin reemplazar las decisiones que corresponden a la asamblea.
 
 ### 2. Reflexiona y anota dos estrategias que utilizarías para socializar los resultados de la evaluación de la preparación a las partes interesadas que identificaste en el punto anterior.
+
+![[informe EPRC-12-12-2026_23-09-56.png]]
+
+<div style="text-align:center; font-size:10pt;"><em>Figura 7. Prueba de consenso previa al despliegue. Fuente: material del curso, CN_T7 Evaluate Readiness, diapositiva 8.</em></div>
 
 **Estrategia 1: Asamblea comunal de validación**
 

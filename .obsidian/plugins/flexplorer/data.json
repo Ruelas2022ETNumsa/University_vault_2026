@@ -77,12 +77,15 @@
         "resp CRIC 1.md",
         "informe CRIC.md",
         "informe EPRC.md",
+        "informe EPRC 2.md",
+        "informe EPRC 1.md",
         "informe CRIC 3.md",
         "informe CRIC bk.md",
         "informe CRIC 2.md",
         "informe CRIC 1.md",
         "Untitled 13.md",
-        "resp EPRC T1.md"
+        "resp EPRC T1.md",
+        "Untitled 14.md"
       ]
     },
     "MOC": {
@@ -2327,7 +2330,15 @@
         "informe EPRC-12-12-2026_18-58-55.png",
         "informe CRIC-12-12-2026_19-15-20.png",
         "informe EPRC-12-12-2026_19-17-24.png",
-        "informe EPRC-12-12-2026_19-40-11.png"
+        "informe EPRC-12-12-2026_19-40-11.png",
+        "informe EPRC-12-12-2026_23-06-38.png",
+        "informe EPRC-12-12-2026_23-07-49.png",
+        "informe EPRC-12-12-2026_23-08-44.png",
+        "informe EPRC-12-12-2026_23-09-56.png",
+        "informe EPRC-12-12-2026_23-11-01.png",
+        "informe EPRC-12-12-2026_23-12-08.png",
+        "informe EPRC-12-12-2026_23-12-59.png",
+        "informe EPRC-12-12-2026_23-20-43.png"
       ]
     },
     "_hangar/_legacy/tsk_update-rclone.md": {
@@ -4723,7 +4734,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1791168025834,
-      "mtime": 1797128065248
+      "mtime": 1797130695223
     },
     "_PDF/ETN-505": {
       "isPinned": false,
@@ -10200,7 +10211,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797109907432,
-      "mtime": 1797129269981
+      "mtime": 1797132044179
     },
     "_assets/informe EPRC-12-12-2026_19-40-11.png": {
       "isPinned": false,
@@ -10260,7 +10271,73 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797108989096,
-      "mtime": 1797129183441
+      "mtime": 1797129776276
+    },
+    "informe EPRC 1.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109907432,
+      "mtime": 1797129835571
+    },
+    "Untitled 14.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797130558724,
+      "mtime": 1797131065397
+    },
+    "_assets/informe EPRC-12-12-2026_23-06-38.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131198342,
+      "mtime": 1797131198342
+    },
+    "_assets/informe EPRC-12-12-2026_23-07-49.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131269995,
+      "mtime": 1797131269995
+    },
+    "_assets/informe EPRC-12-12-2026_23-08-44.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131324773,
+      "mtime": 1797131324773
+    },
+    "_assets/informe EPRC-12-12-2026_23-09-56.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131396533,
+      "mtime": 1797131396533
+    },
+    "_assets/informe EPRC-12-12-2026_23-11-01.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131461622,
+      "mtime": 1797131461622
+    },
+    "_assets/informe EPRC-12-12-2026_23-12-08.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131528907,
+      "mtime": 1797131528907
+    },
+    "_assets/informe EPRC-12-12-2026_23-12-59.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797131579348,
+      "mtime": 1797131579348
+    },
+    "informe EPRC 2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797109907432,
+      "mtime": 1797131581848
+    },
+    "_assets/informe EPRC-12-12-2026_23-20-43.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797132043750,
+      "mtime": 1797132043750
     }
   },
   "showHidden": false,
