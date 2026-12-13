@@ -4,7 +4,7 @@ UNIVERSIDAD MAYOR DE SAN ANDRES<br>FACULTAD DE INGENIERIA
 
 </div>
 
-![[informe CRIC-12-12-2026_19-40-11.png]]
+![[informe CRIC-12-12-2026_19-40-11.png|150]]
 
 <br>
 
@@ -37,7 +37,7 @@ Materia: Redes de Computadoras<br>Sigla: ETN 1050
 
 </div>
 
-<br><br>
+<br>
 
 <div style="text-align:center; font-size:11pt;">
 
@@ -48,9 +48,7 @@ LA PAZ – BOLIVIA
 <div style="page-break-after: always;"></div>
 
 # Tarea 1
-## 1. Describe alguna red que conozcas, por ejemplo la red de tu casa, o del lugar donde trabajas o donde estudias. Incluye los dispositivos que la conforman y cómo están conectados.
-
----
+### 1. Describe alguna red que conozcas, por ejemplo la red de tu casa, o del lugar donde trabajas o donde estudias. Incluye los dispositivos que la conforman y cómo están conectados.
 
 La red que describo es la de **mi casa**. Está formada por un solo dispositivo central, un **router Huawei** entregado por el proveedor de Internet (ISP, Entel), conectado por **fibra óptica**, que integra tres funciones:
 
@@ -71,13 +69,11 @@ La red que describo es la de **mi casa**. Está formada por un solo dispositivo 
 
 **Topología:** física en **estrella**, porque todos los dispositivos se conectan directamente a un nodo central (el router). Su ventaja es que si un equipo o cable falla, los demás siguen funcionando. Su desventaja es que el router es un **punto único de falla**: si se cae, toda la red queda sin servicio.
 
-![[informe CRIC bk-12-12-2026_18-55-07.png|500]]
+![[informe CRIC bk-12-12-2026_18-55-07.png|300]]
 
-<div style="page-break-after: always;"></div>
 
-## 2. ¿Conoces alguna organización además de la IEEE que trabaja o desarrolla estándares de Redes o Telecomunicaciones?
 
----
+### 2. ¿Conoces alguna organización además de la IEEE que trabaja o desarrolla estándares de Redes o Telecomunicaciones?
 
 Además del IEEE, otras organizaciones desarrollan estándares y recomendaciones de redes y telecomunicaciones:
 
@@ -89,9 +85,8 @@ Además del IEEE, otras organizaciones desarrollan estándares y recomendaciones
 
 En Bolivia, la **ATT** regula las telecomunicaciones y otorga licencias, aunque no desarrolla estándares.
 
-## 3. Menciona un ejemplo de un estándar que conozcas y otro ejemplo de un protocolo.
 
----
+### 3. Menciona un ejemplo de un estándar que conozcas y otro ejemplo de un protocolo.
 
 Un **estándar** es el marco general que garantiza compatibilidad entre equipos de distintos fabricantes (define *qué debe suceder*). Un **protocolo** es el conjunto de reglas concretas que gobiernan cómo se intercambian los datos (define *cómo se hace*).
 
@@ -100,9 +95,8 @@ Un **estándar** es el marco general que garantiza compatibilidad entre equipos 
 
 <div style="page-break-after: always;"></div>
 
-## 4. ¿Cuáles son las diferencias entre una dirección MAC y una dirección IP?
 
----
+### 4. ¿Cuáles son las diferencias entre una dirección MAC y una dirección IP?
 
 La **MAC** es como el número de casa grabado en la estructura de un edificio: no cambia. La **IP** es como la dirección postal del residente actual: cambia si se muda a otra red.
 
@@ -119,9 +113,7 @@ La **MAC** es como el número de casa grabado en la estructura de un edificio: n
 
 # Tarea 2
 
-## 1. ¿Cuál es la diferencia entre un protocolo orientado a conexión y otro no orientado a conexión?. Menciona una ventaja y una desventaja, de uno con relación al otro.
-
----
+### 1. ¿Cuál es la diferencia entre un protocolo orientado a conexión y otro no orientado a conexión?. Menciona una ventaja y una desventaja, de uno con relación al otro.
 
 La diferencia está en si se establece o no una conexión antes de enviar los datos:
 
@@ -133,12 +125,11 @@ La diferencia está en si se establece o no una conexión antes de enviar los da
 - **Ventaja:** **alta confiabilidad.** Los datos llegan completos, sin errores y en el orden correcto.
 - **Desventaja:** **mayor sobrecarga y menor velocidad.** Establecer la conexión, enviar confirmaciones y controlar el flujo agrega latencia. UDP, en cambio, es más rápido y ligero, pero no garantiza la entrega.
 
-![[informe CRIC bk-12-12-2026_18-58-55.png]]
+![[informe CRIC bk-12-12-2026_18-58-55.png|600]]
 
+<div style="page-break-after: always;"></div>
 
-## 2. En tus propias palabras, describe el Espectro Electromagnético. Además, menciona dos tipos de ondas y sus aplicaciones.
-
----
+### 2. En tus propias palabras, describe el Espectro Electromagnético. Además, menciona dos tipos de ondas y sus aplicaciones.
 
 El **espectro electromagnético** es la escala que clasifica todas las ondas electromagnéticas según su **frecuencia**, su **longitud de onda** y su **energía**. Se ordena como una regla: a un extremo están las ondas de **mayor longitud de onda y menor frecuencia** (ondas de radio) y, a medida que se avanza, las ondas se vuelven más cortas, de mayor frecuencia y más energéticas: microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma.
 
@@ -159,11 +150,9 @@ donde $\lambda$ es la longitud de onda, $c$ la velocidad de la luz y $f$ la frec
 
 
 
+<div style="page-break-after: always;"></div>
 
-
-## 3. Entre los fenómenos que hemos estudiado: absorción, reflexión, difracción y refracción, ¿cuál consideras que puede ayudar mejor a la propagación de las señales y por qué, o en qué circunstancia?
-
----
+### 3. Entre los fenómenos que hemos estudiado: absorción, reflexión, difracción y refracción, ¿cuál consideras que puede ayudar mejor a la propagación de las señales y por qué, o en qué circunstancia?
 
 Primero, un resumen de los cuatro fenómenos:
 
@@ -176,7 +165,7 @@ Primero, un resumen de los cuatro fenómenos:
 
 **Mi elección: la difracción.** Es la que mejor ayuda a la propagación porque permite que la señal llegue a lugares **sin línea de vista directa** (NLOS). Como las ondas de radio viajan en línea recta, un cerro o un edificio las bloquearía por completo, pero por difracción la onda se curva en los bordes del obstáculo y alcanza al receptor que queda detrás.
 
-![[informe CRIC-12-12-2026_19-17-24.png]]
+![[informe CRIC-12-12-2026_19-17-24.png|450]]
 
 *Difracción: la señal rodea el cerro y llega al receptor sin línea de vista directa. Fuente: M05_Radiofísica.pdf, diapositiva 19.*
 
@@ -188,11 +177,7 @@ Primero, un resumen de los cuatro fenómenos:
 Cabe aclarar que la reflexión también puede ayudar: combinada con la difracción, el efecto multitrayectoria permite que algunas tecnologías modernas mantengan enlaces estables sin línea de vista.
 
 
-
-
-## 4. Si tienes un enlace que usa una frecuencia de 5.8 Gigahertz, entre dos puntos situados a 80 kilómetros. ¿Cuál será la pérdida en el espacio libre (FSL)?
-
----
+### 4. Si tienes un enlace que usa una frecuencia de 5.8 Gigahertz, entre dos puntos situados a 80 kilómetros. ¿Cuál será la pérdida en el espacio libre (FSL)?
 
 La **pérdida en el espacio libre (FSL)** es la pérdida de potencia de una onda al propagarse por el espacio sin obstáculos. Se calcula con:
 
@@ -219,7 +204,7 @@ $$FSL = 20\log_{10}(80) + 20\log_{10}(5.8) + 92.4 = 38.06 + 15.27 + 92.4 = 145.7
 
 # Tarea 3
 
-## 1. Investiga en la red de tu casa o en otro lugar, donde te conectas a una red inalámbrica, si el dispositivo es un punto de acceso inalámbrico (AP) o un router inalámbrico, y explica ¿cómo te diste cuenta?.
+### 1. Investiga en la red de tu casa o en otro lugar, donde te conectas a una red inalámbrica, si el dispositivo es un punto de acceso inalámbrico (AP) o un router inalámbrico, y explica ¿cómo te diste cuenta?.
 
 ---
 
@@ -232,9 +217,9 @@ El equipo que entrega Internet y WiFi en mi casa es un **router inalámbrico** (
 
 **Conclusión:** es un **router inalámbrico** que integra la conexión de fibra del proveedor y un punto de acceso WiFi.
 
-## 2. Utilizando la aplicación móvil que te recomendaron en la sesión en vivo, identifica qué estándar WiFi está utilizando tu dispositivo móvil, con qué canal, a qué frecuencia y qué protocolo de seguridad tiene configurado?
+<div style="page-break-after: always;"></div>
 
----
+### 2. Utilizando la aplicación móvil que te recomendaron en la sesión en vivo, identifica qué estándar WiFi está utilizando tu dispositivo móvil, con qué canal, a qué frecuencia y qué protocolo de seguridad tiene configurado?
 
 Usé la aplicación **WiFiman** en mi celular (Realme 11 5G) conectado al WiFi de mi casa. Estos son los datos que mostró sobre mi conexión:
 
@@ -251,9 +236,7 @@ Sobre la seguridad, **WPA/WPA2-Personal** significa que la red acepta ambos prot
 
 
 
-## 3. Vamos a suponer que acabas de comprar un enrutador inalámbrico. Sugiere al menos dos tareas de configuración para brindar mayor seguridad al dispositivo.
-
----
+### 3. Vamos a suponer que acabas de comprar un enrutador inalámbrico. Sugiere al menos dos tareas de configuración para brindar mayor seguridad al dispositivo.
 
 Un enrutador es la puerta de enlace de la red y su primera línea de defensa, por eso lo primero que haría al configurarlo es lo siguiente:
 
@@ -263,15 +246,13 @@ Un enrutador es la puerta de enlace de la red y su primera línea de defensa, po
 
 Como medidas adicionales, desactivar la administración remota desde Internet, cambiar el nombre de red (SSID) de fábrica y desactivar WPS.
 
-## 4. De los tres enfoques utilizados para la solución de problemas en la red: De arriba hacia abajo, de abajo hacia arriba o del medio hacia abajo, ¿cuál prefieres tú y por qué?
+### 4. De los tres enfoques utilizados para la solución de problemas en la red: De arriba hacia abajo, de abajo hacia arriba o del medio hacia abajo, ¿cuál prefieres tú y por qué?
 
 ---
 
 Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste en empezar por la capa intermedia del modelo OSI, la **Capa 3 (Red)**, con una prueba de conectividad como un `ping`.
 
 ![[informe CRIC bk-12-12-2026_18-47-02.png]]
-
-<div style="page-break-after: always;"></div>
 
  Según el resultado se decide hacia dónde seguir:
 
@@ -284,11 +265,9 @@ Prefiero el enfoque **del medio hacia abajo** (*divide y vencerás*). Consiste e
 
 **Limitación:** este enfoque ayuda a ubicar el tramo donde está la falla, pero después hay que hacer pruebas adicionales para encontrar y reparar la causa exacta.
 
-<div style="page-break-after: always;"></div>
-
 # Tarea 4
 
-## 1. Después de conocer el Estudio de Viabilidad, ¿Hay algún componente o idea que recomendarías incluir en este estudio?
+### 1. Después de conocer el Estudio de Viabilidad, ¿Hay algún componente o idea que recomendarías incluir en este estudio?
 
 ---
 
@@ -304,9 +283,7 @@ Por eso propondría:
 
 De esta forma, el proyecto sería sostenible más allá del período inicial y no dependería únicamente de subvenciones externas.
 
-## 2. Habiendo aprendido a calcular el Presupuesto de Enlace en una conexión punto a punto. ¿Cuál de los elementos incluidos en el análisis, serían marginales o inexistentes en las redes inalámbricas modernas que utilizan equipos como Ubiquiti o Mikrotik?
-
----
+### 2. Habiendo aprendido a calcular el Presupuesto de Enlace en una conexión punto a punto. ¿Cuál de los elementos incluidos en el análisis, serían marginales o inexistentes en las redes inalámbricas modernas que utilizan equipos como Ubiquiti o Mikrotik?
 
 En los equipos modernos como Ubiquiti (LiteBeam, PowerBeam, NanoStation) o MikroTik (LHG, SXT), la radio y la antena vienen integradas en una sola unidad. Por eso, los siguientes elementos del presupuesto de enlace son **marginales o inexistentes**:
 
@@ -323,9 +300,7 @@ En los equipos modernos como Ubiquiti (LiteBeam, PowerBeam, NanoStation) o Mikro
 
 Esto aplica a equipos **integrados**. Si se usa una radio con antena externa, los cables, pigtails y conectores sí deben incluirse en el cálculo.
 
-## 3. En el marco del plan de implementación, menciona dos ejemplos que podrían poner en riesgo el éxito del proyecto, pese a que el estudio de viabilidad hubiera logrado resultados positivos y favorables para la ejecución del proyecto.
-
----
+### 3. En el marco del plan de implementación, menciona dos ejemplos que podrían poner en riesgo el éxito del proyecto, pese a que el estudio de viabilidad hubiera logrado resultados positivos y favorables para la ejecución del proyecto.
 
 Un estudio de viabilidad favorable valida las condiciones iniciales (línea de vista, costos y ingresos proyectados), pero no garantiza el éxito durante la ejecución. Dos ejemplos de riesgos son:
 
@@ -335,7 +310,6 @@ Aunque el proyecto sea técnica y financieramente viable, si la comunidad lo per
 
 *Mitigación:* realizar reuniones públicas transparentes desde la etapa inicial, someter las decisiones a una prueba de consenso, diversificar al grupo impulsor y establecer una estructura de gobernanza clara. También se puede involucrar a los miembros de la comunidad en la instalación y en el uso de espacios para los nodos, para que sientan la red como propia.
 
-<div style="page-break-after: always;"></div>
 
 **2. Falta de sostenibilidad financiera para reemplazar equipos**
 
