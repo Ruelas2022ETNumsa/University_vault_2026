@@ -86,7 +86,12 @@
         "Untitled 13.md",
         "resp EPRC T1.md",
         "Untitled 14.md",
-        "EPRIC Resumen.md"
+        "EPRIC Resumen.md",
+        "CRIC mid.md",
+        "CRIC resumen.md",
+        "CRIC_mm2.md",
+        "EPRIC mid.md",
+        "EPRIC_mm2.md"
       ]
     },
     "MOC": {
@@ -4711,7 +4716,6 @@
         "2026-12-04",
         "2026-12-07",
         "2026-08-09",
-        "2026-11-12",
         "draft.md",
         "promtpx.md",
         "update_claude_obsidian.md"
@@ -9928,20 +9932,6 @@
       "sortOrder": "custom",
       "customOrder": []
     },
-    "Rubbish/2026-11-12": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "data.json"
-      ]
-    },
-    "Rubbish/2026-11-12/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1781109169958,
-      "mtime": 1794428466000
-    },
     "Rubbish/2026-11-13/2026-11-13 18.09.41.0": {
       "isPinned": false,
       "isHidden": false,
@@ -10345,6 +10335,36 @@
       "isHidden": false,
       "ctime": 1797132708693,
       "mtime": 1797132708693
+    },
+    "CRIC resumen.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797132996184,
+      "mtime": 1797132996185
+    },
+    "CRIC_mm2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797135652556,
+      "mtime": 1797136302684
+    },
+    "EPRIC_mm2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797137965469,
+      "mtime": 1797137965469
+    },
+    "EPRIC mid.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797133486689,
+      "mtime": 1797133486690
+    },
+    "CRIC mid.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797133466612,
+      "mtime": 1797133466612
     }
   },
   "showHidden": false,
