@@ -1,7 +1,7 @@
 # Guion de exposición: Brazo robótico LEGO con visión
 
 **Estudiante:** Mijahel Alexander Ruelas Machicado
-**Duración estimada:** 16 a 18 minutos (unos 1 a 1,5 min por diapositiva)
+**Duración estimada:** 18 a 20 minutos (14 diapositivas, unos 1 a 1,5 min cada una)
 **Cómo usarlo:** el texto está escrito para leerse en voz alta. Lo que va en *cursiva entre corchetes* es una indicación para vos, no se lee.
 
 ---
@@ -24,11 +24,11 @@ Empecemos por el contexto. Un brazo robótico que recoge un objeto y lo coloca e
 
 Revisé la literatura y la agrupé en tres líneas.
 
-La primera es la robótica educativa con LEGO. Fernández Panadero y colegas reportaron que el 98 % de los estudiantes encuestados dijo haber aumentado sus conocimientos en robótica con kits LEGO.
+La primera es la robótica educativa con LEGO. En el trabajo de Fernández Panadero se reportó que el 98 % de los estudiantes encuestados dijo haber aumentado sus conocimientos en robótica con kits LEGO.
 
-La segunda es el control remoto con ESP32, casi siempre sin cámara. Por ejemplo, Suhaeb y Risal pusieron un servidor web en el ESP32 y midieron entre 85 y 110 milisegundos de respuesta.
+La segunda es el control remoto con ESP32, casi siempre sin cámara. Por ejemplo, en el trabajo de Suhaeb y Risal se puso un servidor web en el ESP32 y se midieron entre 85 y 110 milisegundos de respuesta.
 
-La tercera es la visión e inteligencia artificial. Intisar y colegas lograron un 94,6 % de acierto con segmentación por color, y Aucapiña e Iza reportaron un 97,28 % de acierto en la identificación de piezas con una red entrenada.
+La tercera es la visión e inteligencia artificial. En el trabajo de Intisar se logró un 94,6 % de acierto con segmentación por color, y en el de Aucapiña e Iza se reportó un 97,28 % de acierto en la identificación de piezas con una red entrenada.
 
 ¿Por qué bajo costo? Porque un brazo industrial supera los 30 000 dólares y un kit educativo comercial, los 1000. Los montajes con visión que encontré cuestan desde menos de 80 hasta unos 164 dólares.
 
@@ -38,7 +38,7 @@ La tercera es la visión e inteligencia artificial. Intisar y colegas lograron u
 
 Con esos antecedentes, ¿dónde está la brecha? Esta tabla compara los trabajos más cercanos en tres aspectos: si usan un hub LEGO con Pybricks, si usan un ESP32 como puente, y si tienen visión externa.
 
-Capaldi y Dang ya combinan una PC con visión y un ESP32, pero no usan hub LEGO. LEGO Ideas y el proyecto de Valk dan visión a un hub LEGO, pero sin ESP32. Y Johnson usa un ESP32 como puente hacia un hub Pybricks, pero en un tren, y solo transmite video, no lo procesa.
+En los trabajos de Capaldi y de Dang ya se combinan una PC con visión y un ESP32, pero no usan hub LEGO. En LEGO Ideas y en el trabajo de Valk se da visión a un hub LEGO, pero sin ESP32. Y en el trabajo de Johnson se usa un ESP32 como puente hacia un hub Pybricks, pero en un tren, y solo transmite video, no lo procesa.
 
 Cada trabajo tiene una parte de la cadena. Lo que no encontré documentado es la cadena completa: un brazo de cuatro grados de libertad, con hub LEGO 51515 y Pybricks, controlado desde una página web servida por un ESP32 y con un módulo de visión externo que le envíe las órdenes.
 
@@ -58,23 +58,49 @@ En cuanto al alcance: es una revisión documental, describo el prototipo ya impl
 
 ---
 
-## Diapositiva 5. Plataforma: hub LEGO 51515 y ESP32 (≈ 1:30)
+## Diapositiva 5. El hub LEGO y los motores (≈ 1:15)
 
-Ahora los fundamentos, empezando por la plataforma.
+Antes de entrar a la visión, quiero explicar las dos piezas del prototipo que quizás no todos conocen. La primera es el hub LEGO.
 
-El hub LEGO Inventor 51515 puede funcionar con Pybricks, un firmware alternativo que se programa en MicroPython. Cada motor del kit tiene sensor de rotación, así que el programa puede pedir un ángulo directamente. Además, Pybricks permite recibir mensajes por Bluetooth sin establecer conexión, con las funciones *broadcast* y *observe*. En una medición con un City Hub, no con el 51515, esto dio del orden de 10 actualizaciones por segundo.
+El hub LEGO Inventor 51515 es el cerebro del brazo: una caja con seis puertos donde se conectan motores y sensores. Tiene Bluetooth y, en mi caso, funciona con Pybricks, un firmware alternativo que se programa en MicroPython. En esta foto se ve el hub con los motores y sensores del kit. En el prototipo hay cuatro motores conectados.
 
-Del otro lado está el ESP32. Crea su propia red Wi-Fi y sirve una página web, a la que el celular entra con un navegador. Esta imagen es un ejemplo de una interfaz de ese tipo, del trabajo de Shah y Arockia Doss.
+Cada motor tiene un sensor de rotación. Eso significa que mide cuánto ha girado, así que el programa puede pedirle un ángulo y el motor llega a él, con una función llamada *run_target*. Esto es importante: el control de posición de los motores lo resuelve el propio firmware, no tuve que programar un controlador.
 
-Sobre latencia, Tzompantzi y colegas midieron entre 50 y 60 milisegundos con Wi-Fi, y Suhaeb y Risal, entre 85 y 110. Pero ninguno de los estudios que revisé mide la latencia de Bluetooth de bajo consumo.
+Y una limitación clave: en el prototipo el hub solo recibe. No procesa imágenes y no le responde al ESP32.
+
+*[Señalar la foto del hub y luego la del motor.]*
+
+---
+
+## Diapositiva 6. El ESP32 (≈ 1:00)
+
+La segunda pieza es el ESP32, un chip con Wi-Fi y Bluetooth de bajo consumo.
+
+Funciona como puente entre el celular y el hub. Crea su propia red Wi-Fi y sirve una página web que el celular abre con el navegador, sin instalar ninguna aplicación. Cuando toco un botón, la página envía la orden al ESP32 por Wi-Fi, con HTTP. El ESP32 la traduce a una tupla, con articulación, ángulo e identificador de orden, y la emite por Bluetooth en modo difusión, sin conexión, hacia el hub. Es el esquema que se ve arriba: celular, ESP32 y hub.
+
+¿Por qué importa esto para la propuesta? Porque la PC con visión va a usar esas mismas rutas web. Va a reemplazar al operador humano, y el hub no necesita cambios.
+
+*[Señalar el esquema Celular, ESP32, Hub.]*
+
+---
+
+## Diapositiva 7. Plataforma: comunicación y latencias (≈ 1:15)
+
+Ahora veamos qué dicen las fuentes sobre la comunicación.
+
+Pybricks permite recibir mensajes por Bluetooth sin establecer conexión, con las funciones *broadcast* y *observe*. En una medición con un City Hub, no con el 51515, esto dio del orden de 10 actualizaciones por segundo.
+
+Del lado del ESP32, esta imagen es un ejemplo de una interfaz web de ese tipo, del trabajo de Shah y Arockia Doss.
+
+Sobre latencia, en el trabajo de Tzompantzi se midieron entre 50 y 60 milisegundos con Wi-Fi, y en el de Suhaeb y Risal, entre 85 y 110. Pero ninguno de los estudios que revisé mide la latencia de Bluetooth de bajo consumo.
 
 Y esto es importante: el retraso de mi prototipo todavía no lo he medido.
 
 ---
 
-## Diapositiva 6. Detección por color (HSV) (≈ 1:30)
+## Diapositiva 8. Detección por color (HSV) (≈ 1:30)
 
-Pasamos a la visión. La técnica más usada en brazos de bajo costo es la detección por color, y sigue cuatro pasos, que se ven en esta imagen de Mada Sanjaya y colegas.
+Pasamos a la visión. La técnica más usada en brazos de bajo costo es la detección por color, y sigue cuatro pasos, que se ven en esta imagen del trabajo de Mada Sanjaya.
 
 Primero, se convierte la imagen de RGB a HSV. HSV separa el tono, la pureza del color y el brillo, así que es menos sensible a los cambios de luz.
 
@@ -88,21 +114,21 @@ Los problemas frecuentes son las sombras, los brillos, los colores cercanos, el 
 
 ---
 
-## Diapositiva 7. De la imagen a los ángulos (≈ 1:30)
+## Diapositiva 9. De la imagen a los ángulos (≈ 1:30)
 
 Tener la posición en píxeles no basta. Hay que convertirla en ángulos para los motores. Las fuentes muestran varias formas.
 
-Primero, calibrar la cámara con el plano de trabajo, con una homografía o con un marcador ArUco. Esta imagen, de Rangarajan y Bianchini, muestra una cámara cenital con el marcador sobre la mesa.
+Primero, calibrar la cámara con el plano de trabajo, con una homografía o con un marcador ArUco. Esta imagen, del trabajo de Rangarajan y Bianchini, muestra una cámara cenital con el marcador sobre la mesa.
 
 Segundo, una tabla de calibración con interpolación lineal. Es la opción más simple, pero quiero ser claro: no encontré un antecedente exacto, así que es una propuesta propia de este trabajo.
 
 Tercero, la cinemática inversa geométrica. Por ejemplo, el ángulo de la base se obtiene con el arcotangente de Py sobre Px. La fórmula es ilustrativa, porque mi brazo no tiene hombro y habría que medir las longitudes reales de los eslabones.
 
-Y cuarto, una red neuronal. Mada Sanjaya y colegas usaron una de veinte neuronas que recibe las coordenadas de la imagen y entrega los ángulos de cinco servos, con un error de 1,3 %.
+Y cuarto, una red neuronal. En el trabajo de Mada Sanjaya se usó una de veinte neuronas que recibe las coordenadas de la imagen y entrega los ángulos de cinco servos, con un error de 1,3 %.
 
 ---
 
-## Diapositiva 8. Técnicas de visión e IA (≈ 1:15)
+## Diapositiva 10. Técnicas de visión e IA (≈ 1:15)
 
 Esta tabla resume las técnicas por nivel de complejidad.
 
@@ -110,7 +136,7 @@ La visión clásica, con HSV y cinemática inversa, reportó 94,6 % de acierto p
 
 La combinación de HSV con red neuronal tuvo 1,3 % de error, pero hay que rehacer la tabla si cambia el montaje.
 
-Y el aprendizaje profundo, como YOLO o MobileNet, alcanzó 97,28 % de identificación con 38 a 50 milisegundos por imagen en Aucapiña e Iza, y 89,8 % de éxito total en Rangarajan y Bianchini. Exige más datos y cómputo, aunque Dang y colegas lo ejecutan solo con CPU.
+Y el aprendizaje profundo, como YOLO o MobileNet, alcanzó 97,28 % de identificación con 38 a 50 milisegundos por imagen en el trabajo de Aucapiña e Iza, y 89,8 % de éxito total en el de Rangarajan y Bianchini. Exige más datos y cómputo, aunque en el trabajo de Dang se ejecuta solo con CPU.
 
 Una advertencia: estas cifras vienen de montajes distintos y no son comparables entre sí.
 
@@ -118,7 +144,7 @@ Mi lectura para este proyecto es empezar con HSV, que no necesita entrenamiento 
 
 ---
 
-## Diapositiva 9. Prototipo base (≈ 1:15)
+## Diapositiva 11. Prototipo base (≈ 1:15)
 
 Ahora el prototipo que ya existe. Es un brazo LEGO de cuatro motores con el hub 51515 y Pybricks. El celular se conecta por Wi-Fi a la red del ESP32, el ESP32 sirve una página con botones de articulación y un control de ángulo, y emite cada orden por Bluetooth hacia el hub. El hub mueve los motores. Este es el esquema de abajo.
 
@@ -130,19 +156,19 @@ El prototipo se probó con el brazo real y funciona desde el celular. Su límite
 
 ---
 
-## Diapositiva 10. Propuesta de integración (≈ 1:30)
+## Diapositiva 12. Propuesta de integración (≈ 1:30)
 
 Esta es la propuesta. El hub no tiene capacidad para ejecutar visión ni redes neuronales, así que la idea es mantener el prototipo como está y agregar un módulo externo que haga el papel del operador humano.
 
 Funciona en cuatro pasos. Uno: una cámara USB conectada a una PC, con Python y OpenCV, detecta la pelota y el cubo por color. Dos: se convierte la posición en ángulos, con una tabla, con cinemática inversa o con una red neuronal. Tres: la PC se conecta al Wi-Fi del ESP32 y envía las órdenes a las mismas rutas web que usa la página, así que el hub no necesita cambios. Y cuatro: se envían en secuencia, abrir la garra, mover base, codo y muñeca, cerrar, trasladar y soltar.
 
-El esquema de PC con visión más ESP32 tiene antecedentes en Capaldi y en Dang y colegas.
+El esquema de PC con visión más ESP32 tiene antecedentes en los trabajos de Capaldi y de Dang.
 
 Aclaro de nuevo: es una propuesta de diseño y no está validada sobre el brazo.
 
 ---
 
-## Diapositiva 11. Restricciones y plan de pruebas (≈ 1:30)
+## Diapositiva 13. Restricciones y plan de pruebas (≈ 1:30)
 
 El prototipo impone restricciones que el diseño debe respetar.
 
@@ -150,7 +176,7 @@ La primera: no hay canal de vuelta del hub al ESP32. El módulo de IA no sabe cu
 
 La segunda: la difusión por Bluetooth permitió unos 10 mensajes por segundo en la referencia que usé. Sirve para órdenes puntuales, no para seguir un objetivo en tiempo real.
 
-La tercera: el enlace de la PC al ESP32 es Wi-Fi, y Capaldi advierte que el Wi-Fi tiene demasiado retraso para control en tiempo real cuando una PC maneja el robot. Por eso hay que medirlo.
+La tercera: el enlace de la PC al ESP32 es Wi-Fi, y en el trabajo de Capaldi se advierte que el Wi-Fi tiene demasiado retraso para control en tiempo real cuando una PC maneja el robot. Por eso hay que medirlo.
 
 La cuarta: la alimentación USB obliga a mover un motor a la vez, y ninguna fuente mide cuánto alarga eso el ciclo.
 
@@ -158,7 +184,7 @@ El plan de pruebas, como trabajo futuro, tiene tres partes: medir el retraso ent
 
 ---
 
-## Diapositiva 12. Conclusiones y recomendaciones (≈ 1:30)
+## Diapositiva 14. Conclusiones y recomendaciones (≈ 1:30)
 
 Para cerrar, las conclusiones.
 
@@ -193,4 +219,4 @@ Puede ser. Las fuentes reportan entre 50 y 110 milisegundos por Wi-Fi, pero el r
 La combinación completa: hub LEGO 51515 con Pybricks, página web en un ESP32 y módulo de visión externo. Cada pieza existe por separado.
 
 **¿Por qué un motor a la vez?**
-Por la alimentación USB limitada. Ntambara y colegas hacen algo parecido con una fuente de 12 V y 2 A.
+Por la alimentación USB limitada. En el trabajo de Ntambara se hace algo parecido con una fuente de 12 V y 2 A.
