@@ -1,7 +1,8 @@
 # Guion de exposición: Brazo robótico LEGO con visión
 
 **Estudiante:** Mijahel Alexander Ruelas Machicado
-**Duración estimada:** 18 a 20 minutos (14 diapositivas, unos 1 a 1,5 min cada una)
+**Duración estimada:** 19 a 21 minutos (15 diapositivas, unos 1 a 1,5 min cada una; el video suma unos 40 segundos)
+**Glosario:** al final de cada diapositiva, encima de la línea separadora, hay una lista con los términos que aparecen por primera vez en ella.
 **Cómo usarlo:** el texto está escrito para leerse en voz alta. Lo que va en *cursiva entre corchetes* es una indicación para vos, no se lee.
 
 ---
@@ -15,6 +16,12 @@ Hoy les presento mi proyecto: un brazo robótico armado con LEGO, al que se le q
 Antes de empezar, una aclaración importante: este es un trabajo principalmente documental. Reviso la literatura y propongo una arquitectura de integración. La IA todavía no está probada sobre el brazo; eso queda como trabajo futuro.
 
 *[Señalar la foto: es el prototipo real.]*
+
+**Glosario de esta diapositiva** *(no se lee)*
+- **ESP32** = microcontrolador (chip) con Wi-Fi y Bluetooth, del fabricante Espressif
+- **Pybricks** = firmware alternativo para hubs LEGO, se programa en MicroPython
+- **Firmware** = programa interno que hace funcionar un dispositivo
+- **IA** = inteligencia artificial
 
 ---
 
@@ -32,6 +39,11 @@ La tercera es la visión e inteligencia artificial. En el trabajo de Intisar se 
 
 ¿Por qué bajo costo? Porque un brazo industrial supera los 30 000 dólares y un kit educativo comercial, los 1000. Los montajes con visión que encontré cuestan desde menos de 80 hasta unos 164 dólares.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Pick and place** = recoger y colocar: tomar un objeto y dejarlo en otro lugar
+- **Servidor web** = programa que entrega páginas web a un navegador
+- **Segmentación por color** = separar en la imagen los píxeles de un color determinado
+
 ---
 
 ## Diapositiva 3. La brecha (≈ 1:30)
@@ -46,9 +58,31 @@ Por eso la novedad no es la cámara, ni la PC con visión, ni el puente por sepa
 
 *[Señalar la última fila, la amarilla.]*
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Hub LEGO** = la caja programable del kit (el "cerebro"), con puertos para motores y sensores
+- **PC** = computadora personal
+- **Grados de libertad (GDL)** = movimientos independientes del brazo; aquí son cuatro: base, codo, muñeca y garra
+- **Literatura arbitrada** = publicaciones revisadas por expertos antes de salir (revisión por pares)
+- **Repositorio** = sitio en internet donde se guarda y comparte código (por ejemplo, GitHub)
+
 ---
 
-## Diapositiva 4. Objetivos y alcance (≈ 1:00)
+## Diapositiva 4. Video de Valk (≈ 0:40)
+
+*[Iniciar el video apenas aparezca la diapositiva. Dura unos 40 segundos: hablar durante los primeros 20 y dejar que termine.]*
+
+Este es el trabajo de Valk, de Pybricks: un brazo LEGO, con la cámara de un celular, busca un objeto rojo, gira la base hasta centrarlo y lo toma.
+
+Mi propuesta va en esa línea, pero con una cámara USB en una PC, el hub 51515 y el ESP32 enviando las órdenes.
+
+*[Dejar que el video termine en silencio y pasar con: "Con esta idea en mente, veamos los objetivos".]*
+
+**Glosario de esta diapositiva** *(no se lee)*
+- **USB** = Universal Serial Bus (bus serie universal)
+
+---
+
+## Diapositiva 5. Objetivos y alcance (≈ 1:00)
 
 El objetivo general es analizar las técnicas de visión e inteligencia artificial que se usan en brazos educativos de bajo costo, y proponer una arquitectura que las integre a mi prototipo LEGO con control remoto por ESP32.
 
@@ -56,9 +90,12 @@ Para lograrlo planteé cinco objetivos específicos: comparar los antecedentes; 
 
 En cuanto al alcance: es una revisión documental, describo el prototipo ya implementado y propongo la arquitectura. Quedan fuera la validación experimental de la IA y la alimentación con batería.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Validación experimental** = comprobar con pruebas reales que algo funciona
+
 ---
 
-## Diapositiva 5. El hub LEGO y los motores (≈ 1:15)
+## Diapositiva 6. El hub LEGO y los motores (≈ 1:15)
 
 Antes de entrar a la visión, quiero explicar las dos piezas del prototipo que quizás no todos conocen. La primera es el hub LEGO.
 
@@ -70,9 +107,15 @@ Y una limitación clave: en el prototipo el hub solo recibe. No procesa imágene
 
 *[Señalar la foto del hub y luego la del motor.]*
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Bluetooth** = tecnología inalámbrica de corto alcance
+- **MicroPython** = versión de Python para microcontroladores
+- **Sensor de rotación** = mide cuánto ha girado el eje del motor, es decir, su ángulo
+- **run_target** = función de Pybricks que lleva el motor a un ángulo pedido
+
 ---
 
-## Diapositiva 6. El ESP32 (≈ 1:00)
+## Diapositiva 7. El ESP32 (≈ 1:00)
 
 La segunda pieza es el ESP32, un chip con Wi-Fi y Bluetooth de bajo consumo.
 
@@ -82,9 +125,17 @@ Funciona como puente entre el celular y el hub. Crea su propia red Wi-Fi y sirve
 
 *[Señalar el esquema Celular, ESP32, Hub.]*
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Wi-Fi** = red inalámbrica local
+- **HTTP** = HyperText Transfer Protocol (protocolo de transferencia de hipertexto): la forma en que el navegador pide páginas y envía órdenes
+- **BLE** = Bluetooth Low Energy (Bluetooth de bajo consumo)
+- **Tupla** = grupo ordenado de valores; aquí, (articulación, ángulo, id_orden)
+- **Difusión (broadcast)** = enviar un mensaje a todos los que escuchan, sin establecer conexión
+- **Rutas web** = direcciones del servidor a las que se envían las órdenes
+
 ---
 
-## Diapositiva 7. Plataforma: comunicación y latencias (≈ 1:15)
+## Diapositiva 8. Plataforma: comunicación y latencias (≈ 1:15)
 
 Ahora veamos qué dicen las fuentes sobre la comunicación.
 
@@ -96,9 +147,16 @@ Sobre latencia, en el trabajo de Tzompantzi se midieron entre 50 y 60 milisegund
 
 Y esto es importante: el retraso de mi prototipo todavía no lo he medido.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Observe** = función de Pybricks que lee los mensajes difundidos
+- **City Hub** = hub LEGO de trenes, usado en esa medición
+- **Latencia** = retraso entre que se envía una orden y ocurre la respuesta
+- **ms** = milisegundos (milésimas de segundo)
+- **Interfaz web** = página con botones y controles que se abre en el navegador
+
 ---
 
-## Diapositiva 8. Detección por color (HSV) (≈ 1:30)
+## Diapositiva 9. Detección por color (HSV) (≈ 1:30)
 
 Pasamos a la visión. La técnica más usada en brazos de bajo costo es la detección por color, y sigue cuatro pasos, que se ven en esta imagen del trabajo de Mada Sanjaya.
 
@@ -112,9 +170,19 @@ Cuarto, se extraen los contornos y se calcula el centroide, que da la posición 
 
 Los problemas frecuentes son las sombras, los brillos, los colores cercanos, el bajo contraste con el fondo y los objetos muy juntos. La iluminación es la limitación que más reportan las fuentes.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **RGB** = Red, Green, Blue (rojo, verde, azul)
+- **HSV** = Hue, Saturation, Value: H = tono (qué color es), S = saturación (qué tan puro es), V = valor (el brillo)
+- **Umbralización** = fijar un rango de valores para decidir qué píxeles son del color buscado
+- **Máscara binaria** = imagen de unos y ceros: blanco es del color buscado, negro no
+- **Segmentación (paso 3)** = limpiar la máscara y descartar regiones pequeñas
+- **Erosión y dilatación** = achicar y agrandar las zonas blancas para quitar ruido
+- **Contorno** = borde de la región detectada
+- **Centroide** = centro de la región detectada
+
 ---
 
-## Diapositiva 9. De la imagen a los ángulos (≈ 1:30)
+## Diapositiva 10. De la imagen a los ángulos (≈ 1:30)
 
 Tener la posición en píxeles no basta. Hay que convertirla en ángulos para los motores. Las fuentes muestran varias formas.
 
@@ -126,9 +194,20 @@ Tercero, la cinemática inversa geométrica. Por ejemplo, el ángulo de la base 
 
 Y cuarto, una red neuronal. En el trabajo de Mada Sanjaya se usó una de veinte neuronas que recibe las coordenadas de la imagen y entrega los ángulos de cinco servos, con un error de 1,3 %.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **ArUco** = Augmented Reality University of Córdoba: marcador cuadrado blanco y negro, parecido a un código QR simple, que ubica la mesa respecto a la cámara *(el significado del nombre viene de fuentes externas, no del informe)*
+- **Homografía** = matriz de 3×3 que relaciona puntos de la imagen con puntos del plano real
+- **Cinemática inversa** = calcular los ángulos de las articulaciones a partir de la posición deseada
+- **Interpolación lineal** = estimar valores intermedios entre dos puntos de la tabla, en línea recta
+- **Cámara cenital** = cámara colocada arriba, mirando hacia abajo
+- **Arcotangente** = función matemática que da un ángulo a partir de dos distancias (Py y Px)
+- **Eslabones** = piezas rígidas del brazo entre articulaciones
+- **Red neuronal** = modelo que aprende a partir de ejemplos; cada neurona suma sus entradas multiplicadas por pesos
+- **Servo** = motor cuyo ángulo se controla con precisión
+
 ---
 
-## Diapositiva 10. Técnicas de visión e IA (≈ 1:15)
+## Diapositiva 11. Técnicas de visión e IA (≈ 1:15)
 
 Esta tabla resume las técnicas por nivel de complejidad.
 
@@ -142,9 +221,16 @@ Una advertencia: estas cifras vienen de montajes distintos y no son comparables 
 
 Mi lectura para este proyecto es empezar con HSV, que no necesita entrenamiento y llega a cerca de 94 % con luz controlada, y evaluar después el aprendizaje profundo.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **YOLO** = You Only Look Once: detector de objetos en tiempo real
+- **MobileNet** = red neuronal liviana para clasificar imágenes
+- **Aprendizaje profundo** = redes neuronales de muchas capas (*deep learning*)
+- **CPU** = Central Processing Unit (unidad central de procesamiento, el procesador)
+- **Lux** = unidad de iluminación
+
 ---
 
-## Diapositiva 11. Prototipo base (≈ 1:15)
+## Diapositiva 12. Prototipo base (≈ 1:15)
 
 Ahora el prototipo que ya existe. Es un brazo LEGO de cuatro motores con el hub 51515 y Pybricks. El celular se conecta por Wi-Fi a la red del ESP32, el ESP32 sirve una página con botones de articulación y un control de ángulo, y emite cada orden por Bluetooth hacia el hub. El hub mueve los motores. Este es el esquema de abajo.
 
@@ -154,9 +240,14 @@ Por la alimentación USB limitada, el hub mueve un solo motor a la vez, y hace u
 
 El prototipo se probó con el brazo real y funciona desde el celular. Su límite, otra vez: el retraso no se midió.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **mV** = milivoltios (milésimas de voltio)
+- **Canal** = número que identifica el mensaje difundido, para que el hub lea solo los suyos
+- **Alimentación USB** = energía que entrega el puerto USB, que es limitada
+
 ---
 
-## Diapositiva 12. Propuesta de integración (≈ 1:30)
+## Diapositiva 13. Propuesta de integración (≈ 1:30)
 
 Esta es la propuesta. El hub no tiene capacidad para ejecutar visión ni redes neuronales, así que la idea es mantener el prototipo como está y agregar un módulo externo que haga el papel del operador humano.
 
@@ -166,9 +257,14 @@ El esquema de PC con visión más ESP32 tiene antecedentes en los trabajos de Ca
 
 Aclaro de nuevo: es una propuesta de diseño y no está validada sobre el brazo.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **OpenCV** = Open Source Computer Vision Library (biblioteca de visión por computadora de código abierto)
+- **Python** = lenguaje de programación
+- **Módulo de visión/IA** = programa en la PC que analiza la imagen y calcula las órdenes
+
 ---
 
-## Diapositiva 13. Restricciones y plan de pruebas (≈ 1:30)
+## Diapositiva 14. Restricciones y plan de pruebas (≈ 1:30)
 
 El prototipo impone restricciones que el diseño debe respetar.
 
@@ -182,9 +278,15 @@ La cuarta: la alimentación USB obliga a mover un motor a la vez, y ninguna fuen
 
 El plan de pruebas, como trabajo futuro, tiene tres partes: medir el retraso entre la orden y el movimiento, medir la tasa de éxito de la toma y el depósito en un número fijo de repeticiones, y repetir con al menos dos condiciones de iluminación.
 
+**Glosario de esta diapositiva** *(no se lee)*
+- **Canal de vuelta** = comunicación del hub hacia el ESP32 (hoy no existe)
+- **°/s** = grados por segundo (velocidad del motor)
+- **Tiempo real** = respuesta casi inmediata, sin retrasos notables
+- **Tasa de éxito** = porcentaje de intentos en que la tarea sale bien
+
 ---
 
-## Diapositiva 14. Conclusiones y recomendaciones (≈ 1:30)
+## Diapositiva 15. Conclusiones y recomendaciones (≈ 1:30)
 
 Para cerrar, las conclusiones.
 
@@ -201,6 +303,11 @@ Mis recomendaciones son: empezar por HSV con un marcador ArUco; mantener luz con
 Las referencias completas están en el informe, en formato APA 7.
 
 Muchas gracias. Quedo atento a sus preguntas.
+
+**Glosario de esta diapositiva** *(no se lee)*
+- **APA 7** = normas de la American Psychological Association, 7.ª edición, para citar y listar referencias
+- **Sensor de agarre** = sensor que confirma que la garra sujetó el objeto
+- **Botón de parada** = parada de emergencia
 
 ---
 
