@@ -264,6 +264,35 @@ Aclaro de nuevo: es una propuesta de diseño y no está validada sobre el brazo.
 
 ---
 
+## Diapositiva 13b. Ejemplo simple: de la imagen al movimiento (≈ 1:15)
+
+Para que quede claro cómo funciona la propuesta, les muestro un ejemplo simple, paso a paso. Aclaro desde ya: los números son inventados, solo sirven para mostrar el mecanismo.
+
+*[Señalar la fila de arriba: Cámara, Tabla, Ángulos, Órdenes.]*
+
+Paso uno: la cámara ve la pelota. El programa detecta el objeto, con HSV o con YOLO, y entrega su centro en la imagen. En este ejemplo, el píxel (820, 410). Con HSV ese punto es el centroide de la región de color, y con YOLO es el centro de la caja que rodea al objeto.
+
+Paso dos: la tabla de calibración convierte ese píxel en ángulos. Esa tabla se arma antes, midiendo en el montaje real, y se interpola linealmente entre sus puntos. Con la fórmula de la diapositiva, el píxel horizontal 820 da una base de unos 29 grados, y el píxel vertical 410 da un codo de unos 46 grados.
+
+Paso tres: la PC envía las órdenes de a una, por HTTP al ESP32. Primero la base a 29 grados, y espera. ¿Cuánto? El motor gira a 200 grados por segundo, así que 29 grados toman unos 0,15 segundos; sumo medio segundo de margen y espero unos 0,65 segundos. Recién entonces mando el codo a 46 grados, y así sigue con el resto.
+
+¿Por qué esperar? Porque, como vimos, el hub no avisa cuándo termina un movimiento: no hay canal de vuelta. Y además descarta las órdenes que llegan mientras se mueve.
+
+Insisto: estos valores son un ejemplo, no resultados medidos. La tabla real se arma en el montaje, y la IA todavía no está validada sobre el brazo.
+
+*[Señalar el aviso en letra chica al pie: "Valores de ejemplo, no medidos".]*
+
+*[Nota para vos, no se lee: el 0,5 s de margen es un supuesto del ejemplo, no sale del informe; el informe solo dice "tiempo fijo calculado con la velocidad del motor (200 °/s)". Los puntos de la tabla y los rangos de ángulos también son inventados.]*
+
+**Glosario de esta diapositiva** *(no se lee)*
+- **Píxel** = cada punto de la imagen; (820, 410) es su posición horizontal y vertical
+- **Caja delimitadora (bounding box)** = rectángulo que YOLO dibuja alrededor del objeto detectado; su centro es la posición
+- **Tabla de calibración** = tabla armada midiendo en el montaje real que relaciona posiciones de la imagen con ángulos de los motores
+- **Interpolación lineal** = estimar un valor entre dos puntos de la tabla en línea recta; por eso aparece (820 − 300) / (900 − 300)
+- **200 °/s** = velocidad del motor, grados por segundo (dato del informe)
+
+---
+
 ## Diapositiva 14. Restricciones y plan de pruebas (≈ 1:30)
 
 El prototipo impone restricciones que el diseño debe respetar.
