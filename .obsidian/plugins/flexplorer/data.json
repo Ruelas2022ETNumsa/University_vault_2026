@@ -92,7 +92,11 @@
         "CRIC_mm2.md",
         "EPRIC mid.md",
         "EPRIC_mm2.md",
-        "guion_presentacion_brazo_LEGO_IA.md"
+        "guion_presentacion_brazo_LEGO_IA.md",
+        "guion_presentacion_brazo_LEGO_IA 1.md",
+        "guion_presentacion_brazo_LEGO_IA 2.md",
+        "implementacion_yolo.md",
+        "preguntasarm.md"
       ]
     },
     "MOC": {
@@ -10283,6 +10287,30 @@
       "isHidden": false,
       "ctime": 1797284757086,
       "mtime": 1797284757257
+    },
+    "guion_presentacion_brazo_LEGO_IA 1.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797544840528,
+      "mtime": 1797284757257
+    },
+    "guion_presentacion_brazo_LEGO_IA 2.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797546216342,
+      "mtime": 1797545925710
+    },
+    "implementacion_yolo.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797554858049,
+      "mtime": 1797554858050
+    },
+    "preguntasarm.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797547484014,
+      "mtime": 1797547484015
     }
   },
   "showHidden": false,
