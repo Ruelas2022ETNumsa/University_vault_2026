@@ -4715,8 +4715,6 @@
       "customOrder": [
         "tmp",
         "section.md",
-        "2026-11-23",
-        "2026-11-26",
         "2026-12-04",
         "2026-12-07",
         "2026-08-09",
@@ -6746,7 +6744,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1788480040233,
-      "mtime": 1789424944752
+      "mtime": 1798410964790
     },
     "Habits/Dominadas.md": {
       "isPinned": false,
@@ -6788,7 +6786,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1788480011998,
-      "mtime": 1789424937362
+      "mtime": 1798410946675
     },
     "Borrar/respuestas de gemini+fuentes.md": {
       "isPinned": false,
@@ -9486,21 +9484,6 @@
       "ctime": 1795405922582,
       "mtime": 1795405922582
     },
-    "Rubbish/2026-11-23": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "data.json",
-        "scanned_words.txt"
-      ]
-    },
-    "Rubbish/2026-11-23/data.json": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795303740652,
-      "mtime": 1795266766000
-    },
     "informe_brazo_conclusiones_a_anexo.docx": {
       "isPinned": false,
       "isHidden": false,
@@ -9530,14 +9513,6 @@
       "isHidden": false,
       "ctime": 1795728750249,
       "mtime": 1795705106000
-    },
-    "Rubbish/2026-11-26": {
-      "isPinned": false,
-      "isHidden": false,
-      "sortOrder": "custom",
-      "customOrder": [
-        "informe_seccion4_desarrollo_proyecto.docx"
-      ]
     },
     "informe_seccion1_introduccion_antecedentes.docx": {
       "isPinned": false,
@@ -9915,18 +9890,6 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": []
-    },
-    "Rubbish/2026-11-23/scanned_words.txt": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1780114193327,
-      "mtime": 1794606086000
-    },
-    "Rubbish/2026-11-26/informe_seccion4_desarrollo_proyecto.docx": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1795662264403,
-      "mtime": 1795662266334
     },
     "Rubbish/2026-12-04/scanned_words.txt": {
       "isPinned": false,
